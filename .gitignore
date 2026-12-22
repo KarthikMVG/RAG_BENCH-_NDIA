@@ -1,0 +1,71 @@
+# =============================================================================
+# RAG-Bench India: Git Ignore Configuration
+# =============================================================================
+
+# Environment Variables and Credentials
+.env
+*.env
+.env.*
+!.env.example
+
+# Python Artifacts and Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Virtual Environments
+venv/
+.venv/
+env/
+virtualenv/
+ENV/
+
+# Operating System and IDE Metadata
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Model Checkpoints, Binary Indices, and Serialized Artifacts
+*.pt
+*.pth
+*.bin
+*.onnx
+*.safetensors
+*.pkl
+*.pickle
+*.h5
+*.faiss
+*.index
+
+# Archives and Compressed Files
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+rag_bench_india.zip
+
+# Temporary Evaluation Logs, Cache, and Runs
+wandb/
+runs/
+logs/
+*.log
+.coverage
+htmlcov/
+results/cache/
+data/corpora/raw/
+.ipynb_checkpoints/

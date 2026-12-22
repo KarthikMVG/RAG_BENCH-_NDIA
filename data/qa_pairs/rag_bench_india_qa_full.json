@@ -1,0 +1,2961 @@
+{
+  "metadata": {
+    "name": "RAG-Bench India QA Dataset",
+    "version": "2.0",
+    "total_qa_pairs": 403,
+    "corpora": [
+      "legal",
+      "educational",
+      "government",
+      "agricultural"
+    ],
+    "note": "Merged from two verified sets. Suspicious/unverifiable entries removed. source_sentence field removed post-verification."
+  },
+  "corpora": [
+    {
+      "corpus_id": "legal",
+      "name": "Indian Legal Acts",
+      "description": "Major Indian statutes from IndiaCode/Indian Kanoon",
+      "sources": [
+        {
+          "act": "Information Technology Act, 2000",
+          "url": "https://indiankanoon.org/doc/1965344/"
+        },
+        {
+          "act": "Right to Information Act, 2005",
+          "url": "https://www.indiacode.nic.in/handle/123456789/2065"
+        },
+        {
+          "act": "RTI Act PDF (CIC)",
+          "url": "https://cic.gov.in/sites/default/files/RTI-Act_English.pdf"
+        },
+        {
+          "act": "Indian Kanoon RTI",
+          "url": "https://indiankanoon.org/doc/671631/"
+        }
+      ],
+      "qa_pairs": [
+        {
+          "id": "legal_001",
+          "question": "What is the full name and act number of the Information Technology Act?",
+          "answer": "The Information Technology Act, 2000, Act No. 21 of 2000, received presidential assent on 9th June 2000.",
+          "type": "factual",
+          "document": "IT Act 2000"
+        },
+        {
+          "id": "legal_002",
+          "question": "Does the IT Act 2000 apply to offences committed outside India?",
+          "answer": "Yes. The Act applies to any offence or contravention committed outside India by any person, as long as it falls under the Act's provisions.",
+          "type": "factual",
+          "document": "IT Act 2000"
+        },
+        {
+          "id": "legal_003",
+          "question": "What types of documents are explicitly excluded from the IT Act, 2000?",
+          "answer": "The Act does not apply to negotiable instruments, powers-of-attorney, trusts, and wills as defined under their respective statutes.",
+          "type": "factual",
+          "document": "IT Act 2000"
+        },
+        {
+          "id": "legal_004",
+          "question": "What is the definition of 'intermediary' under the IT Act, 2000?",
+          "answer": "An intermediary is any person who, on behalf of another, receives, stores, or transmits electronic records or provides services related to those records. This includes telecom providers, ISPs, web-hosting services, search engines, online payment sites, online marketplaces, and cyber cafes.",
+          "type": "definition",
+          "document": "IT Act 2000"
+        },
+        {
+          "id": "legal_005",
+          "question": "What qualifications are required to be appointed as an adjudicating officer under the IT Act?",
+          "answer": "An adjudicating officer must have experience in Information Technology along with legal or judicial experience, as prescribed by the Central Government.",
+          "type": "factual",
+          "document": "IT Act 2000"
+        },
+        {
+          "id": "legal_006",
+          "question": "What powers does an adjudicating officer have under the IT Act?",
+          "answer": "Every adjudicating officer has the powers of a civil court, and all proceedings before them are deemed judicial proceedings under the Indian Penal Code.",
+          "type": "factual",
+          "document": "IT Act 2000"
+        },
+        {
+          "id": "legal_007",
+          "question": "Under what conditions can the Controller direct decryption of information under Section 69?",
+          "answer": "The Controller can direct decryption if satisfied it is necessary in the interest of sovereignty or integrity of India, national security, friendly relations with foreign states, public order, or to prevent a cognizable offence.",
+          "type": "factual",
+          "document": "IT Act 2000"
+        },
+        {
+          "id": "legal_008",
+          "question": "What is a 'computer virus' as defined under the IT Act, 2000?",
+          "answer": "A computer virus is any computer instruction, data, or programme that destroys, damages, degrades, or adversely affects a computer resource, or attaches itself to another resource and activates when a programme or data is executed.",
+          "type": "definition",
+          "document": "IT Act 2000"
+        },
+        {
+          "id": "legal_009",
+          "question": "What was the fate of Section 66A of the Information Technology Act?",
+          "answer": "Section 66A was declared unconstitutional in its entirety by the Supreme Court of India on 24 March 2015 in Shreya Singhal v Union of India, as it disproportionately invaded free speech under Article 19(1)(a).",
+          "type": "factual",
+          "document": "IT Act 2000"
+        },
+        {
+          "id": "legal_010",
+          "question": "What is a 'key pair' in the context of the IT Act, 2000?",
+          "answer": "A key pair refers to a private key and its mathematically related public key in an asymmetric cryptosystem, where the public key can verify a digital signature created by the private key.",
+          "type": "definition",
+          "document": "IT Act 2000"
+        },
+        {
+          "id": "legal_011",
+          "question": "What was India's position globally after passing the IT Act, 2000?",
+          "answer": "India became the 12th nation in the world to have its own separate legislation on information technology after the IT Act was passed.",
+          "type": "factual",
+          "document": "IT Act 2000"
+        },
+        {
+          "id": "legal_012",
+          "question": "What amendments did the IT Act, 2000 make to other Indian laws?",
+          "answer": "The IT Act amended the Indian Penal Code 1860, the Indian Evidence Act 1872, the Banker's Books Evidence Act 1891, and the Reserve Bank of India Act 1934.",
+          "type": "factual",
+          "document": "IT Act 2000"
+        },
+        {
+          "id": "legal_013",
+          "question": "What is the maximum punishment under Section 68 of the IT Act for non-compliance with Controller's directions?",
+          "answer": "Imprisonment for a term not exceeding three years or a fine not exceeding two lakh rupees, or both.",
+          "type": "factual",
+          "document": "IT Act 2000"
+        },
+        {
+          "id": "legal_014",
+          "question": "How many sections, chapters, and schedules did the original IT Act 2000 contain?",
+          "answer": "The original Act contained 94 sections, divided into 13 chapters and 4 schedules. The third and fourth schedules were later omitted.",
+          "type": "factual",
+          "document": "IT Act 2000"
+        },
+        {
+          "id": "legal_015",
+          "question": "What does 'information' include under the IT Act?",
+          "answer": "Information includes data, message, text, images, sound, voice, codes, computer programmes, software, databases, microfilm, or computer-generated microfiche.",
+          "type": "definition",
+          "document": "IT Act 2000"
+        },
+        {
+          "id": "legal_016",
+          "question": "[INFERENTIAL] Why might the inclusion of search engines and online marketplaces in the definition of 'intermediary' have major implications for digital businesses in India?",
+          "answer": "Because intermediaries have specific compliance obligations and liability protections under the Act, including these entities subjects them to data retention, takedown, and grievance handling requirements that fundamentally shape how digital platforms operate in India.",
+          "type": "inferential",
+          "document": "IT Act 2000"
+        },
+        {
+          "id": "legal_017",
+          "question": "What is the official act number of the Right to Information Act?",
+          "answer": "The Right to Information Act, 2005, Act No. 22 of 2005.",
+          "type": "factual",
+          "document": "RTI Act 2005"
+        },
+        {
+          "id": "legal_018",
+          "question": "Within what time must a public authority respond to an RTI request?",
+          "answer": "A public authority must reply expeditiously, normally within thirty days. In matters involving a petitioner's life and liberty, the information must be provided within 48 hours.",
+          "type": "factual",
+          "document": "RTI Act 2005"
+        },
+        {
+          "id": "legal_019",
+          "question": "When did the RTI Act come into force?",
+          "answer": "The RTI Bill was passed by Parliament of India on 15 June 2005 and came into force with effect from 12 October 2005.",
+          "type": "factual",
+          "document": "RTI Act 2005"
+        },
+        {
+          "id": "legal_020",
+          "question": "Which Indian fundamental rights does the RTI Act protect?",
+          "answer": "Although RTI is not a separate fundamental right in the Constitution, it protects the fundamental rights of Freedom of Expression and Speech under Article 19(1)(a) and Right to Life and Personal Liberty under Article 21.",
+          "type": "factual",
+          "document": "RTI Act 2005"
+        },
+        {
+          "id": "legal_021",
+          "question": "Are intelligence and security organisations covered under the RTI Act?",
+          "answer": "As per Section 24, intelligence and security organisations both central and state are exempted from the RTI Act, except in cases of corruption or human rights violation. Such central organisations are listed in Schedule 2 of the Act.",
+          "type": "factual",
+          "document": "RTI Act 2005"
+        },
+        {
+          "id": "legal_022",
+          "question": "What did the RTI Act replace?",
+          "answer": "The RTI Act 2005 replaced the former Freedom of Information Act, 2002.",
+          "type": "factual",
+          "document": "RTI Act 2005"
+        },
+        {
+          "id": "legal_023",
+          "question": "What is a 'public authority' under the RTI Act?",
+          "answer": "A public authority is any authority, body, or institution of self-government established or constituted by or under the Constitution, by Parliament or state legislature, or by notification of the appropriate government, including bodies owned, controlled, or substantially financed by it.",
+          "type": "definition",
+          "document": "RTI Act 2005"
+        },
+        {
+          "id": "legal_024",
+          "question": "What are the categories of information exempt from disclosure under the RTI Act?",
+          "answer": "Exempt categories include information affecting sovereignty/integrity of India, national security, scientific or economic interests, foreign relations, information forbidden by court order, breach of parliamentary privilege, commercial confidence and trade secrets, fiduciary information, and information that may incite an offence.",
+          "type": "factual",
+          "document": "RTI Act 2005"
+        },
+        {
+          "id": "legal_025",
+          "question": "What is the time-bar provision for old information requests under RTI?",
+          "answer": "Information relating to any occurrence twenty years before the date of the request shall be provided to the applicant, subject to certain restricted clauses.",
+          "type": "factual",
+          "document": "RTI Act 2005"
+        },
+        {
+          "id": "legal_026",
+          "question": "Who heads the Central Information Commission under RTI?",
+          "answer": "The Chief Information Commissioner heads the Central Information Commission, assisted by Information Commissioners. They must be persons of eminence in public life with wide knowledge in law, science and technology, social service, management, journalism, mass media, or administration.",
+          "type": "factual",
+          "document": "RTI Act 2005"
+        },
+        {
+          "id": "legal_027",
+          "question": "Can a Member of Parliament hold the post of Chief Information Commissioner?",
+          "answer": "No. The Chief Information Commissioner or Information Commissioner shall not be a Member of Parliament or any state legislature, hold any other office of profit, be connected with any political party, or carry on any business or pursue any profession.",
+          "type": "factual",
+          "document": "RTI Act 2005"
+        },
+        {
+          "id": "legal_028",
+          "question": "Does the RTI Act apply to Jammu and Kashmir?",
+          "answer": "Originally, J&K had its own Right to Information Act. After the revocation of much of Article 370, the Union Territory of J&K and Ladakh came under the Central RTI Act.",
+          "type": "factual",
+          "document": "RTI Act 2005"
+        },
+        {
+          "id": "legal_029",
+          "question": "What does 'right to information' include under Section 2(j) of the RTI Act?",
+          "answer": "It includes the right to obtain information in the form of diskettes, floppies, tapes, video cassettes, electronic mode, or printouts where the information is stored in a computer or any other device.",
+          "type": "definition",
+          "document": "RTI Act 2005"
+        },
+        {
+          "id": "legal_031",
+          "question": "Which earlier law restricted information disclosure in India before RTI?",
+          "answer": "Information disclosure in India had traditionally been restricted by the Official Secrets Act 1923 and various other special laws, which the new RTI Act overrides.",
+          "type": "factual",
+          "document": "RTI Act 2005"
+        },
+        {
+          "id": "legal_032",
+          "question": "What does 'information' mean under Section 2(f) of the RTI Act?",
+          "answer": "Information means any material in any form including records, documents, memos, e-mails, opinions, advices, press releases, circulars, orders, logbooks, contracts, reports, papers, samples, models, electronic data, and information relating to any private body which can be accessed by a public authority.",
+          "type": "definition",
+          "document": "RTI Act 2005"
+        },
+        {
+          "id": "legal_033",
+          "question": "What is severability of records under the RTI Act?",
+          "answer": "Where part of a record is exempt and part is not, the Public Information Officer must grant access to the non-exempt part if it can be reasonably severed, and provide notice including reasons, fees, and rights of review to the applicant.",
+          "type": "factual",
+          "document": "RTI Act 2005"
+        },
+        {
+          "id": "legal_034",
+          "question": "What was the Supreme Court ruling in State of UP v Raj Narain regarding information rights?",
+          "answer": "The Supreme Court held that transparency is a crucial part of democracy and citizens should have the right to access records and information of government entities under Article 19 of the Constitution.",
+          "type": "factual",
+          "document": "RTI Act 2005"
+        },
+        {
+          "id": "legal_035",
+          "question": "Who founded the movement that led to RTI in Rajasthan?",
+          "answer": "The movement was led by activists Aruna Roy and Nikhil Dey through the Mazdoor Kisan Shakti Sangathan (MKSS) in the 1990s.",
+          "type": "factual",
+          "document": "RTI Act 2005"
+        },
+        {
+          "id": "legal_036",
+          "question": "Who is the 'appropriate Government' for a public authority under RTI?",
+          "answer": "The appropriate Government is the one that established, constituted, owned, controlled, or substantially financed the public authority directly or indirectly.",
+          "type": "definition",
+          "document": "RTI Act 2005"
+        },
+        {
+          "id": "legal_037",
+          "question": "Are records required to be computerised under the RTI Act?",
+          "answer": "Yes. Public authorities must, within reasonable time and subject to availability of resources, computerise records appropriate for computerisation and connect them through a network across the country to ease access.",
+          "type": "factual",
+          "document": "RTI Act 2005"
+        },
+        {
+          "id": "legal_038",
+          "question": "Who is a 'third party' under the RTI Act?",
+          "answer": "A third party is a person other than the citizen making a request for information, and includes a public authority.",
+          "type": "definition",
+          "document": "RTI Act 2005"
+        },
+        {
+          "id": "legal_039",
+          "question": "What kind of organisations are listed in Schedule 2 of the RTI Act?",
+          "answer": "Schedule 2 of the RTI Act lists central intelligence and security organisations exempted from the Act. The schedule has been amended four times in September 2005, March 2008, October 2008, and May 2021.",
+          "type": "factual",
+          "document": "RTI Act 2005"
+        },
+        {
+          "id": "legal_040",
+          "question": "What did the RTI (Amendment) Bill 2019 seek to amend?",
+          "answer": "The Right to Information (Amendment) Bill, 2019, sought to amend Sections 13, 16, and 27 of the RTI Act, which deal with the term and conditions of service of the Chief Information Commissioner and Information Commissioners.",
+          "type": "factual",
+          "document": "RTI Act 2005"
+        },
+        {
+          "id": "legal_041",
+          "question": "What was the term length for the Central Chief Information Commissioner under the original Section 13?",
+          "answer": "Five years, or until the age of 65, whichever is earlier.",
+          "type": "factual",
+          "document": "RTI Act 2005"
+        },
+        {
+          "id": "legal_042",
+          "question": "Are constitutional bodies covered under the RTI Act?",
+          "answer": "Yes. The Act covers all constitutional authorities including executive, legislature and judiciary, and any institution or body established or constituted by an act of Parliament or a state legislature.",
+          "type": "factual",
+          "document": "RTI Act 2005"
+        },
+        {
+          "id": "legal_043",
+          "question": "Why was the RTI Act enacted, according to its preamble?",
+          "answer": "Because democracy requires an informed citizenry and transparency of information which are vital to its functioning, to contain corruption, and to hold Governments and their instrumentalities accountable to the governed.",
+          "type": "factual",
+          "document": "RTI Act 2005"
+        },
+        {
+          "id": "legal_044",
+          "question": "What is the recommended additional protection mentioned by the Asian Centre for Human Rights for the RTI Act?",
+          "answer": "The Asian Centre for Human Rights recommends that a separate chapter titled 'Protection of those seeking information under the RTI Act' be inserted into the Act, since over 310 cases of harassment and 50 alleged murders have been linked to RTI applications.",
+          "type": "factual",
+          "document": "RTI Act 2005"
+        },
+        {
+          "id": "legal_045",
+          "question": "What were the Hindi and English texts of the RTI Act published as?",
+          "answer": "The RTI Act 2005 is published in diglot form, with both English text and authoritative Hindi text, modified up to the 1st day of February, 2011.",
+          "type": "factual",
+          "document": "RTI Act 2005"
+        },
+        {
+          "id": "legal_046",
+          "question": "[INFERENTIAL] Why might the 48-hour rule for life and liberty matters be considered the most consequential time provision in the RTI Act?",
+          "answer": "Because the standard 30-day window can be too long when an individual's life or freedom is at risk; the 48-hour provision recognizes that information access can be a matter of survival, transforming RTI from purely an accountability tool into a potential safeguard against state-related harm.",
+          "type": "inferential",
+          "document": "RTI Act 2005"
+        },
+        {
+          "id": "legal_047",
+          "question": "What are public authorities required to publish proactively under the RTI Act?",
+          "answer": "Public authorities must computerize their records for wide dissemination and proactively publish certain categories of information so that citizens have minimum recourse to formally request information.",
+          "type": "factual",
+          "document": "RTI Act 2005"
+        },
+        {
+          "id": "legal_048",
+          "question": "What is the overarching purpose of the RTI Act, 2005?",
+          "answer": "To set out the practical regime of right to information for citizens to secure access to information under the control of public authorities, in order to promote transparency and accountability in the working of every public authority.",
+          "type": "factual",
+          "document": "RTI Act 2005"
+        },
+        {
+          "id": "legal_049",
+          "question": "Does the RTI Act apply to private bodies?",
+          "answer": "It applies to private bodies indirectly: information relating to a private body that can be accessed by a public authority under any other law for the time being in force is covered.",
+          "type": "factual",
+          "document": "RTI Act 2005"
+        },
+        {
+          "id": "legal_050",
+          "question": "What is the role of the First Appellate Authority under RTI?",
+          "answer": "The First Appellate Authority in public authorities performs a quasi-judicial function of deciding on appeals against decisions of the Public Information Officer.",
+          "type": "factual",
+          "document": "RTI Act 2005"
+        },
+        {
+          "id": "legal_201",
+          "question": "Which law requires the government to respond quickly to information requests from citizens?",
+          "answer": "The Right to Information Act, 2005 requires this.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "legal_202",
+          "question": "What is the standard time limit for a public authority to reply to an information request?",
+          "answer": "A public authority must reply expeditiously or within thirty days.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "legal_203",
+          "question": "Define a 'public authority' according to the text.",
+          "answer": "A 'public authority' is a body of Government or an 'instrumentality of State'.",
+          "type": "definition",
+          "document": ""
+        },
+        {
+          "id": "legal_204",
+          "question": "Why does the Act require public authorities to proactively publish certain information?",
+          "answer": "To ensure citizens have to make fewer formal requests for information.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "legal_205",
+          "question": "[INFERENTIAL] Can a citizen use the RTI Act to demand the classified blueprints of a military base?",
+          "answer": "No, because the Act exempts information that affects national security or strategic interests of the State.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "legal_206",
+          "question": "Who appoints the Chief Information Commissioner?",
+          "answer": "The President of India appoints the Chief Information Commissioner.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "legal_207",
+          "question": "Which three officials make up the committee that recommends the Chief Information Commissioner?",
+          "answer": "The Prime Minister, the Leader of the Opposition in the Lok Sabha, and a Union Cabinet Minister nominated by the Prime Minister.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "legal_208",
+          "question": "[INFERENTIAL] Can a Chief Information Commissioner serve for a decade?",
+          "answer": "No, they can only hold office for a maximum term of three years or until they turn sixty-five, and they cannot be reappointed.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "legal_209",
+          "question": "At what age must a Chief Information Commissioner retire?",
+          "answer": "They must retire at the age of sixty-five years.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "legal_210",
+          "question": "What is the deadline for filing a first appeal?",
+          "answer": "First appeals must be filed within 30 days of receiving a decision or when a decision was due.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "legal_211",
+          "question": "[INFERENTIAL] Is a person living in a Union Territory excluded from using the RTI Act?",
+          "answer": "No, the Act applies to all States and Union Territories of India.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "legal_212",
+          "question": "What action does the Act require public authorities to take regarding their physical records?",
+          "answer": "Public authorities are required to computerize their records for wide dissemination.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "legal_213",
+          "question": "What is the primary purpose of the Consumer Protection Act, 2019?",
+          "answer": "The Act aims to protect consumer interests and establish authorities for the timely and effective administration and settlement of consumer disputes.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "legal_214",
+          "question": "Does the Consumer Protection Act, 2019 apply universally across all Indian states?",
+          "answer": "No, the Act extends to the whole of India except the State of Jammu and Kashmir.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "legal_215",
+          "question": "Define an 'appropriate laboratory' according to the text.",
+          "answer": "It is a laboratory or organization recognized by the Central or State Government, or established under law, to analyze or test goods to determine if they suffer from defects.",
+          "type": "definition",
+          "document": ""
+        },
+        {
+          "id": "legal_216",
+          "question": "Define 'defect' in the context of the Consumer Protection Act.",
+          "answer": "A defect is any fault, imperfection, or shortcoming in the quality of a good or product.",
+          "type": "definition",
+          "document": ""
+        },
+        {
+          "id": "legal_217",
+          "question": "What is the official name of the 'Central Authority' established under section 10?",
+          "answer": "It is called the Central Consumer Protection Authority.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "legal_218",
+          "question": "What kind of data does the Digital Personal Data Protection Act, 2023 apply to?",
+          "answer": "The Act applies to digital personal data collected in digital form or non-digital data that is subsequently digitised within India.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "legal_219",
+          "question": "Define a 'Data Fiduciary' under the DPDP Act.",
+          "answer": "A Data Fiduciary is a person who determines why and how personal data is processed.",
+          "type": "definition",
+          "document": ""
+        },
+        {
+          "id": "legal_220",
+          "question": "[INFERENTIAL] Can a foreign company offering services to Indians ignore the DPDP Act just because their servers are outside India?",
+          "answer": "No, the Act applies to processing outside India if it involves offering goods or services to Data Principals in India.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "legal_221",
+          "question": "What is the maximum penalty for failing to take reasonable security safeguards to prevent a data breach?",
+          "answer": "The penalty can go up to Rs. 250 crore.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "legal_222",
+          "question": "Which body is responsible for monitoring compliance and imposing penalties under the Act?",
+          "answer": "The Data Protection Board of India is responsible for these tasks.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "legal_223",
+          "question": "What factors determine if a Data Fiduciary is classified as 'Significant'?",
+          "answer": "Classification is based on factors like the volume of data processed and potential risks to electoral democracy.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "legal_224",
+          "question": "[INFERENTIAL] Does a Data Principal have the right to ask for their data to be deleted?",
+          "answer": "Yes, Data Principals have the specific right to seek erasure of their personal data.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "legal_225",
+          "question": "What is required before a Data Fiduciary can process a child's personal data?",
+          "answer": "The Fiduciary must obtain verifiable parental consent.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "legal_226",
+          "question": "Which historical law does the Bharatiya Nyaya Sanhita, 2023 replace?",
+          "answer": "It replaces the Indian Penal Code (IPC) of 1860.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "legal_227",
+          "question": "What new form of punishment for petty offences is introduced in the BNS?",
+          "answer": "The BNS introduces 'Community Service' as a punishment.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "legal_228",
+          "question": "What has replaced the law on Sedition in the BNS?",
+          "answer": "Sedition is replaced by Section 152, which penalizes acts endangering the sovereignty, unity, and integrity of India.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "legal_229",
+          "question": "How does the BNS define 'Terrorist Act'?",
+          "answer": "It is an act intended to threaten the unity, integrity, security, or economic security of India, or to strike terror in the people.",
+          "type": "definition",
+          "document": ""
+        },
+        {
+          "id": "legal_230",
+          "question": "What is the penalty for murder in a case of mob lynching involving five or more people?",
+          "answer": "The punishment is the death penalty or life imprisonment.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "legal_231",
+          "question": "Define 'Organized Crime' under the BNS.",
+          "answer": "It is a continuing unlawful activity like kidnapping or robbery committed by a group.",
+          "type": "definition",
+          "document": ""
+        },
+        {
+          "id": "legal_232",
+          "question": "[INFERENTIAL] Does the BNS allow for police custody longer than the traditional 15-day limit?",
+          "answer": "Yes, it allows the period of police custody to be extended up to 60 or 90 days in certain cases.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "legal_233",
+          "question": "Are the offences of voyeurism and stalking gender-neutral in the BNS?",
+          "answer": "Yes, they are gender-neutral regarding the perpetrator.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "legal_234",
+          "question": "[INFERENTIAL] Can a group of four people be charged with mob lynching under the specific murder provisions of the BNS?",
+          "answer": "No, those specific provisions apply when the group consists of five or more persons.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "legal_235",
+          "question": "What specific criteria form the basis for a mob lynching charge in the event of murder?",
+          "answer": "The grounds include race, caste, community, sex, or place of birth.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "legal_236",
+          "question": "What is the primary purpose of the Insolvency and Bankruptcy Code, 2016?",
+          "answer": "It is an Act to consolidate and amend the laws relating to reorganisation and insolvency resolution in a time-bound manner for maximisation of value of assets, to promote entrepreneurship, and balance interests of stakeholders.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "legal_237",
+          "question": "Define 'Default' under the Insolvency and Bankruptcy Code.",
+          "answer": "A default occurs when a debt exceeding INR 1 lakh is due and is not repaid by the Corporate debtor.",
+          "type": "definition",
+          "document": ""
+        },
+        {
+          "id": "legal_238",
+          "question": "Which authority has exclusive jurisdiction to deal with insolvency-related matters under the Code?",
+          "answer": "The Adjudicating Authority (AA) has exclusive jurisdiction over these matters.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "legal_239",
+          "question": "[INFERENTIAL] Can a civil court grant an injunction against an action taken by the National Company Law Tribunal (NCLT) regarding insolvency?",
+          "answer": "No, the Code explicitly states that no injunction shall be granted by any court or tribunal in respect of actions taken by the NCLT.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "legal_240",
+          "question": "[INFERENTIAL] Upon the initiation of the resolution process, do the current Board of Directors maintain their power to run the company?",
+          "answer": "No, their powers are immediately suspended and an insolvency professional takes control.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "legal_241",
+          "question": "Which section of the Patents Act defines what does not constitute a patentable invention?",
+          "answer": "Section 3 of the Act.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "legal_242",
+          "question": "Can the discovery of a new element in nature be patented?",
+          "answer": "No, the mere discovery of any scientific principle or natural substances found in nature cannot be patented.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "legal_243",
+          "question": "[INFERENTIAL] If a pharmaceutical company slightly alters a known drug without improving its curing ability, will they get a patent?",
+          "answer": "No, a new form of a known substance must enhance its known efficacy to be patentable.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "legal_244",
+          "question": "Are mathematical methods or algorithms eligible for patents?",
+          "answer": "No, mathematical methods, business methods, computer programs per se, or algorithms are completely barred from being patented.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "legal_245",
+          "question": "Can a doctor patent a new surgical procedure for treating human diseases?",
+          "answer": "No, any process for the medicinal, surgical, curative, or prophylactic treatment of human beings cannot be patented.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "legal_246",
+          "question": "[INFERENTIAL] Is it legally possible to patent a song or a painting under the Patents Act?",
+          "answer": "No, literary, dramatic, musical, or artistic works are protected under copyright laws, not patent laws.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "legal_247",
+          "question": "Can agriculture or horticulture methods be patented?",
+          "answer": "No, methods of agriculture or horticulture are explicitly not patentable.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "legal_248",
+          "question": "Is the topography of an integrated circuit patentable under this Act?",
+          "answer": "No, the topography or three-dimensional layout of integrated circuits is not patentable.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "legal_249",
+          "question": "[INFERENTIAL] Can a person take two well-known chemicals, mix them, and patent the mixture if no new properties emerge?",
+          "answer": "No, a substance obtained by a mere admixture resulting only in the aggregation of the properties of its components is not patentable.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "legal_250",
+          "question": "Can traditional knowledge be patented?",
+          "answer": "No, an invention which is in effect traditional knowledge or an aggregation of traditionally known components is not patentable.",
+          "type": "factual",
+          "document": ""
+        }
+      ]
+    },
+    {
+      "corpus_id": "educational",
+      "name": "NCERT School Curriculum",
+      "description": "NCERT Class 9-10 textbook content from official NCERT website",
+      "sources": [
+        {
+          "book": "NCERT Class 10 Science Ch4 - Carbon and Its Compounds",
+          "url": "https://ncert.nic.in/textbook/pdf/jesc104.pdf"
+        },
+        {
+          "book": "NCERT Class 10 Science Exemplar Ch4",
+          "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classX/science/jeep104.pdf"
+        },
+        {
+          "book": "NCERT Class 9 History Ch1 - The French Revolution",
+          "url": "https://ncert.nic.in/textbook/pdf/iess101.pdf"
+        }
+      ],
+      "qa_pairs": [
+        {
+          "id": "edu_001",
+          "question": "What are the two key properties of carbon that allow it to form a large number of compounds?",
+          "answer": "Carbon's tetravalency allows it to form covalent bonds with many atoms; its catenation allows carbon atoms to bond with each other to form long chains, branched structures, and rings.",
+          "type": "factual",
+          "document": "NCERT Class 10 Science Ch4"
+        },
+        {
+          "id": "edu_002",
+          "question": "What is the difference between saturated and unsaturated hydrocarbons?",
+          "answer": "Saturated hydrocarbons (alkanes) contain only single covalent bonds between carbon atoms. Unsaturated hydrocarbons (alkenes and alkynes) contain at least one double or triple covalent bond, making them more reactive.",
+          "type": "definition",
+          "document": "NCERT Class 10 Science Ch4"
+        },
+        {
+          "id": "edu_003",
+          "question": "What is a homologous series in organic chemistry?",
+          "answer": "A homologous series is a series of carbon compounds with the same functional group, similar general formula, and chemical properties, differing by a -CH2 unit. Example: alkanes (CnH2n+2).",
+          "type": "definition",
+          "document": "NCERT Class 10 Science Ch4"
+        },
+        {
+          "id": "edu_004",
+          "question": "Why does soap not form lather with hard water?",
+          "answer": "Hard water contains calcium and magnesium ions. When soap is added, these ions react with soap molecules to form insoluble salts (scum), a sticky greasy mass, so no lather is produced.",
+          "type": "factual",
+          "document": "NCERT Class 10 Science Ch4"
+        },
+        {
+          "id": "edu_005",
+          "question": "What is the mechanism of the cleaning action of soap?",
+          "answer": "Soap molecules have a hydrophobic carbon chain end and a hydrophilic ionic end. The carbon chain dissolves in oil while the ionic end faces water. Soap molecules form micelles that trap oil droplets, creating an emulsion that washes away.",
+          "type": "factual",
+          "document": "NCERT Class 10 Science Ch4"
+        },
+        {
+          "id": "edu_006",
+          "question": "Which hydrocarbons undergo addition reactions among C2H6, C3H8, C3H6, C2H2, and CH4?",
+          "answer": "C3H6 (propene) and C2H2 (ethyne) undergo addition reactions because they are unsaturated hydrocarbons with double or triple bonds.",
+          "type": "factual",
+          "document": "NCERT Class 10 Science Ch4"
+        },
+        {
+          "id": "edu_007",
+          "question": "What test is used to differentiate between saturated and unsaturated hydrocarbons?",
+          "answer": "The bromine water test. Bromine water is reddish-brown; when added to an unsaturated compound, the bromine is absorbed and the solution decolourises. Saturated compounds do not decolourise bromine water.",
+          "type": "factual",
+          "document": "NCERT Class 10 Science Ch4"
+        },
+        {
+          "id": "edu_008",
+          "question": "What are oxidising agents and name two examples used in organic chemistry?",
+          "answer": "Oxidising agents are substances capable of adding oxygen to others. Examples: alkaline potassium permanganate and acidified potassium dichromate, used to oxidise alcohols to acids.",
+          "type": "definition",
+          "document": "NCERT Class 10 Science Ch4"
+        },
+        {
+          "id": "edu_009",
+          "question": "What are fullerenes and what was the first one identified?",
+          "answer": "Fullerenes are a class of carbon allotropes. The first identified was C-60, with 60 carbon atoms arranged in a football shape. It was named after architect Buckminster Fuller because it resembled his geodesic dome.",
+          "type": "factual",
+          "document": "NCERT Class 10 Science Ch4"
+        },
+        {
+          "id": "edu_010",
+          "question": "Why is the conversion of ethanol to ethanoic acid considered an oxidation reaction?",
+          "answer": "Because oxygen is added to ethanol to form ethanoic acid. Since gaining oxygen is defined as oxidation, this is an oxidation reaction.",
+          "type": "inferential",
+          "document": "NCERT Class 10 Science Ch4"
+        },
+        {
+          "id": "edu_011",
+          "question": "What is a substitution reaction? Give one example.",
+          "answer": "A substitution reaction is one in which an atom or group is replaced by another. Example: CH4 + Cl2 (sunlight) → CH3Cl + HCl.",
+          "type": "definition",
+          "document": "NCERT Class 10 Science Ch4"
+        },
+        {
+          "id": "edu_012",
+          "question": "What is hydrogenation?",
+          "answer": "Hydrogenation is the addition of hydrogen to unsaturated organic compounds to saturate them, usually in the presence of catalysts such as nickel, palladium, or platinum.",
+          "type": "definition",
+          "document": "NCERT Class 10 Science Ch4"
+        },
+        {
+          "id": "edu_013",
+          "question": "What is the molecular formula of ethene and what kind of bond does it have?",
+          "answer": "The formula of ethene is C2H4. It contains a double bond between the two carbon atoms because each carbon needs to satisfy its remaining valency after being linked by a single bond.",
+          "type": "factual",
+          "document": "NCERT Class 10 Science Ch4"
+        },
+        {
+          "id": "edu_014",
+          "question": "What is the formula of ethyne and what type of compound is it?",
+          "answer": "The formula of ethyne is C2H2. It is an unsaturated carbon compound that contains a triple bond between the two carbon atoms.",
+          "type": "factual",
+          "document": "NCERT Class 10 Science Ch4"
+        },
+        {
+          "id": "edu_015",
+          "question": "How many structural isomers can be drawn for pentane?",
+          "answer": "Three structural isomers: n-pentane, 2-methylbutane (iso-pentane), and 2,2-dimethylpropane (neo-pentane).",
+          "type": "factual",
+          "document": "NCERT Class 10 Science Ch4"
+        },
+        {
+          "id": "edu_016",
+          "question": "What does it mean if the bottom of a vessel is being blackened during cooking?",
+          "answer": "It indicates that the fuel is not burning completely.",
+          "type": "factual",
+          "document": "NCERT Class 10 Science Ch4"
+        },
+        {
+          "id": "edu_017",
+          "question": "Why does carbon form covalent bonds rather than ionic bonds?",
+          "answer": "Because carbon cannot easily lose four electrons or gain four electrons, since both processes require a large amount of energy. Instead, carbon shares electrons to complete its octet, forming covalent bonds.",
+          "type": "inferential",
+          "document": "NCERT Class 10 Science Ch4"
+        },
+        {
+          "id": "edu_018",
+          "question": "What is the general formula of the alkane homologous series?",
+          "answer": "CnH2n+2, where n is the number of carbon atoms.",
+          "type": "factual",
+          "document": "NCERT Class 10 Science Ch4"
+        },
+        {
+          "id": "edu_019",
+          "question": "What is a micelle and why does it form?",
+          "answer": "A micelle is a structure formed by soap molecules in oily water, where carbon chain ends point inward toward oil and ionic ends point outward toward water. It forms to allow soap to capture and emulsify oil/dirt particles.",
+          "type": "definition",
+          "document": "NCERT Class 10 Science Ch4"
+        },
+        {
+          "id": "edu_020",
+          "question": "Name three types of carbon chains.",
+          "answer": "Branched, ring (cyclic), and straight (linear) chains.",
+          "type": "factual",
+          "document": "NCERT Class 10 Science Ch4"
+        },
+        {
+          "id": "edu_021",
+          "question": "What is the structural formula of ethyne?",
+          "answer": "H–C≡C–H (with a triple bond between the two carbon atoms).",
+          "type": "factual",
+          "document": "NCERT Class 10 Science Ch4"
+        },
+        {
+          "id": "edu_022",
+          "question": "When does chlorine react with saturated hydrocarbons?",
+          "answer": "Chlorine reacts with saturated hydrocarbons at room temperature in the presence of sunlight.",
+          "type": "factual",
+          "document": "NCERT Class 10 Science Ch4"
+        },
+        {
+          "id": "edu_023",
+          "question": "In a soap micelle, what is the orientation of ionic and carbon ends?",
+          "answer": "The ionic end of soap is on the surface of the cluster (facing water), while the carbon chain is in the interior of the cluster (facing the oil/dirt).",
+          "type": "factual",
+          "document": "NCERT Class 10 Science Ch4"
+        },
+        {
+          "id": "edu_024",
+          "question": "Why is carbon considered a major source of fuel?",
+          "answer": "Because carbon compounds, particularly hydrocarbons, release significant energy upon combustion and form the basis of fossil fuels like petroleum, coal, and natural gas.",
+          "type": "factual",
+          "document": "NCERT Class 10 Science Ch4"
+        },
+        {
+          "id": "edu_025",
+          "question": "What carbon compounds important to daily life are mentioned?",
+          "answer": "Ethanoic acid and ethanol are carbon compounds important and used in our daily lives.",
+          "type": "factual",
+          "document": "NCERT Class 10 Science Ch4"
+        },
+        {
+          "id": "edu_026",
+          "question": "When did the French Revolution begin?",
+          "answer": "The French Revolution began in 1789, with the storming of the Bastille on 14th July 1789. It lasted approximately ten years and ended in the late 1790s with the rise of Napoleon Bonaparte.",
+          "type": "factual",
+          "document": "NCERT Class 9 History Ch1"
+        },
+        {
+          "id": "edu_027",
+          "question": "What was the social structure of France before the Revolution?",
+          "answer": "French society was divided into three Estates: the First Estate (Clergy), the Second Estate (Nobility), and the Third Estate (commoners including peasants, artisans, and the middle class). The first two estates enjoyed privileges, while the Third Estate bore the burden of taxes.",
+          "type": "factual",
+          "document": "NCERT Class 9 History Ch1"
+        },
+        {
+          "id": "edu_028",
+          "question": "Why did King Louis XVI find an empty treasury when he became king?",
+          "answer": "Long years of war had drained the financial resources of France, leading to the empty treasury Louis XVI inherited when he was anointed as king.",
+          "type": "factual",
+          "document": "NCERT Class 9 History Ch1"
+        },
+        {
+          "id": "edu_029",
+          "question": "Which group benefited the most from the French Revolution?",
+          "answer": "The wealthy section of the Third Estate, known as the new middle class, comprising big businessmen, lawyers, teachers, doctors, traders, and petty officers, benefited the most. They achieved equal status with the upper sections after the abolition of feudal taxes and obligations.",
+          "type": "factual",
+          "document": "NCERT Class 9 History Ch1"
+        },
+        {
+          "id": "edu_030",
+          "question": "Which sections of French society would have been disappointed with the outcome of the Revolution?",
+          "answer": "The poorer sections, including small peasants, landless labourers, servants, and daily wage earners, would have been disappointed. Women also remained highly discontented.",
+          "type": "factual",
+          "document": "NCERT Class 9 History Ch1"
+        },
+        {
+          "id": "edu_031",
+          "question": "Which Enlightenment thinkers influenced the French Revolution?",
+          "answer": "Enlightenment thinkers like Rousseau and Montesquieu influenced revolutionary ideas, encouraging individuals to be aware of their rights and challenging the privileges of the monarchy and aristocracy.",
+          "type": "factual",
+          "document": "NCERT Class 9 History Ch1"
+        },
+        {
+          "id": "edu_032",
+          "question": "What was the legacy of the French Revolution for the world?",
+          "answer": "The Revolution spread ideas of liberty and democratic rights across Europe and beyond. Feudal institutions and monarchs gradually lost influence, and colonial peoples began aspiring for independent nation-states. Figures like Tipu Sultan and Ram Mohan Roy embraced Revolutionary France's concepts.",
+          "type": "factual",
+          "document": "NCERT Class 9 History Ch1"
+        },
+        {
+          "id": "edu_033",
+          "question": "How did food prices affect the outbreak of the French Revolution?",
+          "answer": "As the population grew, the cost of basic necessities like food increased, widening the divide between affluent and poor sections, contributing to social unrest and the outbreak of the Revolution.",
+          "type": "factual",
+          "document": "NCERT Class 9 History Ch1"
+        },
+        {
+          "id": "edu_034",
+          "question": "What happened to the executive powers of the clergy and nobility after the Revolution?",
+          "answer": "Their executive powers were taken away from them, and they were forced to give up their privileges. The feudal system of obligation and taxes was abolished, bringing them to the same level as the middle class.",
+          "type": "factual",
+          "document": "NCERT Class 9 History Ch1"
+        },
+        {
+          "id": "edu_035",
+          "question": "What document emerged from the French Revolution that influenced human rights globally?",
+          "answer": "The Declaration of the Rights of Man, which embodied ideals of equality and freedom, emerged from the French Revolution and influenced anti-colonial movements in India, China, Africa, and South America.",
+          "type": "factual",
+          "document": "NCERT Class 9 History Ch1"
+        },
+        {
+          "id": "edu_036",
+          "question": "What new system of governance replaced the French monarchy?",
+          "answer": "A society based on privileges gave way to a new system of governance founded on principles of liberty, equality, and citizenship rather than aristocratic privilege.",
+          "type": "factual",
+          "document": "NCERT Class 9 History Ch1"
+        },
+        {
+          "id": "edu_037",
+          "question": "[INFERENTIAL] Why might small peasants and daily wage earners have been disappointed despite the Revolution succeeding politically?",
+          "answer": "Because the Revolution primarily benefited the wealthy middle class, while economic conditions for the poorest remained largely unchanged. They still faced poverty, food shortages, and lack of land or capital, meaning the political transformation did not translate into material improvements for them.",
+          "type": "inferential",
+          "document": "NCERT Class 9 History Ch1"
+        },
+        {
+          "id": "edu_038",
+          "question": "Which laws did Louis XVI introduce?",
+          "answer": "Louis XVI introduced laws such as the protection of private property and a uniform system of weights and measures.",
+          "type": "factual",
+          "document": "NCERT Class 9 History Ch1"
+        },
+        {
+          "id": "edu_039",
+          "question": "What is meant by 'addition reaction' in organic chemistry?",
+          "answer": "An addition reaction occurs when atoms or groups are added to an unsaturated compound (like alkenes or alkynes), causing the compound to become saturated. Hydrogenation is one example.",
+          "type": "definition",
+          "document": "NCERT Class 10 Science Ch4"
+        },
+        {
+          "id": "edu_040",
+          "question": "What is the formula of methane and how does it bond?",
+          "answer": "Methane has the formula CH4. Carbon shares its four valence electrons with four hydrogen atoms through covalent bonds, with each hydrogen sharing one electron with carbon.",
+          "type": "factual",
+          "document": "NCERT Class 10 Science Ch4"
+        },
+        {
+          "id": "edu_041",
+          "question": "What is propene called when it has a triple bond instead of a double bond?",
+          "answer": "A three-carbon chain with a double bond is called propene; with a triple bond it would be called propyne.",
+          "type": "factual",
+          "document": "NCERT Class 10 Science Ch4"
+        },
+        {
+          "id": "edu_042",
+          "question": "What is the basic role of carbon in living organisms?",
+          "answer": "Carbon is the basis for all living organisms. It is a versatile element that, due to its tetravalency and catenation, forms the backbone of all organic molecules essential to life.",
+          "type": "factual",
+          "document": "NCERT Class 10 Science Ch4"
+        },
+        {
+          "id": "edu_043",
+          "question": "How do soap molecules behave at different ends?",
+          "answer": "Soap molecules have different properties at different ends: one end is hydrophilic (water-loving, ionic) while the other end is hydrophobic (water-repelling, carbon chain).",
+          "type": "factual",
+          "document": "NCERT Class 10 Science Ch4"
+        },
+        {
+          "id": "edu_044",
+          "question": "How are ethanoic acid and ethanal related?",
+          "answer": "Ethanoic acid is formed from ethanal by addition of an oxygen atom. This makes the conversion an oxidation reaction.",
+          "type": "factual",
+          "document": "NCERT Class 10 Science Ch4"
+        },
+        {
+          "id": "edu_045",
+          "question": "[INFERENTIAL] Why is carbon's tetravalency particularly significant for forming organic compounds compared to other tetravalent elements?",
+          "answer": "Because tetravalency combined with carbon's small atomic size and ability to catenate (bond carbon-to-carbon) creates strong, stable C-C bonds that allow for almost limitless chain lengths and structural diversity, something silicon and other tetravalent elements cannot achieve to the same extent.",
+          "type": "inferential",
+          "document": "NCERT Class 10 Science Ch4"
+        },
+        {
+          "id": "edu_046",
+          "question": "What is propane's molecular formula?",
+          "answer": "Propane has the molecular formula C3H8.",
+          "type": "factual",
+          "document": "NCERT Class 10 Science Ch4"
+        },
+        {
+          "id": "edu_047",
+          "question": "What is butane's molecular formula?",
+          "answer": "Butane has the molecular formula CH3CH2CH2CH3 (or C4H10).",
+          "type": "factual",
+          "document": "NCERT Class 10 Science Ch4"
+        },
+        {
+          "id": "edu_048",
+          "question": "What property of carbon allows it to form chains, rings, and branches?",
+          "answer": "Catenation, the ability of carbon atoms to bond with each other to form long chains, branched structures, and rings.",
+          "type": "factual",
+          "document": "NCERT Class 10 Science Ch4"
+        },
+        {
+          "id": "edu_049",
+          "question": "What is the role of catalysts in hydrogenation?",
+          "answer": "Catalysts (nickel, palladium, or platinum) speed up the addition of hydrogen across unsaturated bonds, enabling the conversion of alkenes/alkynes into saturated hydrocarbons.",
+          "type": "factual",
+          "document": "NCERT Class 10 Science Ch4"
+        },
+        {
+          "id": "edu_050",
+          "question": "What is meant by 'electron dot structure'?",
+          "answer": "An electron dot structure (Lewis structure) is a diagrammatic representation of a molecule that shows the valence electrons of constituent atoms as dots, indicating which electrons are shared in covalent bonds.",
+          "type": "definition",
+          "document": "NCERT Class 10 Science Ch4"
+        },
+        {
+          "id": "educational_201",
+          "question": "What is the natural colour of litmus solution when it is neither acidic nor basic?",
+          "answer": "Its natural colour is purple.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "educational_202",
+          "question": "From which specific plant division is litmus solution extracted?",
+          "answer": "It is extracted from lichen, which belongs to the division Thallophyta.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "educational_203",
+          "question": "Name two synthetic indicators used to test for acids and bases.",
+          "answer": "Methyl orange and phenolphthalein are two synthetic indicators.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "educational_204",
+          "question": "What products are generally formed when a metal reacts with an acid?",
+          "answer": "The reaction produces a salt and hydrogen gas.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "educational_205",
+          "question": "Define a neutralisation reaction.",
+          "answer": "It is a reaction between an acid and a base that produces a salt and water.",
+          "type": "definition",
+          "document": ""
+        },
+        {
+          "id": "educational_206",
+          "question": "How is the term 'oxidation' defined in terms of electron transfer?",
+          "answer": "Oxidation is defined as the loss of electron(s) by any species.",
+          "type": "definition",
+          "document": ""
+        },
+        {
+          "id": "educational_207",
+          "question": "[INFERENTIAL] If a substance loses hydrogen during a chemical reaction, has it undergone oxidation or reduction?",
+          "answer": "It has undergone oxidation, as oxidation can involve the removal of hydrogen from a substance.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "educational_208",
+          "question": "Why are metallic oxides considered to be basic oxides?",
+          "answer": "Because they react with acids to give salts and water, which is similar to how a base reacts with an acid.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "educational_209",
+          "question": "How is a 'nation-state' defined in the context of 19th-century Europe?",
+          "answer": "A nation-state is a territory where the majority of citizens share a sense of common identity and history, rather than just being ruled by a monarch.",
+          "type": "definition",
+          "document": ""
+        },
+        {
+          "id": "educational_210",
+          "question": "What event is cited as the first clear expression of nationalism?",
+          "answer": "The French Revolution of 1789 is considered the first clear expression.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "educational_211",
+          "question": "What political transfer occurred as a result of the French Revolution?",
+          "answer": "Sovereignty was transferred from the absolute monarchy to a body of French citizens.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "educational_212",
+          "question": "Define the French revolutionary concept of 'la patrie'.",
+          "answer": "It refers to 'the fatherland', emphasizing a united community with equal rights.",
+          "type": "definition",
+          "document": ""
+        },
+        {
+          "id": "educational_213",
+          "question": "What was the dominant political structure in Europe before the emergence of nation-states?",
+          "answer": "Europe was dominated by multi-national dynastic empires.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "educational_214",
+          "question": "Why did French revolutionaries introduce specific measures and practices?",
+          "answer": "They wanted to create a sense of collective identity among the French people.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "educational_215",
+          "question": "What is the meaning of 'le citoyen' in the context of the French Revolution?",
+          "answer": "It means 'the citizen'.",
+          "type": "definition",
+          "document": ""
+        },
+        {
+          "id": "educational_216",
+          "question": "[INFERENTIAL] Did the 19th-century rise of nationalism only change the borders of European countries?",
+          "answer": "No, it brought sweeping changes to both the political world and the mental world of Europe.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "educational_217",
+          "question": "According to the revolution's proclamation, who was to shape the destiny of the nation?",
+          "answer": "The people themselves would constitute the nation and shape its destiny.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "educational_218",
+          "question": "How much does India expect to save in fossil fuel imports through this mission?",
+          "answer": "The reduction in fossil fuel imports is expected to be over Rs. 1 lakh crore.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "educational_219",
+          "question": "What is the expected annual reduction in greenhouse gas emissions due to the mission?",
+          "answer": "It is expected to abate nearly 50 MMT of annual emissions.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "educational_220",
+          "question": "What is the general definition of Biotechnology according to the text?",
+          "answer": "It is the technique of using live organisms or their enzymes to produce products and processes useful to humans.",
+          "type": "definition",
+          "document": ""
+        },
+        {
+          "id": "educational_221",
+          "question": "What are the two core techniques that led to modern biotechnology?",
+          "answer": "The two techniques are Genetic Engineering and Bioprocess Engineering.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "educational_222",
+          "question": "Who constructed the first recombinant DNA and in which year?",
+          "answer": "Stanley Cohen and Herbert Boyer constructed it in 1972.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "educational_223",
+          "question": "What are restriction enzymes commonly called?",
+          "answer": "They are often called 'molecular scissors'.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "educational_224",
+          "question": "What is the difference between exonucleases and endonucleases?",
+          "answer": "Exonucleases remove nucleotides from DNA ends, while endonucleases cut at specific positions within the DNA.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "educational_225",
+          "question": "[INFERENTIAL] Can any restriction enzyme cut any random sequence of DNA?",
+          "answer": "No, each enzyme recognizes a specific palindromic nucleotide sequence.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "educational_226",
+          "question": "[INFERENTIAL] In the first recombinant DNA experiment, what was the source of the antibiotic-resistance gene?",
+          "answer": "The gene was isolated from the plasmid of the bacterium Salmonella typhimurium.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "educational_227",
+          "question": "What is slash and burn agriculture known as in the North-Eastern states of India?",
+          "answer": "It is known as 'Jhum' agriculture.",
+          "type": "definition",
+          "document": ""
+        },
+        {
+          "id": "educational_228",
+          "question": "Name three important millets grown in India.",
+          "answer": "Jowar, bajra, and ragi are the important millets.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "educational_229",
+          "question": "Define 'globalisation' according to the text.",
+          "answer": "It is the process of integrating a country's economy with the global economy, involving rapid movements of goods, services, and investments between countries.",
+          "type": "definition",
+          "document": ""
+        },
+        {
+          "id": "educational_230",
+          "question": "Why do Multinational Corporations (MNCs) decentralize their production units?",
+          "answer": "They decentralize production to regions with low costs, cheap labor, or abundant resources.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "educational_231",
+          "question": "How did advancements in technology accelerate globalisation?",
+          "answer": "It allowed for considerably speedier and more cost-effective distribution of commodities over great distances, and enabled integration into virtual workspaces.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "educational_232",
+          "question": "What is a 'trade barrier'?",
+          "answer": "A trade barrier is a government-imposed restriction on international trade, such as import taxes.",
+          "type": "definition",
+          "document": ""
+        },
+        {
+          "id": "educational_233",
+          "question": "[INFERENTIAL] Has globalisation reduced the gap between the rich and poor countries?",
+          "answer": "No, the impact has not been uniform, as it has primarily benefited developed countries while developing nations are mostly used for cheap labour.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "educational_234",
+          "question": "What is the primary goal of the World Trade Organisation (WTO)?",
+          "answer": "The WTO aims to liberalise international trade.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "educational_235",
+          "question": "Why did the Indian government initially use trade barriers?",
+          "answer": "The government used them to protect domestic producers and small industrialists from foreign competition.",
+          "type": "factual",
+          "document": ""
+        }
+      ]
+    },
+    {
+      "corpus_id": "government",
+      "name": "Press Information Bureau (PIB) Press Releases",
+      "description": "Government of India press releases on key initiatives",
+      "sources": [
+        {
+          "release": "Strengthening India's Agricultural Backbone",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2098424"
+        },
+        {
+          "release": "Third Advance Estimates 2024-25",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2132263"
+        },
+        {
+          "release": "First Advance Estimates Kharif 2024-25",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2070834"
+        },
+        {
+          "release": "India's Resilient Production Systems",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2245639"
+        },
+        {
+          "release": "Transforming India's Agricultural and Dairy Sectors",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2113351"
+        },
+        {
+          "release": "Ten Years of Digital Progress",
+          "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=154788"
+        },
+        {
+          "release": "PMGDISHA Achievement",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2080854"
+        },
+        {
+          "release": "Empowering Governance through Digital Infrastructure",
+          "url": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=149256"
+        }
+      ],
+      "qa_pairs": [
+        {
+          "id": "govt_001",
+          "question": "What was India's total foodgrain production in 2023-24?",
+          "answer": "Foodgrain production was estimated at 332.3 million tonnes in 2023-24.",
+          "type": "factual",
+          "document": "PIB Agriculture Backbone"
+        },
+        {
+          "id": "govt_002",
+          "question": "What was the Minimum Support Price for paddy and wheat in 2023-24?",
+          "answer": "MSP for paddy was ₹2,300 per quintal and for wheat was ₹2,425 per quintal in 2023-24.",
+          "type": "factual",
+          "document": "PIB Agriculture Backbone"
+        },
+        {
+          "id": "govt_003",
+          "question": "How many mandis were integrated with e-NAM and how many farmers registered?",
+          "answer": "1,410 mandis were integrated with e-NAM across 23 states and 4 UTs. As of 31st December 2024, 1.79 crore farmers and 2.63 lakh traders were registered.",
+          "type": "factual",
+          "document": "PIB Agriculture Backbone"
+        },
+        {
+          "id": "govt_004",
+          "question": "What are the maximum premium rates farmers pay under PMFBY?",
+          "answer": "2% for Kharif food and oilseed crops, 1.5% for Rabi crops, and 5% for annual commercial or horticultural crops. The remaining actuarial premium is shared 50:50 between Centre and States.",
+          "type": "factual",
+          "document": "PIB Agriculture Backbone"
+        },
+        {
+          "id": "govt_005",
+          "question": "What is the PM-PRANAM initiative?",
+          "answer": "PM Programme for Restoration, Awareness Generation, Nourishment, and Amelioration of Mother Earth, which incentivises states to reduce chemical fertiliser use and promotes Nano Urea, Nano DAP, and organic fertilisers.",
+          "type": "factual",
+          "document": "PIB Agriculture Backbone"
+        },
+        {
+          "id": "govt_006",
+          "question": "What was India's record foodgrain production in 2024-25?",
+          "answer": "357.73 million metric tonnes, an increase of 25.43 MMT over the preceding year.",
+          "type": "factual",
+          "document": "PIB Resilient Production"
+        },
+        {
+          "id": "govt_007",
+          "question": "What was the total amount disbursed under PM-KISAN?",
+          "answer": "PM-KISAN disbursed ₹3.46 lakh crore to farmers.",
+          "type": "factual",
+          "document": "PIB Agriculture Backbone"
+        },
+        {
+          "id": "govt_008",
+          "question": "What is the National Mission on Natural Farming and its outlay?",
+          "answer": "A standalone Centrally Sponsored Scheme approved in November 2024 promoting chemical-free farming. Total outlay is ₹2,481 crore (Centre: ₹1,584 crore; States: ₹897 crore) until the 15th Finance Commission.",
+          "type": "factual",
+          "document": "PIB Transforming Agriculture"
+        },
+        {
+          "id": "govt_009",
+          "question": "What was the agriculture budget in 2024-25 versus 2008-09?",
+          "answer": "Increased from ₹11,915.22 crore in 2008-09 to ₹1,22,528.77 crore in 2024-25.",
+          "type": "factual",
+          "document": "PIB Agriculture Backbone"
+        },
+        {
+          "id": "govt_010",
+          "question": "What is the Krishi Rakshak Portal and Helpline?",
+          "answer": "A pan-India toll-free number 14447 with integrated grievance redressal mechanism for farmers to resolve queries and concerns end-to-end.",
+          "type": "factual",
+          "document": "PIB Agriculture Backbone"
+        },
+        {
+          "id": "govt_011",
+          "question": "What share of India's population depends on agriculture for livelihood?",
+          "answer": "Agriculture provides livelihood support to 42.3% of the population and accounts for 18.2% of GDP at current prices.",
+          "type": "factual",
+          "document": "PIB Agriculture Survey"
+        },
+        {
+          "id": "govt_012",
+          "question": "What is the kharif rice production estimated for 2024-25?",
+          "answer": "1199.34 LMT (lakh metric tonnes), higher by 66.75 LMT than the previous year and 114.83 LMT higher than average.",
+          "type": "factual",
+          "document": "PIB Kharif Estimates"
+        },
+        {
+          "id": "govt_013",
+          "question": "What is the kharif maize production for 2024-25?",
+          "answer": "245.41 LMT.",
+          "type": "factual",
+          "document": "PIB Kharif Estimates"
+        },
+        {
+          "id": "govt_014",
+          "question": "What is the total kharif oilseeds production estimated for 2024-25?",
+          "answer": "257.45 LMT, higher by 15.83 LMT than the previous year.",
+          "type": "factual",
+          "document": "PIB Kharif Estimates"
+        },
+        {
+          "id": "govt_015",
+          "question": "What is the production of sugarcane estimated for 2024-25?",
+          "answer": "4,399.30 lakh tonnes.",
+          "type": "factual",
+          "document": "PIB Kharif Estimates"
+        },
+        {
+          "id": "govt_016",
+          "question": "How many farmers were enrolled under PM Kisan Maandhan Yojana as of July 2024?",
+          "answer": "23.41 lakh farmers were enrolled as of 07 July 2024 under the pension scheme that offers ₹3,000 monthly to enrolled farmers above 60 years of age.",
+          "type": "factual",
+          "document": "PIB Agriculture Survey"
+        },
+        {
+          "id": "govt_017",
+          "question": "What is the average annual growth rate of India's agricultural sector from FY17 to FY23?",
+          "answer": "5 per cent annually, demonstrating resilience despite challenges.",
+          "type": "factual",
+          "document": "PIB Agriculture Survey"
+        },
+        {
+          "id": "govt_018",
+          "question": "What is the Per Drop More Crop (PDMC) initiative?",
+          "answer": "PDMC is a component of Pradhan Mantri Krishi Sinchayee Yojana (PMKSY) launched in FY16 to promote water efficiency through micro irrigation. Financial assistance of 55% is provided for small/marginal farmers and 45% for others.",
+          "type": "factual",
+          "document": "PIB Agriculture Survey"
+        },
+        {
+          "id": "govt_019",
+          "question": "How many farmers were insured under PMFBY in 2024-25?",
+          "answer": "4.19 crore farmers were insured during 2024-25, covering 6.2 crore hectares.",
+          "type": "factual",
+          "document": "PIB Resilient Production"
+        },
+        {
+          "id": "govt_020",
+          "question": "What was India's horticulture production in 2024-25?",
+          "answer": "362.08 million tonnes total, comprising approximately 114.51 MT of fruits, 219.67 MT of vegetables, and 33.54 MT from other horticultural crops.",
+          "type": "factual",
+          "document": "PIB Resilient Production"
+        },
+        {
+          "id": "govt_021",
+          "question": "How many Custom Hiring Centres were established between 2014-15 and 2025-26?",
+          "answer": "27,554 Custom Hiring Centres were established to enhance smallholder access to farm mechanisation services.",
+          "type": "factual",
+          "document": "PIB Resilient Production"
+        },
+        {
+          "id": "govt_022",
+          "question": "How many Kisan Credit Card accounts were operative as of March 2025?",
+          "answer": "7.72 crore operative Kisan Credit Card accounts were in operation as of 31 March 2025.",
+          "type": "factual",
+          "document": "PIB Resilient Production"
+        },
+        {
+          "id": "govt_023",
+          "question": "How many natural farming clusters expanded under the natural farming mission?",
+          "answer": "Natural farming expanded to 17,632 clusters covering 6.39 lakh hectares, with 15.79 lakh farmers enrolled.",
+          "type": "factual",
+          "document": "PIB Resilient Production"
+        },
+        {
+          "id": "govt_024",
+          "question": "How many farmer queries were handled by Kisan Call Centres in 2024-25?",
+          "answer": "Kisan Call Centres handled 30.65 lakh farmer queries in 2024-25.",
+          "type": "factual",
+          "document": "PIB Resilient Production"
+        },
+        {
+          "id": "govt_025",
+          "question": "What was India's foreign exchange savings from ethanol blending as of August 2025?",
+          "answer": "Ethanol blending saved over ₹1.44 lakh crore in foreign exchange as of August 2025.",
+          "type": "factual",
+          "document": "PIB Resilient Production"
+        },
+        {
+          "id": "govt_026",
+          "question": "When was Digital India launched and by whom?",
+          "answer": "Digital India was launched on 1st July 2015 by Prime Minister Narendra Modi to use technology to make life easier for every Indian.",
+          "type": "factual",
+          "document": "PIB Digital India"
+        },
+        {
+          "id": "govt_027",
+          "question": "What was India's digital economy contribution to national income in 2022-23?",
+          "answer": "11.74% of national income, projected to grow to 13.42% by 2024-25.",
+          "type": "factual",
+          "document": "PIB Digital India"
+        },
+        {
+          "id": "govt_028",
+          "question": "How much have UPI transactions grown to in April 2025?",
+          "answer": "Over 1,867.7 crore transactions worth ₹24.77 lakh crore were carried out using UPI in April 2025 alone, with about 460 million users and 65 million merchants.",
+          "type": "factual",
+          "document": "PIB Digital India"
+        },
+        {
+          "id": "govt_029",
+          "question": "What share of global real-time transactions did India account for in 2023?",
+          "answer": "India accounted for 49% of global real-time transactions in 2023, according to the ACI Worldwide Report 2024.",
+          "type": "factual",
+          "document": "PIB Digital India"
+        },
+        {
+          "id": "govt_030",
+          "question": "How many candidates were enrolled and trained under PMGDISHA?",
+          "answer": "Approximately 7.35 crore candidates were enrolled, 6.39 crore trained, and 4.77 crore certified by 31 March 2024 under one of the world's largest digital literacy initiatives.",
+          "type": "factual",
+          "document": "PIB PMGDISHA"
+        },
+        {
+          "id": "govt_031",
+          "question": "What was the original target of PMGDISHA and was it met?",
+          "answer": "The aim was to reach 6 crore rural households (one person per household). The scheme exceeded the target with 6.39 crore individuals trained as of March 31, 2024.",
+          "type": "factual",
+          "document": "PIB PMGDISHA"
+        },
+        {
+          "id": "govt_032",
+          "question": "What 5 modules did PMGDISHA training cover?",
+          "answer": "Introduction to digital devices, operating digital devices, introduction to the internet, communications using the internet, and applications of internet (citizen-centric services and digital cashless transactions).",
+          "type": "factual",
+          "document": "PIB PMGDISHA"
+        },
+        {
+          "id": "govt_033",
+          "question": "How many BharatNet Gram Panchayats had high-speed internet by January 2025?",
+          "answer": "BharatNet brought high-speed internet to over 2.18 lakh Gram Panchayats with 6.92 lakh km of optical fibre cable laid.",
+          "type": "factual",
+          "document": "PIB Digital India"
+        },
+        {
+          "id": "govt_034",
+          "question": "How many Aadhaar IDs have been generated as of April 2025?",
+          "answer": "142 crore Aadhaar IDs have been generated as of April 2025.",
+          "type": "factual",
+          "document": "PIB Digital India"
+        },
+        {
+          "id": "govt_035",
+          "question": "What is GeM and what was its GMV in FY 2024-25?",
+          "answer": "Government e-Marketplace (GeM), launched in 2016, recorded a Gross Merchandise Value of ₹4.09 lakh crore in just 10 months of FY 2024-25, with over 1.6 lakh government buyers and 22.5 lakh+ sellers.",
+          "type": "factual",
+          "document": "PIB Digital India"
+        },
+        {
+          "id": "govt_036",
+          "question": "What is the IndiaAI Mission and its budget?",
+          "answer": "Approved on 7 March 2024, IndiaAI Mission aims to build a strong and inclusive AI ecosystem with a budget of ₹10,371.92 crore over five years. By 30 May 2025, India's national compute power crossed 34,000 GPUs.",
+          "type": "factual",
+          "document": "PIB Digital India"
+        },
+        {
+          "id": "govt_037",
+          "question": "How did wireless data costs change between 2014 and 2022?",
+          "answer": "Wireless data cost dropped from ₹308/GB in 2014 to ₹9.34/GB in 2022, making digital services significantly more affordable.",
+          "type": "factual",
+          "document": "PIB Digital Decade"
+        },
+        {
+          "id": "govt_038",
+          "question": "How many 5G towers were set up in India and what district coverage was achieved?",
+          "answer": "In 22 months after 5G launched in October 2022, India set up 4.74 lakh 5G towers, covering 99.6% of districts.",
+          "type": "factual",
+          "document": "PIB Digital India"
+        },
+        {
+          "id": "govt_039",
+          "question": "How many DigiLocker users are registered?",
+          "answer": "Currently, 67 crore users are registered on DigiLocker, with more than 967 crore documents issued through the platform.",
+          "type": "factual",
+          "document": "PIB Digital India Services"
+        },
+        {
+          "id": "govt_040",
+          "question": "How many services does UMANG provide?",
+          "answer": "UMANG mobile application offers more than 2,446 services with over 10.51 crore registered users and 741 crore transactions completed.",
+          "type": "factual",
+          "document": "PIB Digital India Services"
+        },
+        {
+          "id": "govt_041",
+          "question": "How did India rank in the Network Readiness Index 2024?",
+          "answer": "India ranked 49th in the NRI 2024, up from 60th in 2023, marking a leap of eleven positions with a score of 53.63 (up from 49.93).",
+          "type": "factual",
+          "document": "PIB NRI 2024"
+        },
+        {
+          "id": "govt_042",
+          "question": "How did the e-NAM portal expand and what is its trade volume?",
+          "answer": "Total volume of 11.02 crore MT and 42.89 crore numbers (bamboo, betel leaves, coconut, lemon & sweet corn) collectively worth approximately ₹4.01 lakh crore of trade has been recorded on e-NAM platform.",
+          "type": "factual",
+          "document": "PIB Agriculture Backbone"
+        },
+        {
+          "id": "govt_043",
+          "question": "What is the Agricultural Infrastructure Fund and how much has been mobilized?",
+          "answer": "The AIF was launched with an objective to mobilize medium-long term debt financing for post-harvest infrastructure. Sanctioned projects mobilized investment of ₹86,798 Crore in agriculture sector with ₹52,738 crore sanctioned under the scheme.",
+          "type": "factual",
+          "document": "PIB Agriculture Backbone"
+        },
+        {
+          "id": "govt_044",
+          "question": "What is millet production in 2023-24 and how did productivity change?",
+          "answer": "Millet production reached 175.72 lakh tonnes in 2023-24 (final estimate), up from 173.21 lakh tonnes in 2022-23. Productivity increased by 7% from 1248 Kg/ha to 1337 Kg/ha between 2019 and 2024.",
+          "type": "factual",
+          "document": "PIB Agriculture Backbone"
+        },
+        {
+          "id": "govt_045",
+          "question": "What is the Pradhan Mantri Rashtriya Krishi Vikas Yojana (PM-RKVY)?",
+          "answer": "PM-RKVY is one of two umbrella schemes approved by the Union Cabinet on October 3, 2024, that rationalized all Centrally Sponsored Schemes operating under the Ministry of Agriculture and Farmer's Welfare.",
+          "type": "factual",
+          "document": "PIB Transforming Agriculture"
+        },
+        {
+          "id": "govt_046",
+          "question": "What was approved under the National Mission on Edible Oils - Oilseeds?",
+          "answer": "On October 3, 2024, the Union Cabinet approved the National Mission on Edible Oils – Oilseeds with a financial outlay of ₹10,103 crore.",
+          "type": "factual",
+          "document": "PIB Transforming Agriculture"
+        },
+        {
+          "id": "govt_047",
+          "question": "What is the share of small and marginal farmers accessing agricultural loans?",
+          "answer": "The proportion of small and marginal farmers accessing agriculture loans grew from 57% in 2014-15 to 76% in 2023-24.",
+          "type": "factual",
+          "document": "PIB Agriculture Backbone"
+        },
+        {
+          "id": "govt_048",
+          "question": "What was the agricultural credit disbursement in FY 2024-25?",
+          "answer": "Ground-level agricultural credit disbursement reached ₹28.67 lakh crore in FY 2024-25, reflecting structural expansion of institutional finance to the farm sector.",
+          "type": "factual",
+          "document": "PIB Resilient Production"
+        },
+        {
+          "id": "govt_049",
+          "question": "How many ineligible ration cards were removed using digital systems?",
+          "answer": "Over 5.87 crore ineligible ration card holders were removed, and 4.23 crore duplicate or fake LPG connections were eliminated through Aadhaar-based clean-up of beneficiary databases.",
+          "type": "factual",
+          "document": "PIB Digital Decade"
+        },
+        {
+          "id": "govt_050",
+          "question": "[INFERENTIAL] Why might the 50:50 Centre-State funding ratio for PMFBY (changed to 90:10 for NER and Hilly States) signal an equity consideration in policy design?",
+          "answer": "Because Northeast and Hilly states have weaker fiscal capacity and more challenging agricultural conditions; the 90:10 ratio explicitly reduces their financial burden so they can offer the same crop insurance protection to farmers without bankrupting their state budgets.",
+          "type": "inferential",
+          "document": "PIB Agriculture Backbone"
+        },
+        {
+          "id": "government_201",
+          "question": "[INFERENTIAL] Does an RTI application regarding an illegal detention have the same deadline as a request for budget records?",
+          "answer": "No, if the matter involves life and liberty, the deadline is shortened to 48 hours instead of the standard 30 days.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "government_202",
+          "question": "What is the usual fee to file an RTI application?",
+          "answer": "The standard fee is Rs. 10.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_203",
+          "question": "Who is exempted from paying the RTI application fee?",
+          "answer": "Applicants belonging to the Below Poverty Line (BPL) category do not have to pay the fee.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_204",
+          "question": "What constitutes a 'branch office'?",
+          "answer": "A branch office is any place of work described as a branch by an establishment, or any establishment carrying out substantially the same activity as the head office.",
+          "type": "definition",
+          "document": ""
+        },
+        {
+          "id": "government_205",
+          "question": "[INFERENTIAL] If a person buys a sewing machine exclusively to earn a living through self-employment, are they considered to be using it for a 'commercial purpose'?",
+          "answer": "No, using goods exclusively to earn a livelihood through self-employment is excluded from the definition of a commercial purpose.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "government_206",
+          "question": "What specific consumer right addresses dangerous products?",
+          "answer": "Consumers have the right to be protected against the marketing of goods, products, or services that are hazardous to life and property.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_207",
+          "question": "Define 'endorsement' in relation to an advertisement.",
+          "answer": "An endorsement is any message, verbal statement, demonstration, or depiction of an individual's identifiable personal characteristics.",
+          "type": "definition",
+          "document": ""
+        },
+        {
+          "id": "government_208",
+          "question": "[INFERENTIAL] Why does a curry stain on a white cloth turn reddish-brown when scrubbed with soap?",
+          "answer": "The stain turns reddish-brown because turmeric acts as a natural indicator and reacts to the basic nature of the soap.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "government_209",
+          "question": "What is the role of an oxidising agent in a chemical reaction?",
+          "answer": "An oxidising agent acts as an acceptor of electrons.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_210",
+          "question": "[INFERENTIAL] Can a farmer receive PM-KISAN benefits without linking their bank account to Aadhaar?",
+          "answer": "No, linking bank accounts with Aadhaar is a mandatory requirement to receive benefits.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "government_211",
+          "question": "How much money has been disbursed to eligible farmer families through the first 21 instalments?",
+          "answer": "More than ₹4.27 lakh crores have been disbursed through 21 instalments.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_212",
+          "question": "What percentage of overall PM-KISAN beneficiaries are women?",
+          "answer": "More than 25 percent of the beneficiaries are women.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_213",
+          "question": "Which specific systems can farmers use to register grievances related to the PM-KISAN scheme?",
+          "answer": "Farmers can use the PM-KISAN portal and the Centralized Public Grievance Redressal and Monitoring System (CPGRAMS).",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_214",
+          "question": "[INFERENTIAL] Did the financial assistance from PM-KISAN increase or decrease farmers' dependence on informal loans?",
+          "answer": "It decreased their dependence, resulting in a reduced reliance on informal credit sources during emergencies.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "government_215",
+          "question": "[INFERENTIAL] Will agricultural research priorities in the future be dictated solely by central government directives?",
+          "answer": "No, research priorities must be informed by ground realities and localized research rather than just central directives.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "government_216",
+          "question": "What specific crop will receive a dedicated Action Plan as part of the targeted follow-up actions?",
+          "answer": "Soybean will receive a dedicated Action Plan.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_217",
+          "question": "[INFERENTIAL] Is the Ministry planning to loosen or tighten regulations surrounding the Seed Act?",
+          "answer": "The Ministry is planning to tighten regulations by strengthening the Seed Act and ensuring stringent quality control mechanisms.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "government_218",
+          "question": "What five criteria must consent meet to be valid for data processing?",
+          "answer": "Consent must be free, specific, informed, unconditional, and unambiguous.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_219",
+          "question": "At what age does an individual stop being considered a 'child' under this Act?",
+          "answer": "Individuals are considered children until they reach eighteen years of age.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_220",
+          "question": "[INFERENTIAL] Was the sense of a shared European identity a natural occurrence that had always existed?",
+          "answer": "No, it was forged through struggles and the deliberate actions of leaders and common people.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "government_221",
+          "question": "What is the 2030 production target for Green Hydrogen in India?",
+          "answer": "The target is a production capacity of 5 Million Metric Tonnes (MMT) per annum.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_222",
+          "question": "What does the SIGHT program provide incentives for?",
+          "answer": "It provides financial incentives for the domestic manufacturing of electrolysers and the production of Green Hydrogen.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_223",
+          "question": "Define 'Green Hydrogen' according to the Indian standards mentioned.",
+          "answer": "It is hydrogen produced from renewable energy with emission levels not exceeding 2 kg of CO2 equivalent per kg of H2 produced.",
+          "type": "definition",
+          "document": ""
+        },
+        {
+          "id": "government_224",
+          "question": "What renewable energy capacity addition is associated with the 2030 hydrogen target?",
+          "answer": "An addition of about 125 GW of renewable energy capacity is expected.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_225",
+          "question": "[INFERENTIAL] Does India aim to be solely a consumer of Green Hydrogen?",
+          "answer": "No, India aims to be a global hub for production, usage, and export.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "government_226",
+          "question": "What is the 'Viksit Bharat' target for farmer participation in Natural Farming by 2027?",
+          "answer": "The goal is to bring 1 crore farmers into Natural Farming.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_227",
+          "question": "Define Genetic Engineering.",
+          "answer": "It involves altering DNA or RNA chemistry to change the characteristics of a host organism.",
+          "type": "definition",
+          "document": ""
+        },
+        {
+          "id": "government_228",
+          "question": "Define gel electrophoresis.",
+          "answer": "It is a technique used to separate DNA fragments based on their size.",
+          "type": "definition",
+          "document": ""
+        },
+        {
+          "id": "government_229",
+          "question": "Why does DNA move through the gel during electrophoresis?",
+          "answer": "DNA move because they are negatively charged molecules.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_230",
+          "question": "What is the PM Gatishakti National Master Plan?",
+          "answer": "It is a digital platform for integrated planning and coordinated implementation of infrastructure connectivity projects across 16 Ministries.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_231",
+          "question": "What is the goal for logistics costs in India by 2030?",
+          "answer": "The goal is to reduce logistics costs to approximately 8% of GDP.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_232",
+          "question": "Define the role of the Unified Logistics Interface Platform (ULIP) within Gatishakti.",
+          "answer": "ULIP provides real-time tracking of cargo across different modes of transport.",
+          "type": "definition",
+          "document": ""
+        },
+        {
+          "id": "government_233",
+          "question": "How often does the Network Planning Group (NPG) meet and why?",
+          "answer": "They meet bi-weekly to evaluate infrastructure projects to ensure alignment with the Master Plan and avoid duplication.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_234",
+          "question": "How many industrial clusters and SEZs does the plan aim to provide multi-modal connectivity to?",
+          "answer": "It aims to provide connectivity to more than 1,200 clusters and SEZs.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_235",
+          "question": "[INFERENTIAL] Does PM Gatishakti focus exclusively on transport infrastructure like roads and rails?",
+          "answer": "No, it also includes 'social infrastructure' like schools and hospitals to serve community needs.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "government_236",
+          "question": "Who are the members of the committee that evaluates infrastructure projects on the platform?",
+          "answer": "The Network Planning Group (NPG).",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_237",
+          "question": "[INFERENTIAL] Why is reducing logistics costs from 13-14% to 8% important for India?",
+          "answer": "It is intended to make Indian products more competitive on a global scale.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "government_238",
+          "question": "What certificate is required to operate a drone for agricultural purposes in India?",
+          "answer": "The pilot must hold a valid Remote Pilot Certificate (RPC) issued by a DGCA-approved training organization.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_239",
+          "question": "Apart from crop management, name two other uses for drones mentioned in the text.",
+          "answer": "Drones are used for 'Locust Control' and 'Crop Insurance' surveys.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_240",
+          "question": "[INFERENTIAL] Can a drone help a farmer receive insurance payouts faster after a flood?",
+          "answer": "Yes, drones are used for insurance surveys to provide faster and more accurate damage assessments.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "government_241",
+          "question": "What is the standard duration of the automatic moratorium against debt recovery actions?",
+          "answer": "The Code provides for an automatic moratorium of 180 days.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_242",
+          "question": "[INFERENTIAL] Can the standard moratorium period of 180 days be extended indefinitely if creditors cannot agree?",
+          "answer": "No, the moratorium can only be extended by a further maximum period of 90 days, and only in exceptional circumstances.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "government_243",
+          "question": "What constitutes a 'Financial debt'?",
+          "answer": "It is a debt extended against consideration for the time value of money, which includes transactions having the commercial effect of a borrowing, guarantees, or indemnities.",
+          "type": "definition",
+          "document": ""
+        },
+        {
+          "id": "government_244",
+          "question": "Who holds the power of commercial decision to revive or liquidate a company under this Code?",
+          "answer": "The creditors hold the power to make the commercial decision to revive or liquidate the company, rather than the courts.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_245",
+          "question": "What percentage of creditors' approval is required to appoint an interim resolution professional if no RP is initially proposed?",
+          "answer": "It must be approved by 75% of the creditors in the creditors meeting.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_246",
+          "question": "What is Primitive Subsistence Farming?",
+          "answer": "It is a type of farming practiced on small patches of land using primitive tools and family or community labor, heavily dependent on monsoon and natural soil fertility.",
+          "type": "definition",
+          "document": ""
+        },
+        {
+          "id": "government_247",
+          "question": "[INFERENTIAL] Why are pulses often grown in rotation with cereal crops?",
+          "answer": "Because pulses are leguminous crops that help restore soil fertility through nitrogen fixation.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "government_248",
+          "question": "[INFERENTIAL] If soil fertility naturally decreases on a patch of land used for Primitive Subsistence Farming, what is the farmer's immediate solution?",
+          "answer": "The farmer abandons that land and shifts to clear a new patch of land, allowing the old patch to naturally replenish its nutrients.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "government_249",
+          "question": "What is the target number of additional beneficiaries to be supported under the PMAY-U 2.0 Mission over the next five years?",
+          "answer": "The mission aims to support 1 crore additional eligible beneficiaries.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_250",
+          "question": "What is the Interest Subsidy Scheme (ISS) vertical in PMAY-U 2.0?",
+          "answer": "It is a scheme providing an interest subsidy at 4.0% on the first ₹8 lakh of a home loan (up to ₹25 lakh) for eligible households.",
+          "type": "definition",
+          "document": ""
+        },
+        {
+          "id": "government_251",
+          "question": "What is the maximum release amount of interest subsidy provided under the ISS vertical?",
+          "answer": "The maximum subsidy release is ₹1.80 lakh, provided in five annual instalments.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_252",
+          "question": "[INFERENTIAL] Can an urban household with an annual income of ₹15 lakh apply for the Beneficiary-Led Construction (BLC) subsidy?",
+          "answer": "No, households earning ₹12-18 lakh fall into the MIG-2 category, which is only eligible for the Interest Subsidy Scheme, not the direct construction subsidy.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "government_253",
+          "question": "What are the four specific verticals through which PMAY-U 2.0 is implemented?",
+          "answer": "The four verticals are Beneficiary Led Construction (BLC), Affordable Housing in Partnership (AHP), Affordable Rental Housing (ARH), and the Interest Subsidy Scheme (ISS).",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_254",
+          "question": "Under PMAY-U 2.0, whose name must the house be registered in for EWS and LIG beneficiaries?",
+          "answer": "The house must be registered in the woman's name or jointly with her husband.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_255",
+          "question": "[INFERENTIAL] If a beneficiary currently rents an apartment but owns a completed pucca house in another Indian city, are they eligible for PMAY-U 2.0?",
+          "answer": "No, eligibility requires that the family does not own a pucca house in any city in India under any name.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "government_256",
+          "question": "What action did the Government of India take in September 2025 to enhance housing affordability?",
+          "answer": "The government rationalized GST rates on key construction materials like cement and bricks, as well as construction-related services.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_257",
+          "question": "What is the purpose of the Credit Guarantee Fund Trust for Low-Income Housing (CGRFTLIH) scheme?",
+          "answer": "It aims to enhance credit accessibility by extending guarantees on housing loans taken by eligible EWS/LIG households from commercial banks or finance companies.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_258",
+          "question": "[INFERENTIAL] Can a rural beneficiary receive their PMAY-G subsidy instalments if they refuse to link their Aadhaar to their bank account?",
+          "answer": "No, Aadhaar-based Direct Benefit Transfer is mandatory, meaning an unlinked account will block the release of any instalments.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "government_259",
+          "question": "Out of the assessed districts, how many were identified as vulnerable to climate change?",
+          "answer": "310 districts were identified as vulnerable.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_260",
+          "question": "In what year did India liberalise its trade?",
+          "answer": "India liberalised its trade in 1991.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_261",
+          "question": "[INFERENTIAL] Do relaxed labour laws improve long-term job security for factory workers?",
+          "answer": "No, flexible labour laws allow companies to hire workers for short periods only during high pressure, which reduces their job security.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "government_262",
+          "question": "Where and when was the India-AI Impact Summit 2026 inaugurated?",
+          "answer": "It was inaugurated on 16 February 2026 in New Delhi at Bharat Mandapam.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_263",
+          "question": "What are the three foundational pillars of the AI Impact Summit?",
+          "answer": "The pillars are People, Planet, and Progress.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_264",
+          "question": "How many GPUs have been onboarded through the national compute facility under the IndiaAI Mission so far?",
+          "answer": "Over 38,000 GPUs have been onboarded.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_265",
+          "question": "Define 'Digital Public Infrastructure' (DPI).",
+          "answer": "DPI refers to foundational digital systems that are accessible, secure, and interoperable, supporting essential public services.",
+          "type": "definition",
+          "document": ""
+        },
+        {
+          "id": "government_266",
+          "question": "[INFERENTIAL] Is the AIKosh platform empty or purely conceptual?",
+          "answer": "No, it is highly active and already hosts more than 9,500 datasets and 273 sectoral models.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "government_267",
+          "question": "What is the total planned financial allocation for the IndiaAI Mission?",
+          "answer": "The Government has allocated over ₹10,300 crore.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_268",
+          "question": "How many additional high-end GPUs are planned to be added to expand India's compute capacity?",
+          "answer": "An additional 20,000 high-end GPUs are planned to be added.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_269",
+          "question": "[INFERENTIAL] Does the India AI Governance framework ignore the dangers of AI in favor of rapid innovation?",
+          "answer": "No, it adopts a principle-based approach designed to promote innovation while actively mitigating societal risks.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "government_270",
+          "question": "What percentage of India's population is under the age of 35?",
+          "answer": "Over 65% of the population is under the age of 35.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_271",
+          "question": "What specific creative technologies initiative was supported by the Union Budget 2026-27 for schools and colleges?",
+          "answer": "The budget supported the establishment of AI-aligned Content Creator Labs in 15,000 schools and 500 colleges.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_272",
+          "question": "What is the total planned investment for the holistic development of the fisheries sector under PMMSY?",
+          "answer": "The total investment is ₹20,050 crore.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_273",
+          "question": "What is the fish production target set for 2024-25 under the PMMSY?",
+          "answer": "The target is 22 million metric tons.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_274",
+          "question": "What is the PMMSY target for aquaculture productivity per hectare?",
+          "answer": "The target is to enhance productivity to 5 tons per hectare.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_275",
+          "question": "What is the export earnings target for the fisheries sector by 2024-25?",
+          "answer": "The target is to double export earnings to ₹1,00,000 crores.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_276",
+          "question": "How many direct and indirect employment opportunities is the scheme projected to generate?",
+          "answer": "It is projected to generate 55 lakh employment opportunities.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_277",
+          "question": "What budgetary support was allocated to the Department of Fisheries in the BE for 2026-27?",
+          "answer": "A budgetary support of Rs. 2500.00 crore was allocated.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_278",
+          "question": "[INFERENTIAL] Does the PMMSY scheme only focus on producing more fish to export abroad?",
+          "answer": "No, it also aims to augment domestic fish consumption from 5 kg to 12 kg per capita.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "government_279",
+          "question": "What is the target for reducing post-harvest losses in the fisheries sector?",
+          "answer": "The target is to reduce losses from the reported 20-25% to about 10%.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "government_280",
+          "question": "[INFERENTIAL] Are fishermen left without income support if the government bans fishing for a certain time of the year?",
+          "answer": "No, the scheme provides financial assistance for livelihood and nutritional support during the annual fishing ban period.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "government_281",
+          "question": "Name three categories of intended beneficiaries under the PMMSY.",
+          "answer": "Beneficiaries include Fishers, Fish farmers, and Self Help Groups (SHGs).",
+          "type": "factual",
+          "document": ""
+        }
+      ]
+    },
+    {
+      "corpus_id": "agricultural",
+      "name": "ICAR Crop Advisories and Research",
+      "description": "Indian Council of Agricultural Research advisories and IPM modules",
+      "sources": [
+        {
+          "advisory": "ICAR-IIWBR Crop Protection Programme",
+          "url": "https://iiwbr.icar.gov.in/crop-protection/"
+        },
+        {
+          "advisory": "ICAR-IIWBR Wheat Crop Health Newsletter Jan 2024",
+          "url": "https://iiwbr.org.in/wp-content/uploads/2024/01/Forth-Major-Advisory-16-30-Jan-2024.pdf"
+        },
+        {
+          "advisory": "ICAR-NRRI Rice IPM Modules",
+          "url": "https://www.researchgate.net/publication/381707606_Important_Pests_and_Diseases_of_Rice"
+        },
+        {
+          "advisory": "ICAR-CISH Mango Powdery Mildew Advisory March 2025",
+          "url": "https://www.global-agriculture.com/farming-agriculture/preventing-powdery-mildew-in-mango-orchards-icar-cish-releases-advisory/"
+        },
+        {
+          "advisory": "ICAR Mango IPM Bio-rational Perspective 2026",
+          "url": "https://epubs.icar.org.in/index.php/IndHort/article/view/177207"
+        },
+        {
+          "advisory": "AICRP Wheat Workshop 2024 Proceedings",
+          "url": "http://www.aicrpwheatbarleyicar.in/wp-content/uploads/2024/10/AICRP-Workshop-Proceeding-2024.pdf"
+        },
+        {
+          "advisory": "IARI Mango Pest Advisory June 2025",
+          "url": "https://www.global-agriculture.com/farming-agriculture/better-mango-yield-through-effective-disease-and-pest-management-experts-share-essential-tips/"
+        }
+      ],
+      "qa_pairs": [
+        {
+          "id": "agri_001",
+          "question": "What is pink stem borer and in which cropping system is it more frequent?",
+          "answer": "Pink stem borer is an insect pest more frequent in fields under the rice-wheat cropping system, especially where wheat is sown using zero tillage.",
+          "type": "factual",
+          "document": "ICAR-IIWBR Crop Protection"
+        },
+        {
+          "id": "agri_002",
+          "question": "What is the chemical recommendation for managing pink stem borer in wheat?",
+          "answer": "Foliar spray of quinalphos (Ecalux) at 800 ml per acre as soon as the pest is observed. Irrigation also helps reduce damage.",
+          "type": "factual",
+          "document": "ICAR-IIWBR Crop Protection"
+        },
+        {
+          "id": "agri_003",
+          "question": "Which regions of India are particularly affected by ear cockle disease?",
+          "answer": "Ear cockle is important in eastern parts of India, particularly eastern UP, Bihar, and Jharkhand. Farmers should use gall-free seed and adopt the floatation technique to separate galls from infested seed lots.",
+          "type": "factual",
+          "document": "ICAR-IIWBR Crop Protection"
+        },
+        {
+          "id": "agri_004",
+          "question": "Have there been wheat or barley rust epidemics in India in recent years?",
+          "answer": "No. Due to vigilance, coordination by ICAR/IIWBR and SAUs, monitoring of pathotypes, and deployment of rust-resistant varieties, there have been no wheat or barley rust epidemics in recent years.",
+          "type": "factual",
+          "document": "ICAR-IIWBR Crop Protection"
+        },
+        {
+          "id": "agri_005",
+          "question": "How is yellow rust identified in wheat?",
+          "answer": "By yellow stripes on leaves and sheath; yellow powder comes out on fingers when infected leaves are touched. The disease starts as small foci and spreads rapidly via wind dispersal under favourable weather.",
+          "type": "factual",
+          "document": "ICAR-IIWBR Crop Protection"
+        },
+        {
+          "id": "agri_006",
+          "question": "What was the result of validating the IPM module at Sigmapur for non-Basmati rice?",
+          "answer": "The trial over four kharif seasons (2010-2013) achieved 47.1% yield enhancement and 26.47% improvement in benefit-cost ratio over farmer practice, with additional income of ₹9,857 per hectare.",
+          "type": "factual",
+          "document": "ICAR-NRRI Rice IPM"
+        },
+        {
+          "id": "agri_007",
+          "question": "What was the rice yield difference between IPM and farmer practice in Khurda district?",
+          "answer": "Rice yield was 5,600 kg per hectare in IPM versus 4,900 kg per hectare in farmer practice in Nagapur and Basudeipur villages of Khurda district during rabi 2017.",
+          "type": "factual",
+          "document": "ICAR-NRRI Rice IPM"
+        },
+        {
+          "id": "agri_008",
+          "question": "What pathogen causes Karnal Bunt disease in wheat?",
+          "answer": "Tilletia indica (a fungus). ICAR-IIWBR has sequenced the genome of this indigenous pathogen.",
+          "type": "factual",
+          "document": "ICAR-IIWBR Crop Protection"
+        },
+        {
+          "id": "agri_009",
+          "question": "Why is ICT-based e-pest monitoring important?",
+          "answer": "It has become an important component for area-wise implementation of IPM at state and national levels, enabling technology-driven pest management at scale.",
+          "type": "factual",
+          "document": "ICAR-NRRI Rice IPM"
+        },
+        {
+          "id": "agri_010",
+          "question": "[INFERENTIAL] Why is early detection particularly emphasized for yellow rust management?",
+          "answer": "Because yellow rust spreads through wind dispersal and rapidly expands from small foci under favourable weather. Without early detection, the disease can spread before chemical or other interventions are effective, causing widespread crop damage.",
+          "type": "inferential",
+          "document": "ICAR-IIWBR Crop Protection"
+        },
+        {
+          "id": "agri_011",
+          "question": "What is Conservation Agriculture and why is it important in the Indo-Gangetic Plains?",
+          "answer": "Conservation Agriculture (CA) is essential for sustainable agriculture systems, especially in the Indo-Gangetic Plains (IGP) including the Northwestern and Northeastern Plains, which is a strategically important location for India's food security.",
+          "type": "factual",
+          "document": "AICRP Wheat Workshop 2024"
+        },
+        {
+          "id": "agri_012",
+          "question": "What was the incidence of Fusarium Head Blight in January 2024?",
+          "answer": "Higher incidence of Fusarium Head Blight was recorded at Bagalkote and Belagavi districts at 30-40% during the second fortnight of January 2024.",
+          "type": "factual",
+          "document": "ICAR-IIWBR Wheat Newsletter Jan 2024"
+        },
+        {
+          "id": "agri_013",
+          "question": "What is the most important fungal disease affecting mango panicles?",
+          "answer": "Powdery mildew, caused by Oidium mangiferae, is the most important disease, capable of inflicting 30-90% crop loss in some years.",
+          "type": "factual",
+          "document": "ICAR Mango IPM"
+        },
+        {
+          "id": "agri_014",
+          "question": "What chemicals does ICAR-CISH recommend for controlling powdery mildew in mango?",
+          "answer": "Tebuconazole + trifloxystrobin (0.05%), hexaconazole (0.1%), or sulfur WDG (80%) at 0.2% are recommended sprays. Treatment should be initiated if more than 10% of panicles are infected.",
+          "type": "factual",
+          "document": "ICAR-CISH Mango Advisory"
+        },
+        {
+          "id": "agri_015",
+          "question": "What pest is considered the most serious for mango worldwide?",
+          "answer": "The mango hopper. Of 18 known species, three are of global economic importance: Amritodus atkinsoni, Idioscopus clypealis, and Idioscopus niveosparsus.",
+          "type": "factual",
+          "document": "ICAR Mango Pest Disease"
+        },
+        {
+          "id": "agri_016",
+          "question": "How does the mango mealy bug damage trees?",
+          "answer": "Both nymphs and adult females suck sap from tender leaves, shoots, and inflorescences, causing infested parts to dry. They are covered in white waxy powder making contact pesticides less effective. Females lay eggs in soil near tree trunks where eggs remain dormant for 6-7 months.",
+          "type": "factual",
+          "document": "ICAR Mango Pest Disease"
+        },
+        {
+          "id": "agri_017",
+          "question": "How can farmers create a mechanical barrier against mango mealy bugs?",
+          "answer": "Wrap tree trunks with a 30 cm wide polythene band at about 30 cm above ground level and apply grease. Ploughing and periodic flooding of orchard soil during October-November can also destroy mealybug eggs.",
+          "type": "factual",
+          "document": "ICAR Mango Pest Disease"
+        },
+        {
+          "id": "agri_018",
+          "question": "Which biological control agents work against mango hoppers?",
+          "answer": "Predators Mallada boninensis and Chrysopa lacciperda, and the egg parasite Polynema sp., can keep hopper populations below damaging levels.",
+          "type": "factual",
+          "document": "ICAR Mango Pest Disease"
+        },
+        {
+          "id": "agri_019",
+          "question": "How does Beauveria bassiana help with mealy bug control?",
+          "answer": "Soil application of the entomopathogenic fungus Beauveria bassiana effectively reduces mealy bug nymph populations.",
+          "type": "factual",
+          "document": "ICAR Mango Pest Disease"
+        },
+        {
+          "id": "agri_020",
+          "question": "What is the recommended chemical for mango hopper control?",
+          "answer": "Imidacloprid has shown the highest efficacy, achieving over 88% reduction in hopper populations.",
+          "type": "factual",
+          "document": "ICAR Mango Pest Disease"
+        },
+        {
+          "id": "agri_021",
+          "question": "How often should mango trees be irrigated in summer?",
+          "answer": "In light or sandy soil, mango trees should be irrigated every seven days. In heavier soils, irrigate every ten days.",
+          "type": "factual",
+          "document": "IARI Mango Advisory"
+        },
+        {
+          "id": "agri_022",
+          "question": "What micronutrients do mango trees need?",
+          "answer": "Zinc, boron, iron, manganese, and copper.",
+          "type": "factual",
+          "document": "IARI Mango Advisory"
+        },
+        {
+          "id": "agri_023",
+          "question": "How many fruit fly traps per hectare are recommended in mango orchards?",
+          "answer": "12 to 15 traps per hectare are recommended. The wooden parts should be replaced every 15-20 days.",
+          "type": "factual",
+          "document": "IARI Mango Advisory"
+        },
+        {
+          "id": "agri_024",
+          "question": "What is the bait mixture for fruit fly traps in mango orchards?",
+          "answer": "A combination of ethyl alcohol (six parts), methyl eugenol (four parts), and spinosad (three parts). Wooden pieces are soaked in the solution for at least 72 hours before placing in traps.",
+          "type": "factual",
+          "document": "IARI Mango Advisory"
+        },
+        {
+          "id": "agri_025",
+          "question": "How does spinosad help control fruit flies in mango?",
+          "answer": "Spraying spinosad at 40 ml per 100 litres of water twice at 10-15 day intervals significantly reduces fruit fly populations.",
+          "type": "factual",
+          "document": "IARI Mango Advisory"
+        },
+        {
+          "id": "agri_026",
+          "question": "When should pits be prepared for new mango orchards?",
+          "answer": "Pits should be prepared between the end of May and the first week of June, and left open for 20-25 days to allow sunlight to sterilize the soil.",
+          "type": "factual",
+          "document": "IARI Mango Advisory"
+        },
+        {
+          "id": "agri_027",
+          "question": "What are the major pests of mango in India?",
+          "answer": "Hopper, mealy bug, inflorescence midge, fruit fly, scale insect, shoot borer, leaf webber, and stone weevil. Insects infesting during flowering and fruiting periods cause more severe damage.",
+          "type": "factual",
+          "document": "ICAR Mango IPM"
+        },
+        {
+          "id": "agri_028",
+          "question": "What is the recommended planting distance for mango orchards?",
+          "answer": "Generally 10x10 m is considered ideal, though high density and medium density planting are also recommended for intensive cultivation.",
+          "type": "factual",
+          "document": "ICAR Mango IPM"
+        },
+        {
+          "id": "agri_029",
+          "question": "What is the best time for veneer grafting in mango?",
+          "answer": "July, August, and September give good success for veneer or soft wood grafting using one-year-old rootstocks and 4-5 month old scions.",
+          "type": "factual",
+          "document": "ICAR Mango IPM"
+        },
+        {
+          "id": "agri_030",
+          "question": "What is anthracnose in mango and how is it managed?",
+          "answer": "Anthracnose (caused by Colletotrichum/Glomerella cingulata) is a widespread disease. Pre-harvest sprays of fungicides and post-harvest dip treatments control the disease. Three sprays of carbendazim (0.1%) at 15-day intervals are recommended, last spray 15 days prior to harvest.",
+          "type": "factual",
+          "document": "ICAR Mango Pest Disease"
+        },
+        {
+          "id": "agri_031",
+          "question": "What is the postharvest dip treatment for anthracnose?",
+          "answer": "Postharvest dip treatment of fruits in carbendazim (0.1%) in hot water at 52±1°C for 15 minutes.",
+          "type": "factual",
+          "document": "ICAR Mango Pest Disease"
+        },
+        {
+          "id": "agri_032",
+          "question": "What is mango malformation and where is it most threatening?",
+          "answer": "Mango malformation is a major disease that has assumed alarming proportions in northern India where it has been threatening mango cultivation for the last three decades.",
+          "type": "factual",
+          "document": "ICAR Mango IPM"
+        },
+        {
+          "id": "agri_033",
+          "question": "What kind of soil is best for mango cultivation?",
+          "answer": "Loamy, alluvial, well-drained, aerated, and deep soils rich in organic matter. Very poor, stony soil and sandy soils are not good for mango cultivation.",
+          "type": "factual",
+          "document": "ICAR Mango IPM"
+        },
+        {
+          "id": "agri_034",
+          "question": "Which countries have placed embargoes on Indian mango fresh fruit imports?",
+          "answer": "Japan and the USA, due to non-tariff barriers such as stone weevil and fruit fly infection in mangoes, mites and other organisms in plant material, and chemical residues in fruits.",
+          "type": "factual",
+          "document": "ICAR Mango IPM"
+        },
+        {
+          "id": "agri_035",
+          "question": "How many species of insect pests are known to infest mango worldwide?",
+          "answer": "About 400 species of insect pests are known to infest mango worldwide. More specifically, India alone has reported 492 species of insects, 17 mites, and 26 nematodes.",
+          "type": "factual",
+          "document": "ICAR Mango IPM"
+        },
+        {
+          "id": "agri_036",
+          "question": "How does the mango fruit fly damage fruits?",
+          "answer": "The female fruit fly punctures the outer wall of mature fruits with her ovipositor and inserts eggs in clusters inside the fruit's mesocarp. After hatching, larvae feed on the pulp, causing rotting and fruit drop. The fruit appears normal externally.",
+          "type": "factual",
+          "document": "ICAR Mango Fruit Fly"
+        },
+        {
+          "id": "agri_037",
+          "question": "What are the common fruit fly species attacking mango in India?",
+          "answer": "Bactrocera dorsalis and B. zonata are the most common fruit flies. The oriental fruit fly is a serious pest causing problems with fresh fruit exports.",
+          "type": "factual",
+          "document": "ICAR Mango Fruit Fly"
+        },
+        {
+          "id": "agri_038",
+          "question": "When is fruit fly emergence highest in mango orchards?",
+          "answer": "Emergence begins in April, with the highest population recorded between May and July. Mature maggots drop into the soil to pupate.",
+          "type": "factual",
+          "document": "ICAR Mango Fruit Fly"
+        },
+        {
+          "id": "agri_039",
+          "question": "What alternate hosts can fruit flies use after mango season ends?",
+          "answer": "Vegetables like watermelon, muskmelon, gourds, lemons, guava, papaya, and okra act as alternate hosts. Adults that hatch from these alternate hosts then infect the developing mango fruits.",
+          "type": "factual",
+          "document": "ICAR Mango Fruit Fly"
+        },
+        {
+          "id": "agri_040",
+          "question": "What is bio-rational pest management for mango?",
+          "answer": "Bio-rational pest management relies on biodegradable, target-specific, residue-free options including cultural, botanical, microbial, mechanical, and ICT-based approaches as alternatives to chemical pesticides.",
+          "type": "definition",
+          "document": "ICAR Mango Bio-rational"
+        },
+        {
+          "id": "agri_041",
+          "question": "What practices are part of orchard sanitation for mango pest control?",
+          "answer": "Pruning branches that crowd the canopy improves airflow and reduces humidity favouring fungal disease. Removing infected plant debris, fallen leaves, and fruit reduces inoculum for anthracnose and powdery mildew.",
+          "type": "factual",
+          "document": "ICAR Mango Pest Disease"
+        },
+        {
+          "id": "agri_042",
+          "question": "What are the main biofungicides recommended for mango disease management?",
+          "answer": "Biofungicides containing beneficial microorganisms such as Bacillus subtilis or Trichoderma spp. can suppress fungal pathogens as part of integrated disease management.",
+          "type": "factual",
+          "document": "ICAR Mango Pest Disease"
+        },
+        {
+          "id": "agri_043",
+          "question": "What is the key principle of Integrated Pest Management (IPM)?",
+          "answer": "IPM emphasizes prevention, regular monitoring, and decision-making based on pest thresholds rather than calendar-based pesticide spraying. It combines cultural practices, biological controls, and targeted chemical applications.",
+          "type": "definition",
+          "document": "ICAR Mango Pest Disease"
+        },
+        {
+          "id": "agri_044",
+          "question": "What is the mango hopper egg parasite mentioned for biological control?",
+          "answer": "Polynema sp. is the egg parasite for mango hoppers, used as a biological control agent.",
+          "type": "factual",
+          "document": "ICAR Mango Pest Disease"
+        },
+        {
+          "id": "agri_045",
+          "question": "What was the focus of AICRP Wheat Workshop 2024 for the Northeastern Plains Zone?",
+          "answer": "Focus on yield gains in NEPZ through specialized trials for tailoring high-yielding wheat varieties adapted to the region's unique agro-climatic conditions, given NEPZ's strategic importance for national food security.",
+          "type": "factual",
+          "document": "AICRP Wheat Workshop 2024"
+        },
+        {
+          "id": "agri_046",
+          "question": "[INFERENTIAL] Why is the lifecycle disruption of fruit fly during off-season particularly important to disease management?",
+          "answer": "Because fruit flies survive on alternate hosts (watermelon, guava, papaya etc.) when mango is unavailable. If alternate hosts are not managed during off-season, fly populations rebuild and reinfect mango orchards in the next season — meaning area-wide host plant management is necessary, not just orchard-level intervention.",
+          "type": "inferential",
+          "document": "ICAR Mango Fruit Fly"
+        },
+        {
+          "id": "agri_047",
+          "question": "What pheromone-based methods help in mango pest management?",
+          "answer": "Pheromone traps along with neem formulations, microbial bio-pesticides, and bio-agent applications are recommended in successful mango pest management.",
+          "type": "factual",
+          "document": "ICAR Mango Bio-rational"
+        },
+        {
+          "id": "agri_048",
+          "question": "What is sooty mould and how does it form on mango trees?",
+          "answer": "Sooty mould is a fungus (Maliola mangiferae) that grows on the honeydew secreted by hoppers and mealy bugs. The honeydew acts as a substrate, leading to mold development that further damages plant vigor.",
+          "type": "factual",
+          "document": "ICAR Mango Pest Disease"
+        },
+        {
+          "id": "agri_049",
+          "question": "What scale insects commonly infest mango?",
+          "answer": "Aspidiatus destructor, Ceroplastis sp., and Rastococus sp. Both nymphs and adults suck the sap of the plant.",
+          "type": "factual",
+          "document": "ICAR Mango Pest Disease"
+        },
+        {
+          "id": "agri_050",
+          "question": "What was the mango fruit fly genome editing achievement at ICAR?",
+          "answer": "ICAR demonstrated CRISPR/Cas9 genome editing of Bactrocera dorsalis (mango fruit fly), disrupting the white gene and spermatogenesis pathway genes (topi, per) using sgRNAs delivered via embryonic microinjection and electroporation.",
+          "type": "factual",
+          "document": "ICAR Mango Fruit Fly"
+        },
+        {
+          "id": "agricultural_201",
+          "question": "[INFERENTIAL] Can a written allegation that a service provider overcharged beyond the legally fixed price be considered a formal complaint?",
+          "answer": "Yes, charging a price in excess of what is fixed by law is grounds for a formal written complaint.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "agricultural_202",
+          "question": "According to the cited study, what percentage of beneficiary farmers used PM-KISAN funds for essential agricultural inputs?",
+          "answer": "More than 92 percent of beneficiary farmers used the funds for this purpose.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "agricultural_203",
+          "question": "Who lauded the Viksit Krishi Sankalp Abhiyan as a highly impactful initiative?",
+          "answer": "Union Minister of Agriculture & Farmers' Welfare and Rural Development, Shri Shivraj Singh Chouhan.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "agricultural_204",
+          "question": "Which institutions will be designated as nodal agencies in every district to address farmers' needs?",
+          "answer": "Krishi Vigyan Kendras (KVKs) will serve as the nodal agencies.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "agricultural_205",
+          "question": "Who is responsible for appointing a State-wise Nodal Officer for agriculture?",
+          "answer": "The Indian Council of Agricultural Research (ICAR) is responsible for these appointments.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "agricultural_206",
+          "question": "What are the primary responsibilities of the State-wise Nodal Officer?",
+          "answer": "They oversee scientific trials, identify state-specific challenges, offer expert advice, and maintain communication with state governments.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "agricultural_207",
+          "question": "What two pressing concerns regarding agricultural inputs were flagged during the campaign?",
+          "answer": "Substandard seeds and pesticides were the two primary concerns highlighted.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "agricultural_208",
+          "question": "Define 'Natural Farming' as described in the text.",
+          "answer": "It is a chemical-free, traditional Indian agroecology-based system that integrates crops, trees, and livestock.",
+          "type": "definition",
+          "document": ""
+        },
+        {
+          "id": "agricultural_209",
+          "question": "What are the four primary components of Natural Farming?",
+          "answer": "The components are Beejamrit, Jivamrit, Mulching, and Whapasa.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "agricultural_210",
+          "question": "What is Beejamrit used for and what are its ingredients?",
+          "answer": "It is used for treating seeds and consists of cow dung, cow urine, lime, and soil.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "agricultural_211",
+          "question": "What is Jivamrit and how does it help the soil?",
+          "answer": "It is a fermented microbial culture that provides nutrients and acts as a catalyst to promote microbial activity.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "agricultural_212",
+          "question": "[INFERENTIAL] Does Natural Farming immediately increase crop yields in all regions?",
+          "answer": "No, ICAR trials showed that high-input zones might see an initial marginal decline in yields.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "agricultural_213",
+          "question": "Under which scheme is Natural Farming primarily promoted in India?",
+          "answer": "It is promoted through the Bharatiya Prakritik Krishi Paddhati (BPKP).",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "agricultural_214",
+          "question": "What is 'Mulching' in Natural Farming?",
+          "answer": "It is the practice of covering the soil with crop residue.",
+          "type": "definition",
+          "document": ""
+        },
+        {
+          "id": "agricultural_215",
+          "question": "[INFERENTIAL] Is Natural Farming more or less profitable for farmers than conventional chemical farming?",
+          "answer": "It can be more profitable because even if yields drop slightly, the cost of cultivation decreases significantly, leading to higher net returns.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "agricultural_216",
+          "question": "What ingredients are needed to prepare Jivamrit?",
+          "answer": "Water, pulse flour, jaggery, and forest soil are used to prepare it.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "agricultural_217",
+          "question": "What are 'Multispectral Sensors' on agricultural drones used for?",
+          "answer": "They capture data on crop health, soil moisture, and pest infestation levels.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "agricultural_218",
+          "question": "Define 'Variable Rate Technology' (VRT) in the context of drone usage.",
+          "answer": "VRT is a method where agricultural inputs are applied only in specific areas where they are needed.",
+          "type": "definition",
+          "document": ""
+        },
+        {
+          "id": "agricultural_219",
+          "question": "What is the expected saving in fertilizers and pesticides when using VRT?",
+          "answer": "There is an expected saving of 20-30%.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "agricultural_220",
+          "question": "How much subsidy can a Krishi Vigyan Kendra (KVK) receive for purchasing a drone?",
+          "answer": "They can receive up to 100% subsidy, or up to Rs. 10 lakhs.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "agricultural_221",
+          "question": "[INFERENTIAL] Does manual spraying of pesticides carry more health risks for farmers than drone spraying?",
+          "answer": "Yes, drone spraying significantly reduces the exposure of farmers to hazardous chemicals.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "agricultural_222",
+          "question": "What is the maximum subsidy percentage for a woman farmer purchasing a drone?",
+          "answer": "The maximum subsidy is 50%.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "agricultural_223",
+          "question": "Who issued the 'Standard Operating Procedures' (SOPs) for drone use in agriculture?",
+          "answer": "ICAR, in collaboration with the Ministry of Agriculture, issued them.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "agricultural_224",
+          "question": "During which months are Kharif crops primarily sown and harvested?",
+          "answer": "They are sown with the onset of monsoon (June-July) and harvested in September-October.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "agricultural_225",
+          "question": "Name three major Rabi crops.",
+          "answer": "Wheat, barley, peas, gram, and mustard are major Rabi crops.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "agricultural_226",
+          "question": "[INFERENTIAL] If a farmer is harvesting watermelons and cucumbers in the summer months, which cropping season is this?",
+          "answer": "This is the Zaid season, which is a short agricultural window in the summer between the Rabi and Kharif seasons.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "agricultural_227",
+          "question": "What are the temperature and rainfall requirements for growing rice?",
+          "answer": "Rice requires an elevated temperature above 25°C and high humidity with annual rainfall above 100 cm.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "agricultural_228",
+          "question": "Where are the two important wheat-growing zones in India located?",
+          "answer": "They are located in the Ganga-Satluj plains in the northwest and the black soil region of the Deccan.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "agricultural_229",
+          "question": "What is the primary objective of the National Innovations in Climate Resilient Agriculture (NICRA) project?",
+          "answer": "The objective is to enhance the resilience of Indian agriculture to climate change and climatic vulnerability.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "agricultural_230",
+          "question": "How many predominantly agricultural districts were assessed for climate risk under NICRA?",
+          "answer": "A total of 651 districts were assessed.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "agricultural_231",
+          "question": "[INFERENTIAL] Are the District Agriculture Contingency Plans (DACPs) generic, one-size-fits-all strategies for the whole country?",
+          "answer": "No, the DACPs provide location-specific recommendations for crops, varieties, and management practices to address regional weather aberrations.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "agricultural_232",
+          "question": "What is the Technology Demonstration Component (TDC) of NICRA?",
+          "answer": "It is a component focused on applying and demonstrating innovative, climate-resilient practices directly on farmers' fields to address vulnerabilities like drought and floods.",
+          "type": "definition",
+          "document": ""
+        },
+        {
+          "id": "agricultural_233",
+          "question": "How many model Climate Resilient Villages have demonstrated location-specific technologies through Krishi Vigyan Kendras?",
+          "answer": "Technologies have been demonstrated in 448 model Climate Resilient Villages.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "agricultural_234",
+          "question": "What is the purpose of the 'KISAN SARATHI' platform launched by ICAR?",
+          "answer": "It is an ICT-based platform that provides digital advisories to farmers regarding crop selection, pest management, and yield optimization.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "agricultural_235",
+          "question": "[INFERENTIAL] Does the National Pest Surveillance System rely entirely on manual observation and reporting by farmers to detect bugs?",
+          "answer": "No, it utilizes AI and Machine Learning technologies to detect pest infestations early.",
+          "type": "inferential",
+          "document": ""
+        },
+        {
+          "id": "agricultural_236",
+          "question": "What kind of village-level institutions are established through the farmers' participatory approach under NICRA?",
+          "answer": "Institutions like Village Climate Risk Management Committees, seed banks, and fodder banks are established.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "agricultural_237",
+          "question": "What does the Natural Resource Management (NRM) module of NICRA cover regarding floods and rainwater?",
+          "answer": "It covers improved drainage in flood-prone areas, in-situ moisture conservation, and the construction or renovation of rainwater harvesting structures.",
+          "type": "factual",
+          "document": ""
+        },
+        {
+          "id": "agricultural_238",
+          "question": "How do Indian consumers benefit from the entry of foreign brands?",
+          "answer": "Consumers benefit from having more choices, lower prices due to competition, and improved product quality.",
+          "type": "factual",
+          "document": ""
+        }
+      ]
+    }
+  ]
+}

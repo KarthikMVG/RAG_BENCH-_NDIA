@@ -1,0 +1,1553 @@
+### SOURCE: Wikipedia — Digital India
+
+From Wikipedia, the free encyclopedia
+Online infrastructure initiative in India
+is a flagship initiative of the
+that aims to transform the country into a "digitally empowered society and knowledge economy" by expanding digital infrastructure, promoting
+, and enabling digital delivery of public services.
+The programme was launched on 1 July 2015 by Prime Minister
+during Digital India Week and is coordinated primarily by the
+Ministry of Electronics and Information Technology
+(MeitY) with participation from multiple ministries and state governments.
+Digital India is commonly framed around three key vision areas: providing digital infrastructure as a utility to every citizen, delivering governance and services on demand, and digitally empowering citizens through universal access to digital resources and platforms.
+The programme integrates and re‑orients a wide range of earlier information and communication technology (ICT) and e‑governance projects into an umbrella initiative, including
+, and sector‑specific platforms in health, education, agriculture, and social protection.
+Before Digital India, the Government of India pursued a range of
+initiatives such as NICNET, eSeva, and the National e‑Governance Plan (NeGP) to computerise departments and offer electronic services, although these were often fragmented and limited in coverage.
+in 2009 as a national digital identity system, along with rapid expansion of mobile telephony and internet access, created a foundation for a more integrated digital transformation agenda.
+The Digital India programme was formally announced by Prime Minister Narendra Modi and launched on 1 July 2015 during Digital India Week, with the stated objective of bringing together multiple ICT initiatives under a single umbrella.
+The government characterised it as a multi‑departmental, multi‑phase programme to be implemented in partnership with central ministries, state governments, industry, and civil society.
+Over time, Digital India has evolved from primarily an e‑governance initiative to a broader digital public infrastructure (DPI) ecosystem built around digital identity, real‑time payments, electronic document storage, and consent‑based data sharing.
+In later years, the government launched
+to present selected Indian digital platforms as exportable DPI models and to promote cooperation with other countries.
+At the grassroots level, Digital India initiatives are implemented by local entrepreneurs and CSC operators. In Raisen district of Madhya Pradesh, a rural entrepreneur, Amaan Khan, has been referenced in a CSC publication for operating a digitally enabled service centre supporting access to e-governance services.
+Government documents describe Digital India as pursuing three interrelated vision areas:
+Digital infrastructure as a utility to every citizen
+– including unique digital identity, mobile and broadband connectivity, bank accounts, Common Service Centres, and secure cyberspace.
+Governance and services on demand
+– including integrated and interoperable services, real‑time and paperless service delivery, online and mobile platforms, and digital grievance redressal.
+Digital empowerment of citizens
+– including digital literacy, accessible digital resources in Indian languages, and participation in the digital economy and e‑governance.
+The programme aims to improve internet connectivity, expand digital literacy, and increase access to electronic services as a means of supporting growth in digital services, electronics manufacturing, and employment, especially in rural and semi‑urban areas.
+It is positioned as a key pillar of the government’s broader economic agenda alongside
+The Digital India programme supports a range of digital infrastructure projects and online services implemented by various ministries and agencies. Major components include connectivity schemes, citizen‑facing platforms, sectoral applications, and capacity‑building initiatives.
+Digital public infrastructure and India Stack
+Several high‑impact systems associated with Digital India are described in official and policy documents as part of India’s digital public infrastructure:
+, and mobile phones) underpins financial inclusion and direct benefit transfers (DBT).
+supports real‑time, interoperable digital payments between bank accounts and applications, facilitating merchant payments and person‑to‑person transfers.
+is a cloud‑based platform for secure storage, sharing, and verification of government‑issued documents and certificates.
+Account Aggregator frameworks enable consent‑based sharing of financial data for lending and other services.
+These and other systems, including e‑KYC, digital signatures, and sector‑specific registries, are often grouped in policy discussions under the label "India Stack" and have been promoted by the government and industry bodies as a model for digital public goods and DPI.
+Connectivity and access infrastructure
+Universal Access to Mobile Connectivity
+aims to connect over 250,000
+with optical fibre, providing a backbone for last‑mile broadband in rural areas.
+National Knowledge Network
+(NKN) connects universities and research institutions, and State Wide Area Networks (SWAN) link state‑level offices and service centres.
+Public Internet Access Programmes use
+(CSCs) and post offices as multi‑service digital kiosks, offering assisted access to government services, payments, and basic digital literacy in rural and semi‑urban locations.
+Mobile network expansion projects in remote and border areas, supported in part by the Universal Service Obligation Fund (USOF), seek to improve connectivity and support Digital India services for previously unserved populations.
+Digital India has supported the development and integration of several national‑level platforms and applications, including:
+, a platform for storing and sharing government‑issued documents digitally.
+UMANG (Unified Mobile Application for New-age Governance)
+, a mobile and web application that aggregates thousands of central and state government services onto a single interface.
+eSign, which enables citizens to sign electronic documents online using Aadhaar‑based authentication.
+e‑Hospital, which provides online registration, appointment booking, fee payment, and access to diagnostic reports in participating government hospitals.
+MyGov, a citizen engagement platform for consultations, feedback, and crowdsourcing of ideas.
+Swachh Bharat Mission mobile applications for reporting sanitation issues and tracking progress under the
+attendance.gov.in, an Aadhaar‑enabled biometric attendance system for government employees.
+Sector‑specific platforms associated with Digital India include:
+, the Digital Infrastructure for Knowledge Sharing, which provides curriculum‑aligned digital content and teacher resources for school education;
+, a national telemedicine service offering doctor‑to‑doctor and doctor‑to‑patient tele‑consultations;
+, a platform used for managing
+appointments and certificates;
+(National Agriculture Market), which facilitates online trading of agricultural commodities through integrated markets.
+Alongside citizen‑facing applications, Digital India encompasses back‑end digitisation and process re‑engineering in government departments. This includes electronic file management through eOffice, digital workflow systems in tax administration, online portals for regulatory compliance, and data analytics dashboards for programme monitoring.
+has been a key part of the programme’s last‑mile strategy, providing assisted service delivery, digital payments, and form‑filling support for citizens who may lack connectivity, devices, or digital literacy.
+These efforts are intended to improve service delivery and support economic activity in rural and semi‑urban areas, including agriculture, small trade, and micro‑entrepreneurship.
+Pradhan Mantri Gramin Digital Saksharta Abhiyan
+(PMGDISHA) was launched under Digital India to improve digital literacy in rural households. The programme was approved by the Union Cabinet in February 2017 and aims to make at least one member from each eligible rural household digitally literate through basic computer and internet training.
+PMGDISHA followed earlier schemes such as the National Digital Literacy Mission (NDLM) and focuses on basic skills such as operating devices, using the internet and email, accessing digital services, and making digital payments.
+According to parliamentary replies, tens of millions of beneficiaries have been trained under PMGDISHA and related programmes, although coverage and outcomes vary across states.
+State-level implementations
+have introduced related e‑governance and digital initiatives aligned with the Digital India vision. In
+, an electronic system for distributing cabinet notes and recording cabinet decisions;
+, a state‑wide e‑governance platform intended to integrate departmental services; and
+, a project to assign unique identification codes to land parcels.
+Other states have pursued their own digital platforms for services such as land records, transport, health, education, and local governance, while also integrating with national systems like DigiLocker, UPI, and eSanjeevani.
+Implementation quality and uptake often depend on local infrastructure, administrative capacity, and partnerships with private technology providers.
+Private sector and emerging companies
+Digital India relies on collaborations between government, industry, and civil society. Large Indian IT services companies such as
+act as system integrators and technology partners for various e‑governance, tax, and citizen service platforms.
+Telecom operators including
+provide the mobile and broadband infrastructure that underpins digital services and have been credited with driving rapid growth in data usage and smartphone adoption.
+and digital commerce has been closely linked to Digital India. Companies such as
+offer payment applications and merchant solutions built on UPI and related systems, extending digital payments to small merchants and consumers across urban and rural markets.
+Government‑backed platforms such as
+Government e‑Marketplace (GeM)
+Open Network for Digital Commerce (ONDC)
+seek to digitise procurement and retail, including participation by micro, small and medium enterprises (MSMEs).
+The programme has coincided with the growth of Indian
+, and others that deliver online learning and test preparation.
+These platforms complement public initiatives such as DIKSHA and PM eVIDYA, although issues of affordability, quality, and equitable access have been noted in research on India’s edtech sector.
+and startup trackers identify hundreds of Indian
+and automation startups working in fields such as language technologies, computer vision, enterprise automation, industrial internet of things (IIoT), and healthtech.
+Examples include companies working on Indian‑language large language models, conversational agents, and AI‑driven video analytics, many of which build on public digital infrastructure such as UPI, Aadhaar‑based e‑KYC, and DigiLocker.
+Analyses by government agencies and research organisations have linked Digital India to growth in India’s digital economy, which includes information technology and business process management, digital communications, platform‑based services, and electronics manufacturing.
+A report cited by the India Brand Equity Foundation projected that India’s digital economy could reach around US$1 trillion by 2025, up from about US$200 billion in 2018, partly due to policies and platforms associated with Digital India.
+Press releases from the Government of India highlight increases in broadband subscriptions, reductions in mobile data prices, and growth in usage of digital payment and service platforms such as UPI, DigiLocker, and UMANG since 2015.
+Parliamentary data reported tens of crores of registered users on DigiLocker and UMANG, with hundreds of crore transactions carried out through these platforms by the mid‑2020s.
+Telemedicine services such as eSanjeevani and digital learning platforms like DIKSHA are noted as improving access to health and education services, particularly in rural areas.
+At the same time, research on implementation has pointed to uneven impacts across states and social groups, depending on local infrastructure, device ownership, digital skills, and the presence of intermediaries such as CSC operators and community workers who can help citizens navigate digital systems.
+Digital India has received support from technology companies, industry associations, and public institutions. During the launch period in 2015, several domestic and multinational technology firms announced investment and partnership commitments linked to the programme, including plans for manufacturing, connectivity, and digital infrastructure.
+The programme has been described by officials as a means of democratising technology and reducing the digital divide by lowering data costs and expanding access to platforms such as UPI, DigiLocker, and UMANG.
+Public‑sector bodies such as
+(formerly Media Lab Asia) and the National e‑Governance Division (NeGD) have been expanded to provide strategic and technical support for designing, piloting, and scaling digital projects, including through public–private partnerships and innovation challenges.
+Internationally, India’s digital public infrastructure has attracted interest from multilateral organisations and foreign governments, and elements of India’s DPI have been showcased in global forums and cooperation agreements through the India Stack Global initiative.
+The Digital India programme has attracted criticism and debate on several grounds, including concerns about technological determinism, uneven access, institutional capacity, data privacy, and cybersecurity.
+Some scholars argue that digital initiatives do not automatically resolve deeper social, economic, and administrative problems and may reproduce existing inequalities if underlying structural issues are not addressed.
+Researchers and civil society organisations have highlighted cases where dependence on Aadhaar‑based authentication and digital databases has led to exclusion from welfare schemes due to biometric failures, connectivity issues, or data errors.
+Concerns have also been raised about the security of personal data, the risk of large‑scale data breaches, and the adequacy of grievance redress mechanisms, even after the enactment of the Digital Personal Data Protection Act, 2023.
+Critics have further questioned the transparency and governance of large‑scale platforms, the extent of open‑source and open‑standards adoption, and the influence of private technology firms and industry associations in shaping the architecture of public digital infrastructure.
+These debates have informed ongoing discussions about accountability, inclusion, and rights in India’s digital governance framework.
+Telecommunications in India
+National e-Governance Plan
+"About Us – Digital India: Power to Empower"
+. Ministry of Electronics and Information Technology
+"Digital India Programme to transform India into a digitally empowered society and knowledge economy"
+"2015 – Launch of Digital India Programme"
+"Digital India: Objectives, Initiatives & Achievements"
+India Brand Equity Foundation
+. Ministry of Commerce and Industry
+"Digital India programme has enabled wider access to digital services and opportunities"
+"Digital India – A programme to transform India into a digitally empowered society and knowledge economy"
+"SDG Vision for Digital India"
+. UNDP India and Government of India
+CSC e-Governance Services India Ltd
+"DigiLocker: An Initiative Towards Paperless Governance"
+"Question No. 4185 – Digital India Programme"
+. Parliament of India. 8 February 2024
+"Government unveils Umang app for citizen services"
+"All govt hospitals will have e-hospital management system"
+"Digital Infrastructure for Knowledge Sharing (DIKSHA)"
+Department of School Education & Literacy
+"eSanjeevani – National Teleconsultation Service"
+Ministry of Health and Family Welfare
+. Ministry of Agriculture & Farmers Welfare
+"Budget 2016: Technology initiatives to boost Digital India drive"
+"Government aims to give 'Digital India' benefits to farmers: PM Modi"
+"Cabinet approves PMGDISHA under Digital India Programme"
+"Cabinet approves 'Pradhan Mantri Gramin Digital Saksharta Abhiyan' for covering 6 crore rural households"
+. Press Information Bureau. 8 February 2017
+"Chandrababu Naidu holds e-Cabinet meeting"
+"Naidu launches e-Pragati core platform"
+"Land parcels in Andhra to get unique code under Bhudhaar programme"
+"EdTech Startups: Learning and Building in the New Age"
+. Department for Promotion of Industry and Internal Trade. 30 June 2020
+"The Role of Digital India in Enhancing Service Delivery"
+International Journal for Multidisciplinary Research
+"The Role of Startups in Tier-2 and Tier-3 India"
+"India's Generative AI Startup Landscape 2024"
+"Indian AI Startup Tracker"
+"NASSCOM DeepTech Club – Our Startups"
+Thomas, Pradip Ninan (2012).
+Digital India: Understanding Information, Communication and Social Change
+. SAGE Publications India.
+Walsham, Geoff (2010). "ICTs for the Broader Development of India: An Analysis of the Literature".
+The Electronic Journal of Information Systems in Developing Countries
+10.1002/j.1681-4835.2010.tb00293.x
+"Digital India: Top CEOs commit to invest Rs 4.5 trillion"
+"Digital India Corporation: Driving India's Digital Transformation"
+"Data Breach: Unveiling the Cracks in Digital India"
+Digital India: Understanding Information, Communication and Social Change
+, SAGE Publications India, 2012.
+ICTs for the Broader Development of India: An Analysis of the Literature
+The Electronic Journal of Information Systems in Developing Countries
+"Digital India in 21st Century: Challenges and Opportunities"
+"Digital India Initiative: Revolutionizing Governance and Public Administration"
+International Journal of Innovative Research in Law
+"From Queues to QR Codes: How Digital India Changed Everything"
+"Digital India: Initiatives and Challenges"
+"Digital India in 21st Century: Challenges and Opportunities"
+Ministry of Electronics and Information Technology
+https://en.wikipedia.org/w/index.php?title=Digital_India&oldid=1356200535
+2014 establishments in India
+Modi administration initiatives
+Government schemes in India
+Articles with short description
+Short description is different from Wikidata
+Use dmy dates from December 2015
+Use Indian English from December 2015
+All Wikipedia articles written in Indian English
+Official website different in Wikidata and Wikipedia
+
+### SOURCE: Wikipedia — PM Gatishakti
+
+Pradhan Mantri Gati Shakti - Wikipedia
+From Wikipedia, the free encyclopedia
+Prime Minister Gati Shakti,
+also known as National Master Plan for Multi-modal Connectivity (
+to provide competitive advantage for manufacturing in India.
+announced this project to boost
+The plan was launched on 13 October 2021 to provide multimodal connectivity infrastructure to all economic zones of India and approved on 21 October 2021 by Cabinet Committee on Economic Affairs.
+The plan aims to bring all relevant ministries and departments of
+together and create a digital platform
+for more holistic and integrated planning of projects.
+For instance, it will interconnect ministries of
+, Indian airways and Indian waterways for easy movement of goods.
+It will also enable transparency in monitoring current projects and provide information about upcoming connectivity projects to the community.
+The main objectives of the plan is to achieve a sustained 5 trillion dollar economy and an increase to 20 trillion dollar economy by 2040.
+This plan will also add steam to 196 critical infrastructure gap projects
+from which 22 infrastructure projects have been initially approved.
+will also revamp 200 railway terminals within India with modern facilities
+and will additionally build 300 new terminals in next five years.
+This is thus aimed at revolutionizing India's infrastructure over the next five years.
+The Cabinet Committee on Economic Affairs approved four key
+projects worth ₹11,169 crore under the Gati Shakti initiative in July 2025. These include capacity enhancements on the
+Amrit Bharat Station Scheme
+Dedicated freight corridors in India
+Dedicated Freight Corridor Corporation of India
+"India has a $1.2 trillion plan to snatch factories from China"
+"WHAT IS PM GATI SHAKTI MASTER PLAN?"
+"Explained: What is Gati Shakti Master Plan that PM Modi announced on Independence Day?"
+Department for Promotion of Industry and Internal Trade
+"India's ambitious infra push: A digital platform that combines 16 ministries"
+"PM Gati Shakti Master Plan"
+Invest India, Government of India
+"PM launches Gati Shakti- National Master Plan for infrastructure development"
+"Infra planning, implementation, monitoring to get new direction from Gati Shakti: PM Modi"
+"States may adopt Gati Shakti master plan after PM's nudge"
+"PM Gati Shakti to help India achieve $5 trillion economy, says MoS Som Parkash"
+"PM Gati Shakti: A game changer that can help India achieve $20-trillion economy dream by 2040"
+"PM Gati Shakti project: 400 new Vande Bharat trains to be made in 3 years"
+"PM Gati Shakti to add steam to 196 critical infrastructure gap projects"
+Mishra, Ravi Dutta (16 September 2022).
+'Gati Shakti has spotted 196 key projects'
+Nandi, Shreya (15 September 2022).
+"PM GatiShakti: 196 critical infrastructure gap projects identified"
+"PM Gati Shakti: Green signal for 22 infrastructure projects worth Rs 1 lakh crore"
+"Indian Railways to revamp 200 stations across India with modern facilities"
+"Targeting to develop 300 Gati Shakti Terminals in next five years: Ashwini Vaishnaw"
+"PM Gati Shakti National Master Plan: Key Features, Achievements & Challenges for UPSC CSE"
+"Cabinet approves four railway projects across six states worth ₹11,169 crore"
+https://en.wikipedia.org/w/index.php?title=Pradhan_Mantri_Gati_Shakti&oldid=1306410052
+Proposed infrastructure in India
+Government schemes in India
+Modi administration initiatives
+Articles with short description
+Short description matches Wikidata
+Use dmy dates from September 2024
+Use Indian English from September 2024
+All Wikipedia articles written in Indian English
+Pages using infobox mapframe with missing coordinates
+All articles with unsourced statements
+Articles with unsourced statements from May 2024
+Pradhan Mantri Gati Shakti
+
+### SOURCE: Wikipedia — PMAY
+
+Pradhan Mantri Awas Yojana - Wikipedia
+From Wikipedia, the free encyclopedia
+Pradhan Mantri Awaas Yojana
+Housing initiative in India
+Pradhan Mantri Awas Yojana
+) is a credit-linked subsidy scheme by the
+to facilitate access to affordable housing for the low and moderate-income residents of the country. It envisaged a target of building 2
+(20 million) affordable houses by 31 March 2022.
+Pradhan Mantri Awas Yojana
+Pradhan Mantri Awaas Yojana (Gramin)
+) for the rural poor, the former administered by Ministry of Housing and Urban Affairs and the latter by Ministry of Rural Development.
+This scheme converges with other schemes to ensure that houses have a
+for universal electricity connection,
+List of Indian states by rate of home ownership
+Public housing programme in India started with the rehabilitation of refugees immediately after the
+families were provided houses in different parts of
+. In 1957, within the ambit of the second
+, Village Housing Programme (VHP) was introduced providing loans to individuals and cooperatives of up to ₹5,000 per unit. Only 67,000 houses could be constructed in this scheme till the end of the fifth Five Year Plan (1974–1979). Another scheme introduced in the fourth called House Sites-cum-Construction Assistance Scheme (HSCAS) was also transferred to the State Sector from 1974 to 1975.
+With the launch of Indira Awas Yojana (IAY) by the then Prime Minister
+in 1985, the public housing programme in India got a boost. IAY was launched as a rural housing programme targeting
+and the Minority population. The programme was gradually extended to cover all
+As a part of the continuous efforts of the Indian Government to fulfill the housing needs of rural and urban poor, Pradhan Mantri Awaas Yojana was launched by Prime Minister
+in June 2015 with an aim to provide affordable housing.
+Under PMAY, it is proposed to build 2
+houses for the urban poor including
+Economically Weaker Sections
+in urban areas by the year 2022 through the financial assistance of
+(US$21 billion) from the central government.
+Under the Pradhan Mantri Awas Yojana, a subsidy of ₹2.67 lakh is provided by the government on the interest of home loan for buying a house. The Uttar Pradesh Housing Development Council will provide houses at affordable rates under the Pradhan Mantri Awas Yojana. Applications have been sought under this scheme for about 3,516 houses in
+. The booking starts from 1 September 2020 and the last date of booking is 15 October 2020. These houses are located in 19 cities in the state of Uttar Pradesh. People from poor families will be able to buy these houses for only ₹3.5 lakh. All those people whose annual income is less than ₹3 lakh are eligible to apply for these houses. The Uttar Pradesh Housing Development Council had earlier kept the repayment time of the house up to 5 years, which has been changed to 3 years.
+Indira Awas Yojana or IAY is one of the first centralised housing schemes for Indians. It was introduced by the then Prime Minister, Rajiv Gandhi, in 1985. The scheme's primary objective was to provide housing for the economically weaker sections in the country, and individuals belonging to below the poverty line or BPL. At first, its benefits were exclusive to beneficiaries from the Scheduled Caste and Scheduled Tribe minority groups. However, as of 2016,
+IAY was officially merged with the Pradhan Mantri Awas Yojana Gramin scheme.
+The features of Pradhan Mantri Awas Yojana are that the government will provide an interest subsidy of 6.5% (for EWS and LIG), 4% for MIG-I and 3% for MIG-II
+on housing loans availed by the beneficiaries for a period of 20 years under credit link subsidy scheme (CLSS) from the start of a loan. The houses under Pradhan Mantri Awas Yojana would be constructed through an eco-friendly technology while allotting ground floors in any housing scheme under PMAY, preference will be given to differently-abled and older persons.
+The government has approved an investment of
+(US$4.6 billion) for construction of 6,83,724 houses for urban poor including central assistance commitment of
+(US$1.0 billion) by April 2016.
+(a) Beneficiary max age 70 years.
+(b) EWS (Economic Weaker Section) family income limit is ₹3 lakhs per annum and for LIG (Lower Income Group) Family Income limit is ₹6 Lakhs per annum,
+and Middle Income Group -(MIG-I) income between ₹6 lakhs to ₹12 lakhs per annum, (MIG-II) income between ₹12 lakhs to ₹18 lakhs per annum.
+c) The beneficiary should not have an own dwelling unit in the name of any family member in any part of India.
+d) The loan applicant should not have availed any central/state government subsidy or benefit for buying a home under the PMAY scheme.
+e) Currently, the loan applicant should not own any property under their name and along with any of the family members (including the dependents).
+f) The home renovation or improvement loans, self-construction loans will be allocated only for EWS and LIG categories.
+The houses given under this scheme will be owned by females or jointly with males.
+3 Phases of PMAY envisage starting and completing the house construction work as follows:
+from April 2015 to March 2017 to cover 100 cities.
+from April 2017 to March 2019 to cover an additional 200 cities.
+from April 2019 to March 2021 to cover the remaining cities.
+As of 25 April 2016, the government has identified 2,508 cities and towns in 26 states for beginning construction of houses for urban poor.
+Construction of 1,86,777 additional houses for the benefit of urban poor with an investment of ₹11,169 cr with central assistance of ₹2,797 cr was approved in February 2018, taking the cumulative total houses approved to 39,25,240 houses including subsumed RAY scheme, of the targeted 1 crore houses by March 2022.
+Chhattisgarh – 1,000 cities/towns
+Jammu and Kashmir – 19 cities/towns
+Jharkhand – 15 cities/towns
+Madhya Pradesh – 74 cities/towns
+Haryana, 53,290 houses in 38 cities and towns with an investment of ₹4,322 crore (c. Feb 2018)
+Tamil Nadu, 40,623 houses in 65 cities and towns with an investment of ₹2,314 crore (c. Feb 2018)
+Karnataka, 32,656 houses in 95 cities with an investment of ₹1,461 crore (c. Feb 2018)
+Gujarat, 15,584 houses in 45 cities and towns with an investment of ₹946 crore (c. Feb 2018)
+Maharashtra, 12,123 houses in 13 cities and towns with an investment of ₹868 crore (c. Feb 2018)
+Kerala, 9,461 houses in 52 cities with an investment of ₹284 crore (c. Feb 2018)
+Uttarakhand, 6,226 houses in 57 cities and towns with an investment of ₹258 crore (c. Feb 2018)
+Orissa, 5,133 houses in 26 cities and towns with an investment of ₹156 crore (c. Feb 2018)
+West Bengal 7,682 houses in 17 cities and towns with an investment of ₹318 crore (c. Feb 2018)
+ICICI Bank is giving subsidized home loans to the people eligible for this scheme.
+"Rajiv Awas Yojana (RAY)" was an
+program that attempts to help slum dwellers gain appropriate housing and address the processes by which slums are created and reproduced. It was introduced by the Indian government's Ministry of Housing and urban poverty Alleviation. The programme was a
+Centrally Sponsored Scheme
+, which ran from 2013 to 2014.
+The scheme aimed to make India slum-free by 2022 by providing people with shelter or housing, free of cost. It began with a pilot project, before launching in mission mode.
+(US$3.4 billion) for its implementation during India's
+. One million beneficiaries were proposed to be covered under Rajiv Awas Yojana.
+Site selection was to be made by the states in consultation with the Centre giving priority to district headquarters, cities of religious heritage and tourist importance, with due consideration to the criterion of the pace of growth of the city, of slums within the city and predominance of Scheduled Caste, Scheduled Tribe and minority population and other weaker and vulnerable section of the society.
+has now slashed down the interest rate of home loans above
+75 lakh by 10 basis points. From June 15, 2017, the rate for the same will be 8.55-8.6%.
+(easier access to online identity proof and services)
+(water connection for each house)
+One Nation, One Ration Card
+(food security card's national portability)
+Saubhagya electrification scheme
+(electrification of all houses)
+(clean cooking gas connections for all)
+"Housing for All scheme gets govt nod: All you need to know"
+"305 Cities Identified Under 'Housing for All' Scheme"
+Chauhan, ArbindKumar; Chaudhary, Shiv; Kumar, Shivkumar Chauhan (2019).
+"Do noise stress impact to addiction?"
+Indian Journal of Health Sciences and Biomedical Research KLEU
+10.4103/kleuhsj.kleuhsj_170_18
+"Over 300 cities identified for 'Housing for All' scheme"
+All you wanted to know about Pradhan Mantri Awas Yojana
+, Business Standard, Feb 2017.
+"10 lakh homes built under Pradhan Mantri Awas Yojana (Gramin): Government"
+"Indira Awas Yojana - Histrory"
+"Indira Awas Yojana - Guidelines"
+"Urban houses under PM Awas Yojana must belong"
+"Modi government to rename new-look Indira Awaas Yojana to Pradhan Mantri Awaas Yojana"
+, 29 December 2015, archived from
+. Reserve Bank of India. 10 January 2018.
+"What is the eligibility for Pradhan Mantri Awas Yojana scheme?"
+"Reserve Bank of India - Notifications"
+"Pradhan Mantri Awas Yojana: 2,508 cities selected under Modi's scheme for affordable housing"
+, 4 May 2016, archived from
+"ICICI Bank launches home loan with subsidy under Pradhan Mantri Awas Yojana"
+, Press Information Bureau, 5 February 2014
+"CCEA approves launch of Rajiv Awas Yojana"
+https://en.wikipedia.org/w/index.php?title=Pradhan_Mantri_Awas_Yojana&oldid=1338700789
+Modi administration initiatives
+Ministry of Urban Development
+2015 establishments in India
+Government schemes in India
+Articles with short description
+Short description matches Wikidata
+Use dmy dates from December 2015
+Use Indian English from December 2015
+All Wikipedia articles written in Indian English
+Articles needing additional references from September 2015
+All articles needing additional references
+Wikipedia articles in need of updating from October 2018
+All Wikipedia articles in need of updating
+Articles with multiple maintenance issues
+Pradhan Mantri Awas Yojana
+
+### SOURCE: Wikipedia — PMMSY Fisheries
+
+Pradhan Mantri Matsya Sampada Yojana - Wikipedia
+From Wikipedia, the free encyclopedia
+Initiative by Government of India
+Pradhan Mantri Matsya Sampada Yojana (PMMSY)
+) is an initiative launched by the
+to establish a comprehensive framework and reduce infrastructural gaps in the fisheries sector.
+The scheme was announced by the
+The government intends to place India in the first place
+in fish production and processing by implementing
+). This scheme is in line with governments aim to double the farmers' income by 2022–23.
+Pradhan Mantri Matsya Sampada Yojana aims to reduce infrastructural gap in the fisheries sector.
+The policy envisages to integrate all the fishermen with agricultural farmers and provide all the facilities available through various farmer welfare schemes
+to the fishermen. A new dedicated department of Fisheries was constituted in a newly carved out
+Ministry of Fisheries, Animal Husbandry and Dairying
+to implement this and other policy initiatives of the government.
+In the Union Budget for 2019–20, the Finance Minister announced
+947 crore or US$99 million in 2023) to incentivize and promote processing in the fisheries sector for the Financial year 2019–20 through the newly formed Ministry of Fisheries, Animal Husbandry and Dairying. During the Budget speech, the finance minister asserted: "fishing and fishermen communities are closely aligned with farming and are crucial to rural India." The
+for the year 2018–19 had stressed on allied sectors and focused mainly on enhancing rural economy by strengthening Animal husbandry and Fisheries.
+Apart from this, the government had earlier set aside
+89 billion or US$930 million in 2023) in the Fisheries and Aquaculture Infrastructure Development Fund (FIDF), which was intended to be utilized in creating both inland and overseas fishery infrastructure in the country. The government had set a target of 20 tonnes for fish production through the
+While announcing the stimulus package in the backdrop of the economic slowdown caused by the recent
+COVID-19 pandemic in India
+, the Finance Minister announced
+240 billion or US$2.5 billion in 2023) outlay to enhance the inland fisheries through Matsya Sampada Yojana. Out of this
+130 billion or US$1.4 billion in 2023) shall be utilized in promoting inland, marine fisheries, and aquacare and the remaining
+110 billion or US$1.1 billion in 2023) shall be deployed for building fishery infrastructure like harbors and cold storage chains. The government has targeted at increasing fish production to 700 thousand tonnes and help increase India's export to 1 trillion. The financial aid is also intended to provide employment opportunities to 5.5 million people in the next five years.
+Financial help is given to build fishing infrastructure like harbors, fish landing areas, fish markets, fish feed facilities, fish seed farms, and fish processing facilities.
+Financial help for fish farmers: The program offers money to fish farmers for building ponds, cages, hatcheries, and nurseries, and for setting up aeration systems and other equipment.
+The program provides money to support the management of fisheries by using scientific methods, making management plans, and creating information systems.
+Fish farmers can apply for a subsidy linked to credit, which aims to encourage them to start fish farms as a business.
+Support for marketing and exporting fish products: The program provides money to set up cold chains, fish processing facilities, and packaging facilities to help export fish products.
+"Pradhan Mantri Matsya Sampada Yojana: Govt announces new scheme to boost fish processing; to allocate Rs 3,737 crore to new ministry, Government News, ET Government"
+"Scheme of Fund for Upgradation and Regeneration of Traditional Industries (SFURTI) aims to set up more Common Facility Centres for generating sustained employment opportunities"
+"Pradhan Mantri Matsya Sampada Yojana | Budget 2019: Govt will invest widely in agricultural infrastructure"
+"What is Pradhan Mantri Matsya Sampada Yojana?"
+"PM Matsya Sampada Yojana 2025 - 60% Subsidy for Fish Farming & Biofloc Training"
+"Budget 2019: Nirmala Sitharaman announces 'Matsya Sampada Yojana' as Blue Revolution gathers pace - Moneycontrol.com"
+"Union Budget 2019: Govt carves out new ministries for fisheries, animal husbandry, dairy"
+"Budget 2019: Govt announces new scheme to boost fish processing; to allocate Rs 3,737 crore to new ministry - The Financial Express"
+"CCEA okays Rs 7,522 cr fund for creating infrastructure for fisheries sector - The Economic Times"
+"Nirmala Sitharaman speech highlights: Third tranche offers support to farmers along with governance reforms - The Economic Times"
+"Rs 20,000 Crore Scheme for Fisheries under PM Matsya Sampada Yojana Launched; More Insurance Schemes Inside"
+"Pradhan Mantri Matsya Sampada Yojana"
+myScheme - One-stop search and discovery platform of the Government schemes
+https://en.wikipedia.org/w/index.php?title=Pradhan_Mantri_Matsya_Sampada_Yojana&oldid=1336671984
+Acts of the Parliament of India 2019
+Government schemes in India
+Articles with short description
+Short description matches Wikidata
+Use dmy dates from May 2020
+All Wikipedia articles needing clarification
+Wikipedia articles needing clarification from October 2025
+Pradhan Mantri Matsya Sampada Yojana
+
+### SOURCE: Wikipedia — e-NAM
+
+From Wikipedia, the free encyclopedia
+National Agriculture Market
+Government of India online agri-commodities marketplace
+National Agriculture Market
+is to be construed as electronic or digital) is an online trading platform for agricultural commodities in India. The market facilitates farmers, traders and buyers with online trading in commodities.
+The market helps in better
+and providing facilities for smooth marketing of produce. The market transactions stood at
+480 billion or US$5.1 billion in 2023) by January 2018, mostly intra-market. Over 90 commodities including staple food grains, vegetables and fruits are currently listed in its list of commodities available for trade.
+The eNAM markets are proving popular as the crops are weighed immediately and the stock is lifted on the same day and the payments are cleared online. In February 2018, some attractive features like
+and other mobile payments, enhanced features on the mobile app such as gate entry and payment through mobile phones and farmers database is helping adoption even more. The present trading is done mostly for intra-market, but in phases, it will be rolled out to trade in inter-market, inter-state, creating a unified national market for agricultural commodities.
+It was launched by the Ministry of Agriculture,
+. The electronic market pilot across India was launched on 14 April 2016 by
+. The Portal is managed by
+Small Farmers Agribusiness Consortium
+(SFAC) with the technology provider, NFCL’s iKisan division. A similar project was initiated by the Congress government in the State of
+, during UPA tenure and had been a great success. NDA government has rolled it out nationally.
+On the eNAM platform, farmers can opt to trade directly on their own through the mobile app or through registered commission agents.
+The eNAM is linked with 1000 markets (
+) in 18 states and 2 union territory, with over 50 lakh farmer membership in 18 states.
+The market is helping traders and exporters in procuring quality products in bulk, at one place and ensure transparent financial transactions.
+The Government plans to connect over 22,000
+, local farmers markets, with the platform. To provide better grading and assaying services, the Agriculture Department is looking at looping in
+The trading is done online, with trading computers or through an eNAM mobile application is available on
+for farmers and traders to bid and complete a transaction on the app, available in 8 languages. The
+was introduced in February 2018, to give a greater insight into the performance of each market (mandi) in terms of arrival and trade in commodities.
+The payment network RTGS/NEFT, debit card and internet banking was also integrated into the app. In 2017 mobile payment,
+support was added in the app.
+) has been selected as a digital payments partner by the National Agriculture Market (eNAM).
+will enable and facilitate online transactions for all stakeholders on the eNAM platform, including farmers, traders and farmer producer organizations (FPOs). Under this initiative, Kotak Mahindra Bank will provide payment, clearing and settlement services on the eNAM platform to facilitate trade between a buyer and seller of agri produce. Kotak Mahindra Bank has integrated its payment system and portal directly with the payment interface of eNAM, to enable quick and safe transactions for agri participants who have joined the platform.
+The mobile phone gate entry, integration of farmers database and e-learning module is available. The agents are mostly using the eNAM mobile App for trading on behalf of farmers. The critical operation of gate entry from e-NAM mobile app helps facilitate the farmers to do advance gate entry on mobile app, which in turn will reduce a lot of time for farmers coming into the market and will bring huge efficiency and facilitate smooth arrival recording at the gate. A new feature has been introduced for farmers, where they can see the progress of their lot being traded and also real time bidding progress of price will be visible to farmers on their mobile app.
+The six States with the most eNAMs as of March 2021 are Uttar Pradesh – 125 (Led by Mr. Anshul Sharma from SP Team), Madhya Pradesh – 80, Haryana - 81, Maharashtra – 118, Gujarat – 122, Telangana – 57 and Punjab - 37 (Led by Ajay Bansal from SP Team).
+A national e-market platform for transparent sale transactions and price discovery initially in regulated markets. Willing States to accordingly enact suitable provisions in their APMC Act for promotion of e-trading by their State Agricultural Marketing Board/APMC.
+Liberal licensing of traders/buyers and commission agents by State authorities without any pre-condition of physical presence or possession of shop /premises in the market yard.
+One license for a trader valid across all markets in the State.
+Harmonisation of quality standards of agricultural produce and provision for assaying (quality testing) infrastructure in every market to enable informed bidding by buyers. Common tradable parameters have so far been developed for 25 commodities.
+Single point levy of market fees, i.e. on the first wholesale purchase from the farmer.
+Provision of Soil Testing Laboratories in/ or near the selected mandi to facilitate visiting farmers to access this facility in the mandi itself. M/s. Nagarjuna Fertilizers and Chemicals Ltd. is the Strategic Partner (SP) who is responsible for the development, operation and maintenance of the platform. The broad role of the Strategic Partner is comprehensive and includes the writing of the software, customizing it to meet the specific requirements of the mandis in the States willing to integrate with NAM and running the platform
+Consortium (SFAC) is the lead promoter of NAM. SFAC is a registered society of the Department of Agriculture, Cooperation & Farmers’ Welfare (DAC&FW) under the Ministry of Agriculture and Farmer Welfare. SFAC through open tender selected Nagarjuna Fertilizers and Chemicals Ltd / Ikisan Division as Strategic Partner (SP) to develop, operate and maintain the NAM e-platform. SFAC implements NAM with the technical support of SP and budgetary grant support from DAC&FW. DAC&FW meets the expenses on software and its customization for the States and is providing it for free. DAC&FW is also giving a grant as one time fixed cost up to ₹30 lakhs per Mandi (other than to the private mandis) for installation of the e-market platform. Around 6500 APMCs operate throughout the country of which 585 district level mandis in States/UTs desirous of joining are planned to be linked by NAM. 470 mandis are planned to be integrated by March 2017 and the remaining by March 2018.
+The Cabinet Committee on Economic Affairs had approved a Central Sector Scheme for Promotion of National Agricultural Market through Agri-Tech Infrastructure Fund (ATIF). The government has allocated ₹200 crores to the newly created ATIF. With this fund SFAC will implement NAM for three years from 2015-16 to 2017-18. Each market is given ₹30 lakhs by the department.
+Advantages for various stakeholders
+Farmers: They can sell products without the interference of any brokers or middlemen thereby making competitive returns out of their investment.
+Traders: Traders will be able to do secondary trading from one APMC to another one anywhere in India. Local traders can get access to the larger national market for secondary trading.
+Buyers, Processers & Exporters
+Buyers like large retailers, processors or exporters will be able to source commodities from any mandi in India thereby reducing the inter-mediation cost. Their physical presence and dependence on intermediaries will not be needed.
+NAM will increase the number of traders and the competition among them increases. This translates into stable prices and availability to the consumers.
+There will be a reduction in bookkeeping and reporting system as it will be generated automatically. Monitoring and regulation of traders and commission agents become easy. Transparency in the process eliminates the scope of manipulation of tendering/auctioning process. Market allocation fee will increase due to an accounting of all transactions taking place in the market. It will reduce the manpower requirements as the tendering/auctioning process is carried out electronically. For instance, the system declares the winner of lots within a few seconds. It eliminates information asymmetry as all the activities of an APMC can be known directly from the website.
+NAM aims to improve the marketing aspect of the agriculture sector. With one license for the entire state and single point levy, an entire state becomes a market and the market fragmentation within the same state gets abolished. It will improve the supply chain of commodities and reduces wastages.
+Other agriculture schemes launched by Modi regime
+Agriculture initiatives schemes launched by the
+2020 Indian agriculture acts
+E-NAM, for online agrimarketing
+Micro Irrigation Fund (MIF)
+National Mission For Sustainable Agriculture (NMSA)
+National Scheme on Fisheries Training and Extension
+National Scheme on Welfare of Fishermen
+Pradhan Mantri Kisan Samman Nidhi (PMKSN)
+for minimum support scheme
+Pradhan Mantri Krishi Sinchai Yojana (PMKSY)
+Paramparagat Krishi Vikas Yojana (PKVY)
+Pradhan Mantri Fasal Bima Yojana (PMFBY)
+Agricultural insurance in India
+Rashtriya Krishi Vikas Yojana
+Kapoor, Mudit (18 September 2018).
+"Can eNAM flip Indian farmers' fate?"
+from the original on 24 November 2021
+, 14 April 2016, archived from
+Damodaran, Harish (14 April 2016).
+"What's in National Agriculture Market?"
+from the original on 17 April 2016
+"In eNAM reboot, Govt introduces six new features"
+"Kotak Mahindra Bank to Extend Online Payments to Farmers & Traders"
+from the original on 7 May 2021
+10 important government schemes for agriculture sector
+, India today, 2019-08-30.
+Economic Study of National Agriculture Market (eNAM) in Bikaner District of Rajasthan
+(MSc in Agriculture (Agricultural Economics) thesis).
+Swami Keshwanand Rajasthan Agricultural University
+Nirmal, Rajalakshmi (11 January 2018).
+"Why the eNAM platform hasn't taken off despite all the fanfare"
+https://www.youtube.com/watch?v=qoK-DafeNWk
+National Agriculture Market (NAM)
+Modelling the Enablers of e-Trading Adoption in Agricultural Marketing: A TISM-Based Analysis of eNAM
+Ranking the Factors Influencing e-Trading Usage in Agricultural Marketing
+https://en.wikipedia.org/w/index.php?title=E-NAM&oldid=1296669301
+Agricultural marketing in India
+Modi administration initiatives
+Electronic trading platforms
+Articles with short description
+Short description is different from Wikidata
+Wikipedia articles with style issues from June 2017
+All articles with style issues
+Use dmy dates from June 2016
+Use Indian English from June 2016
+All Wikipedia articles written in Indian English
+Webarchive template wayback links
+
+### SOURCE: Wikipedia — Food Security India
+
+Food security in India - Wikipedia
+From Wikipedia, the free encyclopedia
+has been a major concern in
+Global Food Security Index
+ranked India at 68th out of the 113 major countries in terms of food security.
+ranked India at 105th out of 127 countries with a score of 27.3.
+, there are nearly 195 million undernourished people in India that make up half of the world's undernourished population. In addition, roughly 73% of children in India are chronically undernourished.
+Though the current nutritional standards meet 100% of daily food requirements, India lags far behind in terms of a quality protein intake at 10%; this shortcoming can be alleviated by making available protein-rich food products such as soybeans, lentils, meat, eggs, dairy, etc. more readily accessible and affordable for Indian citizens.
+Human Rights Measurement Initiative
+finds that India is operating at only 56.8% of its capacity based its economic power to ensure its citizens have adequate food security.
+In order to ensure citizens' fundamental
+rights to accessible and affordable food
+National Food Security Act
+in 2013. Also known as the Right to Food Act, this
+food grains to approximately two-thirds of
+'s 1.33 billion population.
+It was signed into law on 10 September 2013,
+(FCI) was established in 1965 for the purpose of procurement, storage, and distribution of food grains. It has been playing a major role in the food security of India.
+The National Food Security Act, 2013 (NFSA 2013) converts into legal entitlements for existing food security programs of the Government of India. It also includes the
+Integrated Child Development Services
+Public Distribution System
+. In 2017–18, over Rs 1500 billion (7.6% of the government's total expenditure) have been allocated to provide food subsidies under the Targeted Public Distribution System (TPDS).
+The NFSA 2013 also recognizes maternity entitlements. Pregnant women, lactating mothers, and certain categories of children are eligible for daily free cereals.
+has implemented several decentralised food security initiatives through the Local Self Government Department and Kudumbashree. The Kudumbashree-run Janakeeya Hotels provide subsidised meals at low cost across the state as part of poverty alleviation and livelihood programmes.
+In Kochi, the municipal corporation operates Samridhi@Kochi, a subsidised meal initiative implemented with Kudumbashree units to provide affordable food through designated outlets.
+has launched the 'Indira Canteen', which serves breakfast, lunch, and dinner at a very low price. This idea was implemented by
+as CM so that no one in the state would go hungry and everyone would get healthy food.
+has supported the Nalabothu Foundation, which provides free meals to people in need by redistributing excess food from homes, restaurants, businesses, canteens, and gatherings. This scheme was brought to national attention by Prime Minister Modi.
+has launched 'Amma Unavagam' (Mother's canteen), or more commonly known as Amma canteen.
+The genesis of this program could be traced to the scheme proposed by
+Nimbkar Agricultural Research Institute
+in 2012 and is continuing its part in the
+A lack of access to affordable and healthy foods is widespread throughout India. With over 60% of India's population depending on agriculture for their livelihoods, the agricultural sector is critical for both India's economy and food security levels across the country.
+However, India's agricultural sector faces a growing number of challenges, including lower agricultural productivity due to climate volatility and reduced available farmland partially due to India's rapidly increasing population outpacing economic growth that strains India's natural resources and land availability.
+India produces around 100 million tonnes of rice every year. While there might be enough food for the whole population of India, many families and especially children in India don't have access to food because of financial problems. Thus, this is the cause of millions of malnourished children around India. The cultural knowledge in India allows them to have a very nutritional and balanced diet.
+Nearly the whole of the Indian population has rice at least once a day which allows them to have carbohydrates in their system. Since India is most commonly known for producing and exporting rice to other countries, their lifestyle will be mainly dominated by rice.
+Public Distribution System
+National food security act, 2013
+"Global Food Security Index (GFSI)"
+"India - Global Hunger Index"
+"Nutrition and Food Security - UN India"
+"India: Global Food Security Index"
+"Human Rights Measurement Initiative – The first global initiative to track the human rights performance of countries"
+humanrightsmeasurement.org
+"India - HRMI Rights Tracker"
+"National Food Security Act"
+. PRS Legislative Research. Archived from
+"Press Information Bureau"
+"Food Security Act To Be Implemented From June 5"
+. Archived from the original on 17 July 2014
+"Food Corporation of India"
+"Expenditure Budget, Union Budget 2017-18"
+"The National Food Security Act, 2013"
+"Kudumbashree women drive Kerala's 'hunger-free' project through Rs 20 meals"
+"Samridhi@Kochi expands affordable meal outlets in city"
+"Indira Canteen, Karnataka"
+"Tamil Nadu's Amma canteen concept catches on in other states"
+How Village Restaurants Could Change The Lives Of The Rural Poor
+, Central Intelligence Agency, 5 September 2023, archived from
+"USDA ERS - India Continues to Grapple with Food Insecurity"
+Swaminathan, M.S.; Bhavani, R.V. (2013).
+"Food production & availability - Essential prerequisites for sustainable food security"
+The Indian Journal of Medical Research
+Ramaswamy, S. (2017). Food Security in India. India: MJP Publishers.
+https://ncert.nic.in/textbook/pdf/iess204.pdf
+https://dfpd.gov.in/pds-aay.htm
+Integrated Child Development Services
+Integrated Child Development Services, Tamil Nadu-
+Academy of Development Science, Maharashtra-
+https://en.wikipedia.org/w/index.php?title=Food_security_in_India&oldid=1356277942
+Articles with short description
+Short description is different from Wikidata
+Use dmy dates from March 2017
+Use Indian English from September 2023
+All Wikipedia articles written in Indian English
+Webarchive template wayback links
+
+### SOURCE: Wikipedia — Minimum Support Price India
+
+Minimum support price (India) - Wikipedia
+From Wikipedia, the free encyclopedia
+Instrument of agriculture price policy in India
+) is the minimum price for select crops raised in
+considers as remunerative for farmers and hence deserves support. This is different from procurement price and issue price. It is generally announced before the sowing/planting season.
+It is approved by the government and aims to safeguard the farmer to a minimum profit for the harvest while at the same time increasing
+MSP was initially an incentive for farmers to adopt technology with an aim of increasing the productivity of agricultural land in the 1960s, however in the 2000s it is seen as a
+The effectiveness of such a price policy has varied widely between states and commodities.
+Awareness among farmers of the existence of an MSP is poor at 23%, while awareness of MSP procurement agencies is also poor with only about 20–25% of wheat and paddy produce being sold at MSP.
+The Indian government sets the price for about two dozen commodities twice a year.
+MSP is fixed on the recommendations of the
+Commission for Agricultural Costs and Prices (CACP)
+an apex advisory body for pricing policy under the
+CACP in turn recommends the pricing according to a diverse range of factors including national requirements, available resources, farmer wages, cost of living and product competitiveness.
+However, not all recommendations of CACP are adopted, sometimes, there can be significant difference with the price approved by the government.
+National Agricultural Co-operative Marketing Federation
+(NAFED) are involved in implementing the MSP at the state level.
+While providing a support price to farmers, MSP also supports the
+public distribution system
+which provides subsided food.
+Guaranteed MSP is one of the major demands of the
+2020–2021 Indian farmers' protest
+In the 1960s, India saw food shortages such as the
+, resulting from droughts and war.
+During the prime years of the
+in that decade, a number of agriculture policy strategies were mooted including a government price policy for food grains.
+One of the main goals was to increase the productivity of agricultural land.
+High yield varieties, better equipment and fertilizers were among the strategies adopted.
+Price policy support aimed at increasing land productivity was part of this.
+This led to the setting up of the Agricultural Price Commission (APC) in 1965.
+The Commission introduced a number of price policies including procurement at pre-decided prices, minimum support prices and a distribution system to supply food grains at subsidised rates.
+This body was reconstituted into the
+Commission for Agricultural Costs and Prices
+(CACP) in March 1985 with a new and broader terms of reference.
+A number of other institutions are involved in the process of implementing the MSP, including central organisation along with their state level bodies. This includes the
+National Agricultural Co-operative Marketing Federation
+These changes resulted in increased production of grains such as wheat and rice resulting in grain shortages to grain surpluses.
+At the same time the implementation of these price policies was biased and resulted in a decreased focus on diversification, creating shortages in pulses and edible oils.
+The severity of these adverse impacts vary according to state, region, commodity, and farmer.
+India is highly skewed in the distribution of its agricultural resources, and accordingly, select regions have benefitted from a MSP.
+data only 23% of farmers in the rural agricultural households in India are aware of MSP of crops.
+Awareness varies from 0 to 50% according to state.
+Even fewer are aware of a procurement agency buying at MSP.
+In 2018-19, a quarter of the total paddy sales and only 20% of wheat were sold at MSP.
+Attempts to ensure MSP is fulfilled have included the decades-old Price Support Scheme (PSS),
+the 2015 Decentralized Procurement Scheme (DCP),
+and more recently the 2018 umbrella campaign, the
+Farmer Income Protection Scheme (PM AASHA)
+Under AASHA, a price deficiency payment (PDP) system has been launched under which the government will partly compensate farmers for those who have had to sell their crops at market prices less than the MSPs.
+This could result in large savings for the government as it would not have to procure and store the crops.
+While recommending price policy of various commodities under its mandate, the
+Commission for Agricultural Costs and Prices (CACP)
+keeps in mind the various Terms of Reference (ToR) given to it in 2009.
+To advise on the price policy of paddy/rice, wheat, jowar, [...] and such other commodities as the Government may decide from time to time, with a view to evolving a balanced and integrated price structure in the perspective of the overall needs of the economy and with due regard to the interests of the producer and the consumer.
+According to the terms of reference, the Commission has been advised to keep a few points in mind when recommending the price policy. This includes incentivising the farmer for production as per national requirements, allowing for the rational use of resources, the impact on wages, cost of living and product competitiveness. The Commission can also recommend non-price measures and ways to make the price policy implementation effective.
+However, sometimes there are large variations between what is recommended by the CACP, and what is declared by the government due to selective politics.
+There are a number of different ways MSP is calculated and it is not always clear what is intended in policy documents such as
+2018 Union budget of India
+Main crops boosted through price policy implementation
+Among food grains wheat and rice have unintentionally benefitted from biased implementation of MSP to the detriment of other crops covered under MSP such as pulses and oilseeds. Among other crops sugar cane and cotton have benefitted.
+A total of 23 commodities are covered by MSP mechanism:
+including FRP for Sugarcane.
+Report of the Jha Committee on Foodgrain Prices
+was the first step in organizing an agricultural price policy for the country.
+January 1965: Agricultural Prices Commission (APC) set up.
+, APC submits its first report.
+The commission suggests MSPs for paddy.
+1985: Agricultural Prices Commission reconstituted as the
+Commission for Agricultural Costs and Prices
+1980: S. R. Sen Committee publishes report
+Report recommends better price support for pulses and oilseeds. It also suggests competitive MSPs with regard to imports.
+2018: The finance minister announces that MSP on
+crops will be 50% more the production cost.
+2020: Farmers demand MSP guarantee as part of the demands during the
+2020–2021 Indian farmers' protest
+On a larger scale, trade policy is disconnected from MSP.
+For example, In 2021, 95% paddy growers in Punjab benefited from MSP, while mere 3.6% in UP.
+Largely confined to rice & wheat.
+it promotes rice-wheat system, thereby causing
+in 2023-24 budget, food & fertilizer subsidy alone constituted 1/8th of total Budget.
+Economics have noted around 15 bps rise in inflation per 1 percentage point rise in MSP.
+Under India's Public Stockholding Policy, the government, through agencies like the Food Corporation of India (FCI), procures crops like rice and wheat from farmers at the Minimum Support Price (MSP) to be distributed under welfare schemes such as the Public Distribution System (PDS). However, procurement at prices higher than market prices is considered to be subsidized, as per WTO rules. Hence, the support provided is counted towards the overall ceiling on trade-distorting support (Amber Box measures). Thus, it should not breach the ceiling (de minimis)—10% of the value of total production, as set by the WTO for developing nations under the Agreement on Agriculture. However, India has breached this limit. For example, it informed the WTO that the value of rice production in 2022-23 was $52.8 billion, while it provided subsidies of $6.39 billion, equaling 12.1%. Thus, for the fifth time, India has invoked the Peace Clause set out in the Bali Ministerial Decision on Public Stockholding for Food Security Purposes, which allows developing nations to breach the ceiling without legal consequences, though as an interim measure until a permanent solution is achieved.
+Committee on Doubling Farmers' Income report, Vol. 1 (2017)
+Bera, Sayantan; Roche, Elizabeth (1 February 2018).
+"Budget 2018 on Agriculture: Can new MSP prop up rural economy?"
+"Govt ushered historic increase in MSP, doing everything possible to double farmers' income: PM Modi"
+Bhalla, Randhawa & Tyagi 1989
+Aditya, K. S.; Subash, S. P.; Praveen, K. V.; Nithyashree, M. L.; Bhuvana, N.; Sharma, Akriti (2017).
+"Awareness about Minimum Support Price and Its Impact on Diversification Decision of Farmers in India"
+Asia & the Pacific Policy Studies
+Kapil, Shagun (14 September 2021).
+"Most farmers did not know of agencies that procured crop under MSP: Report"
+Chand, Ramesh (31 January 2018).
+"Budget 2018: Focus on MSP ideal for tackling farm distress"
+Damodaran, Harish (3 February 2018).
+"Agriculture: Union Budget promises MSP 50% above cost, doesn't define which cost"
+. Ministry of Agriculture & Farmers Welfare, Government of India. 3 March 2020
+. Commission for Agricultural Costs and Prices, Department of Agriculture and Cooperation, Ministry of Agriculture
+"Mandate. Terms of Reference of the Commission vide Ministry of Agriculture (Department of Agriculture and Cooperation)'s Resolution No. 49011/6/2009-EA"
+Commission for Agricultural Costs and Prices, Department of Agriculture, Cooperation and Farmers Welfare, Ministry of Agriculture and Farmers Welfare
+from the original on 11 November 2021.
+Kishore, Roshan; Jha, Abhishek (23 November 2021).
+"Guaranteed MSP? Both farmers and govt need to look at three key points"
+Integrated Research and Action for Development (2007)
+Nair, KP Prabhakaran (19 January 2021).
+"The minimum support price conundrum and Indian farming"
+Integrated Research and Action for Development (2007)
+Integrated Research and Action for Development (2007)
+Jadhav, Radheshyam (3 November 2021).
+"How many agricultural households are aware of MSP?"
+"Price Support Scheme (PSS). The Operational Guidelines"
+. Department of Agriculture & Farmers Welfare, Ministry of Agriculture and Farmers' Welfare.
+"Decentralised procurement to be encouraged to enhance the efficiency"
+. Ministry of Consumer Affairs, Food & Public Distribution, Government of India. 15 December 2015
+"Functioning of PM-AASHA Scheme"
+. Ministry of Agriculture & Farmers Welfare, Government of India. 21 September 2020
+Nirmal, Rajalakshmi (10 January 2018).
+"All you wanted to know about Price Deficiency Payment"
+Committee on Doubling Farmers' Income report, Vol. 1 (2017)
+"Report of the Jha Committee on Foodgrain Prices. For 1964-65 season"
+Commission for Agricultural Costs and Prices, Department of Agriculture, Cooperation and Farmers Welfare, Ministry of Agriculture and Farmers Welfare
+from the original on 9 September 2021.
+Chikermane, Gautam (4 August 2018).
+"70 Policies — Agricultural Prices Commission, 1965"
+"Recommendations of High Level Committee on restructuring of FCI"
+Press Information Bureau, Government of India
+. Ministry of Consumer Affairs, Food & Public Distribution. 22 January 2015
+"Union Budget 2018: Govt says MSP of Kharif crops to be at least 1.5 times of production cost"
+"Repeal of agri laws: Why some farmers are now insisting on legalising MSP"
+Varma, Sonal; Nandi, Aurodeep (27 February 2018).
+"The changing politics of food price inflation"
+"WTO | Ministerial conferences - in brief"
+Suneja, Kirtika (8 April 2024).
+"India uses peace clause fifth time, for rice subsidies given in 2022"
+"Used Peace Clause to Provide Excess Support to Rice Farmers: India to WTO"
+Bhalla, G. S.; Randhawa, N. S.; Tyagi, D. S. (1989).
+Implementation and Administration of Agricultural Price Policy in Asia
+Extension of MSP: Fiscal and Welfare Implications (A study for the Planning Commission)
+, Integrated Research and Action for Development (IRADe), Planning Commission. NITI Aayog, Government of India, October 2007
+Deshpande, R S (December 2003),
+Impact of Minimum Support Prices on Agricultural Economy
+, Bangalore: Agricultural Development and Rural Transformation Unit.
+Institute for Social and Economic Change
+Krishnaji, N. (1990). "Agricultural Price Policy: A Survey with Reference to Indian Foodgrain Economy".
+Economic and Political Weekly
+"March of Agriculture since Independence and Growth Trends" - Historical Analysis and Examination of India's Agricultural Production and Farmers' Income
+Report of the Committee on Doubling Farmers' Income
+Committee on Doubling Farmers' Income
+, Department of Agriculture, Cooperation and Farmers' Welfare, Ministry of Agriculture & Farmers' Welfare. August 2017.
+Agricultural Price Policy in India
+. Concept Publishing Company.
+Aditya, K.S.; Subash, S.P.; Praveen, K.V.; Nithyashree, M.L.; Sharma, Akriti; Bhuvana, N. (7 August 2017).
+"Awareness about Minimum Support Price and Its Impact on Diversification Decision of Farmers in India"
+Asia & the Pacific Policy Studies
+Parikh, Kirit S.; Ganesh-Kumar, A.; Darbha, Gangadhar (2003). "Growth and Welfare Consequences of Rise in MSP".
+Economic and Political Weekly
+"Government Fails to Sustain Minimum Prices".
+Economic and Political Weekly
+Raghavan, M. (2011). "Political Economy of Farm Price Fixation: A Historical Sketch".
+Shankar, Kripa (2009). "Unfair Minimum Support Price".
+Economic and Political Weekly
+Evaluation Study On Efficacy of Minimum Support Prices (MSP) on Farmers (DMEO Report No.231)
+(Report). NITI Aayog: Development Monitoring and Evaluation Office. Government of India. January 2016
+Singh, S J; Shinde, J R; Jain, S C; Prasasd, Kamta; Upadhye, S K; Mishra, C K (September 2002),
+Impact of Minimum Support Prices on the Agricultural Economy of Madhya Pradesh
+, vol. Study No. 87, Madhya Pradesh: Jawaharlal Nehru Krishi Vishwa Vidyalaya
+Damodaran, Harish (6 October 2020).
+"Explained: Why it's an underestimate to say only 6% farmers benefit from MSP"
+MSP fixed by the government 2010 to 2020 in Rs. per quintal
+. Department of Agriculture & Cooperation and Farmers Welfare, Ministry of Agriculture and Farmers Welfare, Government of India. 8 January 2021.
+https://en.wikipedia.org/w/index.php?title=Minimum_support_price_(India)&oldid=1344895469
+Agricultural marketing in India
+Articles with short description
+Short description is different from Wikidata
+Use dmy dates from November 2021
+Use Indian English from November 2021
+All Wikipedia articles written in Indian English
+Pages using multiple image with auto scaled images
+Incomplete lists from November 2021
+Minimum support price (India)
+
+### SOURCE: Wikipedia — Insolvency Bankruptcy Code
+
+Insolvency and Bankruptcy Code, 2016 - Wikipedia
+From Wikipedia, the free encyclopedia
+Act of the Parliament of India
+Insolvency and Bankruptcy Code, 2016
+which creates a consolidated framework that governs insolvency and bankruptcy proceedings for companies, partnership firms, and individuals.
+Prior to the IBC, the legislative framework for insolvency and restructuring was fragmented across multiple legislations, such as the
+, the Sick Industrial Companies (Special Provisions) Act, 1985,
+Securitization and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002
+, the Recovery of Debts due to Banks and Financial Institutions Act (RDDBFI Act), 1993, and others.
+created the Bankruptcy Legislative Reforms Committee (BLRC). The committee was headed by
+, and tasked with drafting a new bankruptcy law. The Committee submitted its
+, which included a draft bill, on 4 November 2015. A modified version of the draft bill, after the incorporation of public comments, was introduced in the Sixteenth Lok Sabha by Finance Minister
+as the Insolvency and Bankruptcy Code, 2015.
+The bill was tabled on 23 December 2015. A Joint Parliamentary Committee on the Insolvency and Bankruptcy Code, 2015 (JPC) was set up and the bill was referred to it for detailed analysis.  The JPC submitted its
+, which included a new draft of the Bill, 28 April 2016.
+It was passed by the Lok Sabha on 5 May 2016, and by the Rajya Sabha on 11 May 2016. Subsequently, it received assent from President
+The first insolvency resolution order under this code was passed by
+National Company Law Tribunal
+Synergies-Dooray Automotive Ltd.
+in CP(IB)No. 01/HDB/2017 on 14 August 2017, reported in [2017] ibclaw.in 23 NCLT. The plea for insolvency was submitted by company on 23 January 2017. The resolution plan was submitted to NCLT within a period of 180 days as required by the code, and the approval for the same was received on 2 August 2017 from the tribunal. The final order was uploaded on 14 August 2017 on the NCLT website.
+The First case under Indian Insolvency law before Supreme Court was in
+Innoventive Industries Ltd. v. ICICI Bank and Anr
+: The Code outlines separate insolvency resolution processes for individuals, companies and partnership firms. The process may be initiated by either the debtor or the creditors. A maximum time limit, for completion of the insolvency resolution process, has been set for corporates and individuals. For companies, the process will have to be completed in 180 days, which may be extended by 90 days, if a majority of the creditors agree. For start ups (other than partnership firms), small companies and other companies (with asset less than Rs. 1 crore), resolution process would be completed within 90 days of initiation of request which may be extended by 45 days.
+The Insolvency and Bankruptcy Code (Amendment) Act, 2019 has increased the mandatory upper Time limit of 330 days including time spent in legal process to complete resolution process.
+: The Code establishes the
+Insolvency and Bankruptcy Board of India
+, to oversee the insolvency proceedings in the country and regulate the entities registered under it. The Board will have 10 members, including representatives from the Ministries of Finance and Law, and the
+: The insolvency process will be managed by licensed professionals. These professionals will also control the assets of the debtor during the insolvency process.
+Bankruptcy and Insolvency Adjudicator
+: The Code proposes two separate tribunals to oversee the process of insolvency resolution, for individuals and companies: (i) the
+National Company Law Tribunal
+Limited Liability Partnership firms
+; and (ii) the Debt Recovery Tribunal for individuals and partnerships.
+The IBC envisions that the entire Corporate Insolvency Resolution Process (CIRP) must take place within 180 days of the admission of the application. A CIRP must be mandatorily completed within 330 days, including any extension or litigation period.
+The Hon'ble Supreme Court in
+Committee of Creditors of Essar Steel India Ltd.
+v. Satish Kumar Gupta & Ors.,
+has struck down the upper limit of 330 days holding that it may be open in some cases for the Adjudicating Authority and/or Appellate Tribunal to extend time beyond 330 days.
+In the case of a corporate debtor, an application for insolvency proceedings must be submitted to the Adjudicating Authority (AA), which is the NCLT. The application may be filed by a financial creditor (Section 7), an operational creditor (Section 9), or the corporate debtor (Section 10) itself. Section 11 enumerates the persons
+to make an application, such as corporate debtor who was in a CIRP at the time of the application, or had been in one recently.
+The maximum time allowed to consider the application is 14 days. If the application is allowed, the Adjudicating Authority: (i) declares a moratorium; (ii) causes a public announcement of the CIRP process and calls for the submission of claims; and (iii) appoints an Interim Resolution Professional (IRP).
+On the date on which the insolvency commences, a
+is declared, and it remains in force until the end of the CIRP. The CIRP ends, either when the AA approves a resolution plan under Section 31(1), or when it passes a liquidation order under Section 33. The moratorium ensures that the CIRP has a free-rein and is the only mechanism through which claims are settled. It bars the institution of litigation against the corporate debtor, while at the same time suspending the corporate debtor's ability to move, sell, or transfer any of its assets. It bars actions both
+the corporate debtor. However, the moratorium has certain exceptions, such as Section 14(2A), which allows the IRP to continue to supply of such goods and services as it considers necessary to preserve the value of the corporate debtor.
+For the said period, the board of directors of the company stands suspended, and the promoters do not have a say in the management of the company. The IRP, if required, can seek the support of the company's management for day-to-day operations. If the CIRP fails in reviving the company, the liquidation process is initiated.
+2017 Amendment prohibits certain persons from submitting a resolution plan in case of defaults. These include: (i) wilful defaulters, (ii) promoters or management of the company if it has an outstanding non-performing debt for over a year, and (iii) disqualified directors, among others.  Further, it bars the sale of property of a defaulter to such persons during liquidation.
+"The Journey of Insolvency & Bankruptcy Code"
+"PRS | Bill Track | The Insolvency and Bankruptcy Code, 2015"
+"Joint Committee Report Summary"
+"The insolvency and bankruptcy code, 2016"
+"NCLT okays first insolvency resolution scheme under IBC"
+"India Overhauls Century-Old Bankruptcy Laws in Win for Modi"
+Dutt, Ishita Ayan (28 October 2019).
+"IBC resolutions exceed new time limit of 330 days prescribed by govt"
+"Legislative Brief of the Code"
+"Summary of landmark judgment of Supreme Court in Committee of Creditors of Essar Steel India Limited vs Satish Kumar Gupta & Ors., in Insolvency and Bankruptcy Code, 2016 – IBC Laws"
+"PRS | Bill Track | The Insolvency and Bankruptcy Code (Amendment) Bill, 2017"
+Rebello, Joel (14 March 2018),
+"Why resolution of these 10 NPA accounts will be a crucial test for IBC"
+"Essar Steel: Finally bankers expect money next month"
+"Tata Steel subsidiary acquires 72% stake in Bhushan Steel"
+"Bhushan Steel Acquisition By Tata Steel: Piyush Goyal Calls It Historic Breakthrough"
+Lele, Ishita Ayan Dutt & Abhijit (5 March 2021).
+"Lenders with majority vote for closing Bhushan Power deal with JSW Steel"
+"Reliance Industries gets NCLT approval for Alok Industries - Times of India"
+Kundu, Shayan Ghosh, Rhik (19 October 2020).
+"Jet will need more capital post-rescue"
+:  CS1 maint: multiple names: authors list (
+"Lenders approve Rs 23,000 crore resolution plan for Reliance Communications"
+"India cenbank moves to begin bankruptcy proceedings against DHFL"
+Chatterjee, Dev (17 January 2021).
+"Banks to get 33% of dues spread over five years from DHFL resolution"
+Panda, Subrata (29 September 2021).
+"Piramal Group acquires DHFL for total consideration of Rs 34,250 cr"
+"Reliance Capital COC rejects all bids, decides liquidation: Sources"
+"Future Retail lenders select Deloitte backed interim resolution professional to take the company to bankruptcy court"
+Insolvency and Bankruptcy Code, 2016
+Official website of Insolvency and Bankruptcy Board of India (IBBI)
+https://en.wikipedia.org/w/index.php?title=Insolvency_and_Bankruptcy_Code,_2016&oldid=1345504950
+Acts of the Parliament of India 2016
+Financial regulation in India
+CS1 maint: multiple names: authors list
+Articles with short description
+Short description matches Wikidata
+Use dmy dates from May 2016
+Use Indian English from May 2016
+All Wikipedia articles written in Indian English
+All articles with unsourced statements
+Articles with unsourced statements from August 2017
+Webarchive template wayback links
+Insolvency and Bankruptcy Code, 2016
+
+### SOURCE: Digital India Portal
+
+Digital India: MeitY, Government of India
+भारत सरकार | Government of India
+Latest Announcements Slider
+Digital India Talk Show at Goa College of Engineering
+Digital India Talk Show at BITS Pilani, K K Birla Goa Campus
+DPDP Workshop for IT Ecosystem for Government Officials in UT of Chandigarh Administration
+Digital India Talk Show at Cotton University, Assam
+Digital India Awareness Workshop for State Govt Departments in Assam
+Total Karmayogis Onboarded
+Total No of Functional CSC
+Digital India Awareness Workshop for State Government Departments in Chhattisgarh
+Awareness Workshops on User Experience and the UX4G Design System in Odisha
+National Consultative Workshop on “Strengthening Cyber Security Frameworks for State Data
+DI Talk Show cum Interactive Session at North-Eastern Hill University (NEHU), Shillong
+DI Talk Show cum Interactive Session at Ajeenkya DY Patil University, Pune
+Digital India State Consultation Workshop held in Meghalaya
+Two-day Digital India State Consultation Workshop held in Gujarat
+MeitY participates in Convergence India 2026—a premier technology and innovation exhibition
+Digital India Talk Show and Interactive Session conducted at the Greater Noida Institute of Technology (GNIOT)
+Digital India Talk Show cum Interactive Session organized at Sharda University, Greater Noida
+Digital India Talk Show cum Interactive Session conducted at Swami Vivekanand Subharti University, Meerut
+DPDP Workshop organised in Manipur
+Digital India State Consultation Workshop held in Manipur in collaboration with DIT, Government of Manipur
+Digital India Talk Show in Manipur at Dhanamanjuri University
+Sensitisation Workshop on the DPDP Act at Vigyan Bhawan, New Delhi
+Digital India Awareness Workshop Captivates at Netaji Subhas University of Technology, Delhi
+Awareness & Sensitization Workshop on User Experience and Design System conducted at NIC, Manipur
+NeGD Chintan Shivir 2026 organised on the theme ‘Redesigining Our Work, Culture and Future Together’
+DPDP Workshop in Jaipur for DoIT&C, Government of Rajasthan
+Kaushal Rath flagged off with “Yuva AI for All” for Democratising AI Literacy Across India
+Prime Minister Shri Narendra Modi inaugurates India AI Impact Summit 2026
+Digital India Awareness Workshop Captivates at National Law University, Delhi
+Digital India Awareness Workshop on India AI Impact Summit 2026 and Digital India Initiatives in Daman & Diu
+NIT Nagaland Hosts Successful Pre-AI Impact Summit Workshop
+India AI Impact Pre-Summit Workshop organised at Kavaratti
+MeitY participates in Bharat Parv 2026 at Red Fort, New Delhi from January 26 – 31, 2026
+DPDP Workshop for IT Ecosystem conducted in Pducherry
+Digital India Awareness Workshop on India AI Impact Summit 2026 conducted in Sikkim
+DI Awareness Workshop on IndiaAI Impact Summit & DI Initiatives successfully conducted in Arunachal Pradesh
+DI Awareness Workshop on IndiaAI Impact Summit & DI Initiatives successfully conducted in Tripura
+DI Awareness Workshop on IndiaAI Impact Summit & DI Initiatives successfully conducted at IIIT Naya Raipur, Chhattisgarh
+Digital India Awareness Workshop on India AI Impact Summit 2026 and Digital India initiatives in Mizoram
+DI Talk Show at Bharati Vidyapeeth’s Institute of Computer Applications & Management, Delhi
+DI Talk Show at Guru Gobind Singh Indraprastha University, Dwarka, Delhi
+DPDP Workshop for IT Ecosystem conducted in Chandigarh
+Workshop on India AI Impact Summit 2026 in Kargil, Ladakh
+Awareness & Sensitization Workshop on User Experience and Design System in Jaipur
+Digital India Talk Show hosted at I.T.S. School of Management, Ghaziabad
+Inauguration of the myScheme Portal in Uttarakhand: A Step Towards Digital Governance
+MeitY’s Pavilion at the 44th India International Trade Fair (IITF 2025)
+The Developer Workshop on Certificate-less governance programme in Kerala
+Member States reflect on framework for South-East Asia Digital Health and AI Collaborative Network (SEA-DAC) at Regional Open Digital Health Summit 2025
+DPDP Workshop for IT Ecosystem conducted in Dehradun
+Goa State Level Sensitization Workshop on User Experience (UX) and Design System
+DigiLocker National Conference 2025 successfully conducted at Bharat Mandapam, Delhi
+Digital India Talk Show at the Ajay Kumar Garg Engineering College, Ghaziabad
+NeGD exhibits Digital India initiatives at IMC 2025
+Global Fintech Fest 2025 | Jio World Convention Center, Mumbai
+Training Program on Data Protection and Data Governance at Narayani Heights, Ahmedabad
+Logo and Key Flagship Initiatives for the India-AI Impact Summit 2026 unveiled
+Workshop on DigiLocker/ Entity Locker in Punjab Secretariat
+National Conference on e-Governance 2025, Visakhapatnam
+Training Program on Data Protection and Data Governance in Lucknow
+Digital India Talk Show at Lucknow University
+Digital India Talk Show at Maharaja Agrasen Institute of Technology
+Madhya Pradesh State Level Sensitization Workshop on User Experience (UX) and Design System
+SEMICON India 2025 showcased India’s Rising Role in the Global Semiconductor Ecosystem
+Digital India Awareness University Workshop cum Digital India Talk Show at the Lady Shri Ram College for Women
+28th National Exhibition, Kolkata showcased key Digital India projects
+Successful Organization of the Digital India Workshop at IIPS, Mumbai
+Odisha State Level Sensitization Workshop on User Experience (UX) and Design System
+Industry Consultation Meeting of National Data Centre Policy 2025
+Awareness & Sensitisation Workshop on User Experience and Design System
+Orientation of the Digital India program
+Workshop on DigiLocker, EntityLocker and UMANG in Puducherry
+Digital India Talk Show at Pondicherry University
+Digital India Talk Show and Workshop on DigiLocker & EntityLocker in Nagaland
+Awareness and Sensitization on User Experience and Design Systems on UX4G” at IT Bhawan, Shimla.
+Workshop on Digital Personal Data Protection Act for IT Ecosystem in Thiruvananthapuram, Kerala
+NeGD organises Awareness Workshop and Onboarding Exercise for Entity Locker in Patna
+India’s Common Compute Capacity Crosses 34,000 GPUs, 3 More Startups to Develop and Deploy Indian Foundation Models
+Digital India State Consultation Workshop Concludes with a Unified Vision for Tech-Driven Governance
+The 2-day Workshop on Emerging Technologies.
+Union Minister Ashwini Vaishnaw Launches Guidelines and Portal for Electronics Component Manufacturing Scheme
+Digital India Talk Show cum Interactive Session in collaboration with the Kerala State IT Mission (KSITM) and ICT Academy of Kerala
+Digital India State Consultation Workshop at Kerala
+Awareness Session on “Understanding Digital Personal Data Protection Act, 2023”
+Digital India Awareness University Workshop at Army Institute of Education
+Awareness and Sensitization Workshop on User Experience and Design System
+Launch of Digital Brand Identity Manual (DBIM) and 1st CIO Conference 2025
+Consultation on Draft DPDP Rules, 2025
+Digital India Awareness University Workshop at Indian Institute of Technology, BHU
+Digital India Awareness University Workshop at COEP Technological University
+Digital India Awareness University Workshop at the Birla Institute of Technology, Pilani
+Digital India Talk Show at the Bennett University
+Digital India Talk Show cum Interactive Session at Amity University
+Digital India Awareness University Workshop cum DI Talk Show at NIT, Durgapur
+Digital India Awareness University Workshop cum Digital India Talk Show at Central University of Rajasthan
+MeitY Secretary Shri S. Krishnan inaugurates new Digital India Corporation office in Noida
+‘Digital India Talk Show’ cum Interactive Session at the Indian Maritime University, Chennai
+Digital India State Consultation Workshop at Tamil Nadu
+Digital India State Consultation Workshop at Lucknow
+Digital India Pavilion at IITF Bharat Mandapam, Delhi
+Digital India Awareness University Workshop cum Digital India Talk Show at Gati Shakti Vishwavidyalaya
+Digital India Awareness University Workshop cum Digital India Talk Show at Gautam Buddha University
+Digital India Talk Show cum Interactive Session at Sharda University
+Chief Information Security Officer (CISO) Workshop on Cyber Security
+Powering Transformation through UI/UX for Digital Governance
+Digital India Awareness University Workshop cum DI Talk Show at Hansraj College
+State Capacity Building Workshop on Emerging Technology in Arunachal Pradesh
+8th edition of India Mobile Congress
+Digital India Awareness University Workshop cum Digital India Talk Show at University of Allahabad, Uttar Pradesh
+International Mother Language Day 2024
+BHASHINI at 46th Session of WHC 2024
+Indiahandmade workshop for review of producer companies under AHVY scheme
+National Conference on Automated Permanent Academic Account Registry
+MeitY’s Republic Day Tableau
+Global Partnership on Artificial Intelligence
+Digital India Awareness University Workshop cum Digital India Talk Show at University of Delhi
+Digital India Awareness University Workshop cum Digital India Talk Show at Jamia Millia Islamia
+G20 4th Digital Economy Working Group Meeting
+Experience Bhashini at G20
+First G-20 Infrastructure Working Group (IWG) Meeting in Pune
+G20 DEWG Meeting in Hyderabad
+Digital India Week 2022- Digital Mela
+Digital India Week 2022- Digital Mela
+Global Partnership on Artificial Intelligence
+Digital India Awareness University Workshop cum Digital India Talk Show at University of Delhi
+Digital India Awareness University Workshop cum Digital India Talk Show at Jamia Millia Islamia
+G20 4th Digital Economy Working Group Meeting
+Experience Bhashini at G20
+First G-20 Infrastructure Working Group (IWG) Meeting in Pune
+G20 DEWG Meeting in Hyderabad
+MeitY Secretary Shri S. Krishnan inaugurates new Digital India Corporation office in Noida
+‘Digital India Talk Show’ cum Interactive Session at the Indian Maritime University, Chennai
+Digital India State Consultation Workshop at Tamil Nadu
+Digital India State Consultation Workshop at Lucknow
+Digital India Pavilion at IITF Bharat Mandapam, Delhi
+Digital India Awareness University Workshop cum Digital India Talk Show at Gati Shakti Vishwavidyalaya
+Digital India Awareness University Workshop cum Digital India Talk Show at Gautam Buddha University
+Digital India Talk Show cum Interactive Session at Sharda University
+Chief Information Security Officer (CISO) Workshop on Cyber Security
+Powering Transformation through UI/UX for Digital Governance
+Digital India Awareness University Workshop cum DI Talk Show at Hansraj College
+State Capacity Building Workshop on Emerging Technology in Arunachal Pradesh
+8th edition of India Mobile Congress
+Digital India Awareness University Workshop cum Digital India Talk Show at University of Allahabad, Uttar Pradesh
+International Mother Language Day 2024
+BHASHINI at 46th Session of WHC 2024
+Indiahandmade workshop for review of producer companies under AHVY scheme
+National Conference on Automated Permanent Academic Account Registry
+MeitY’s Republic Day Tableau
+Digital India Talk Show hosted at I.T.S. School of Management, Ghaziabad
+Inauguration of the myScheme Portal in Uttarakhand: A Step Towards Digital Governance
+MeitY’s Pavilion at the 44th India International Trade Fair (IITF 2025)
+The Developer Workshop on Certificate-less governance programme in Kerala
+Member States reflect on framework for South-East Asia Digital Health and AI Collaborative Network (SEA-DAC) at Regional Open Digital Health Summit 2025
+DPDP Workshop for IT Ecosystem conducted in Dehradun
+Goa State Level Sensitization Workshop on User Experience (UX) and Design System
+DigiLocker National Conference 2025 successfully conducted at Bharat Mandapam, Delhi
+Digital India Talk Show at the Ajay Kumar Garg Engineering College, Ghaziabad
+NeGD exhibits Digital India initiatives at IMC 2025
+Global Fintech Fest 2025 | Jio World Convention Center, Mumbai
+Training Program on Data Protection and Data Governance at Narayani Heights, Ahmedabad
+Logo and Key Flagship Initiatives for the India-AI Impact Summit 2026 unveiled
+Workshop on DigiLocker/ Entity Locker in Punjab Secretariat
+National Conference on e-Governance 2025, Visakhapatnam
+Training Program on Data Protection and Data Governance in Lucknow
+Digital India Talk Show at Lucknow University
+Digital India Talk Show at Maharaja Agrasen Institute of Technology
+Madhya Pradesh State Level Sensitization Workshop on User Experience (UX) and Design System
+SEMICON India 2025 showcased India’s Rising Role in the Global Semiconductor Ecosystem
+Digital India Awareness University Workshop cum Digital India Talk Show at the Lady Shri Ram College for Women
+28th National Exhibition, Kolkata showcased key Digital India projects
+Successful Organization of the Digital India Workshop at IIPS, Mumbai
+Odisha State Level Sensitization Workshop on User Experience (UX) and Design System
+Industry Consultation Meeting of National Data Centre Policy 2025
+Awareness & Sensitisation Workshop on User Experience and Design System
+Orientation of the Digital India program
+Workshop on DigiLocker, EntityLocker and UMANG in Puducherry
+Digital India Talk Show at Pondicherry University
+Digital India Talk Show and Workshop on DigiLocker & EntityLocker in Nagaland
+Awareness and Sensitization on User Experience and Design Systems on UX4G” at IT Bhawan, Shimla.
+Workshop on Digital Personal Data Protection Act for IT Ecosystem in Thiruvananthapuram, Kerala
+NeGD organises Awareness Workshop and Onboarding Exercise for Entity Locker in Patna
+India’s Common Compute Capacity Crosses 34,000 GPUs, 3 More Startups to Develop and Deploy Indian Foundation Models
+Digital India State Consultation Workshop Concludes with a Unified Vision for Tech-Driven Governance
+The 2-day Workshop on Emerging Technologies.
+Union Minister Ashwini Vaishnaw Launches Guidelines and Portal for Electronics Component Manufacturing Scheme
+Digital India Talk Show cum Interactive Session in collaboration with the Kerala State IT Mission (KSITM) and ICT Academy of Kerala
+Digital India State Consultation Workshop at Kerala
+Awareness Session on “Understanding Digital Personal Data Protection Act, 2023”
+Digital India Awareness University Workshop at Army Institute of Education
+Awareness and Sensitization Workshop on User Experience and Design System
+Launch of Digital Brand Identity Manual (DBIM) and 1st CIO Conference 2025
+Consultation on Draft DPDP Rules, 2025
+Digital India Awareness University Workshop at Indian Institute of Technology, BHU
+Digital India Awareness University Workshop at COEP Technological University
+Digital India Awareness University Workshop at the Birla Institute of Technology, Pilani
+Digital India Talk Show at the Bennett University
+Digital India Talk Show cum Interactive Session at Amity University
+Digital India Awareness University Workshop cum DI Talk Show at NIT, Durgapur
+Digital India Awareness University Workshop cum Digital India Talk Show at Central University of Rajasthan
+Awareness Workshops on User Experience and the UX4G Design System in Odisha
+National Consultative Workshop on “Strengthening Cyber Security Frameworks for State Data
+DI Talk Show cum Interactive Session at North-Eastern Hill University (NEHU), Shillong
+DI Talk Show cum Interactive Session at Ajeenkya DY Patil University, Pune
+Digital India State Consultation Workshop held in Meghalaya
+Two-day Digital India State Consultation Workshop held in Gujarat
+MeitY participates in Convergence India 2026—a premier technology and innovation exhibition
+Digital India Talk Show and Interactive Session conducted at the Greater Noida Institute of Technology (GNIOT)
+Digital India Talk Show cum Interactive Session organized at Sharda University, Greater Noida
+Digital India Talk Show cum Interactive Session conducted at Swami Vivekanand Subharti University, Meerut
+DPDP Workshop organised in Manipur
+Digital India State Consultation Workshop held in Manipur in collaboration with DIT, Government of Manipur
+Digital India Talk Show in Manipur at Dhanamanjuri University
+Sensitisation Workshop on the DPDP Act at Vigyan Bhawan, New Delhi
+Digital India Awareness Workshop Captivates at Netaji Subhas University of Technology, Delhi
+Awareness & Sensitization Workshop on User Experience and Design System conducted at NIC, Manipur
+NeGD Chintan Shivir 2026 organised on the theme ‘Redesigining Our Work, Culture and Future Together’
+DPDP Workshop in Jaipur for DoIT&C, Government of Rajasthan
+Kaushal Rath flagged off with “Yuva AI for All” for Democratising AI Literacy Across India
+Prime Minister Shri Narendra Modi inaugurates India AI Impact Summit 2026
+Digital India Awareness Workshop Captivates at National Law University, Delhi
+Digital India Awareness Workshop on India AI Impact Summit 2026 and Digital India Initiatives in Daman & Diu
+NIT Nagaland Hosts Successful Pre-AI Impact Summit Workshop
+India AI Impact Pre-Summit Workshop organised at Kavaratti
+MeitY participates in Bharat Parv 2026 at Red Fort, New Delhi from January 26 – 31, 2026
+DPDP Workshop for IT Ecosystem conducted in Pducherry
+Digital India Awareness Workshop on India AI Impact Summit 2026 conducted in Sikkim
+DI Awareness Workshop on IndiaAI Impact Summit & DI Initiatives successfully conducted in Arunachal Pradesh
+DI Awareness Workshop on IndiaAI Impact Summit & DI Initiatives successfully conducted in Tripura
+DI Awareness Workshop on IndiaAI Impact Summit & DI Initiatives successfully conducted at IIIT Naya Raipur, Chhattisgarh
+Digital India Awareness Workshop on India AI Impact Summit 2026 and Digital India initiatives in Mizoram
+DI Talk Show at Bharati Vidyapeeth’s Institute of Computer Applications & Management, Delhi
+DI Talk Show at Guru Gobind Singh Indraprastha University, Dwarka, Delhi
+DPDP Workshop for IT Ecosystem conducted in Chandigarh
+Workshop on India AI Impact Summit 2026 in Kargil, Ladakh
+Awareness & Sensitization Workshop on User Experience and Design System in Jaipur
+Digital India Ask Our Experts on Protecting Citizens from Floods & Erosion in Brahamputra Valley
+Yuvashakti ke liye naye avasar
+India - Netherlands Semiconductor Partnership
+Youth Powering Electronics Manufacturing
+India's Semiconductor Leap
+Digital India Ask Our Experts on iOncology.ai for Early Detection of Cancer
+Digital India Talk Show at Goa College of Engineering
+Digital India Talk Show at BITS Pilani, K K Birla Goa Campus
+DPDP Workshop for IT Ecosystem for Government Officials in UT of Chandigarh Administration
+Digital India Talk Show at Cotton University, Assam
+Digital India Awareness Workshop for State Govt Departments in Assam
+DI Ask Our Experts on iOncology.ai (Episode 47)
+National Consultative Workshop on “Strengthening Cyber Security Frameworks for State Data”
+Five States Felicitated for exceptional DigiLocker Integration Initiatives
+Cabinet approves two more semiconductor manufacturing units with cumulative investment of more than Rs. 3,900 crore
+Promotion and Regulation of Online Gaming Rules, 2026
+100 Entities Onboard to use Aadhaar-Based Offline Verification
+Digital India State Consultation Workshop in Meghalaya
+The National e-Governance Division (NeGD), under the Ministry of Electronics...
+Digital India State Consultation Workshop in Gujarat
+DI Talk Show cum Interactive Session at North-Eastern Hill University (NEHU), Shillong
+DI Talk Show cum Interactive Session at Ajeenkya DY Patil University, Pune
+Digital India Talk Show at Gujarat Technological University
+Episode 47 highlights AI-Powered Cancer Care Platform ‘iOncology.ai’
+The latest episode of Digital India Ask Our Experts showcased...
+Digital India Ask Our Experts on National Framework for Heatwave Management
+Digital India Ask Our Experts Showcases eRaktKosh: Powering Real-Time, Life-Saving Blood Access Across India
+Digital India Ask Our Experts Highlights Tripura’s Digital Transformation Through IT Initiatives
+‘Digital India Ask Our Experts’ Highlights India’s Strategy for Building a Disaster-Resilient Nation in the Era of Climate Change
+Facebook feed is available on the official Facebook page.### SOURCE: Wikipedia — PM-KISAN
+
+History
+Statistics
+Comparison with similar schemes
+Pradhan Mantri Kisan Samman Nidhi
+Pradhan Mantri Kisan Samman Nidhi
+Type of project	Governmental
+Country	India
+Ministry	Ministry of Agriculture and Farmers Welfare
+Key people	Vivek Aggarwal (IAS)
+Established	1 February 2019; 7 years ago
+Budget	₹75,000 crore (equivalent to ₹930 billion or US$9.7 billion in 2023)
+Website	pmkisan.gov.in
+Pradhan Mantri Kisan Samman Nidhi (PM-KISAN, translation: Prime Minister's Farmer's Tribute Fund) is an initiative by the government of India that gives eligible farmer families financial assistance of up to ₹6,000 per year as minimum income support, disbursed in three equal instalments of ₹2,000 every four months. The initiative was announced by Piyush Goyal during the 2019 Interim Union Budget of India on 1 February 2019.[1][2][3][4] The scheme has cost ₹75,000 crore (equivalent to ₹930 billion or US$9.7 billion in 2023) per annum and came into effect December 2018.[5][6]
+History
+The scheme was first conceived and implemented by Government of Telangana as the Rythu Bandhu scheme, where a certain amount is given directly to eligible farmers. The scheme has received accolades[7] from various organisations for its successful implementation, including World Bank. Many economists suggest that this type of investment support is better[8] than farm loan waivers. With the positive outcome of this scheme, Government of India wanted to implement[9] it as nationwide project and it was announced by Piyush Goyal during the 2019 Interim Union Budget of India on 1 February 2019.[4][3]
+For 2018–2019, ₹20,000 crore was allocated under this scheme. On 24 February 2019, Narendra Modi launched the scheme in Gorakhpur, Uttar Pradesh, by transferring the first instalment of ₹2,000 each to over one crore farmers.[10][11]
+Ministry of Agriculture and Farmers Welfare has awarded the top-performing states, and districts under PM Kisan Samman Nidhi Yojana.[12] In addition to PMKISAN,[13] individuals can explore a wide range of government schemes aimed at providing financial assistance and support to farmers and other beneficiaries. It is based on the criteria such as correction of data, addressing farmer grievances, and timely physical verification exercise.[14]
+Statistics
+Number of beneficiaries benefitted under PM-KISAN during 18th instalment (August 2024-November 2024)[15]
+Serial No	State	No of Beneficiaries
+1	ANDAMAN AND NICOBAR ISLANDS	12,832
+2	ANDHRA PRADESH	41,22,499
+3	ASSAM	18,87,562
+4	BIHAR	75,81,009
+5	CHANDIGARH	-
+6	CHHATTISGARH	25,07,735
+7	DELHI	10,829
+8	GOA	6,333
+9	GUJARAT	49,12,366
+10	HARYANA	15,99,844
+11	HIMACHAL PRADESH	8,17,537
+12	JAMMU AND KASHMIR	8,58,630
+13	JHARKHAND	19,97,366
+14	KARNATAKA	43,48,125
+15	KERALA	28,15,211
+16	LADAKH	18,207
+17	LAKSHADWEEP	2,198
+18	MADHYA PRADESH	81,37,378
+19	MAHARASHTRA	91,43,515
+20	MANIPUR	85,932
+21	MEGHALAYA	1,50,413
+22	MIZORAM	1,10,960
+23	NAGALAND	1,71,920
+24	ODISHA	31,50,640
+25	PUDUCHERRY	8,033
+26	PUNJAB	9,26,106
+27	RAJASTHAN	70,32,020
+28	SIKKIM	28,103
+29	TAMIL NADU	21,94,651
+30	TELANGANA	30,77,426
+31	THE DADRA AND NAGAR HAVELI AND DAMAN AND DIU	11,587
+32	TRIPURA	2,29,362
+33	UTTAR PRADESH	2,25,78,654
+34	UTTARAKHAND	7,96,973
+35	WEST BENGAL	45,03,158
+36	Grand Total	9,59,25,578
+Comparison with similar schemes
+Aspect	PM-Kisan	Rythu Bandhu	Annadatha Sukhibhava	KALIA scheme[16]
+Started by	Union Government of India	Telangana Government	Andhra Pradesh Government	Odisha Government
+Establish Date	1 February 2019; 7 years ago	10 May 2018; 8 years ago	5 February 2019; 7 years ago	1 January 2019; 7 years ago
+Unit	Per family	Per acre of land	Per family	Per family
+Number of beneficiaries	Approximately 120 million	Approximately 6 million	Approximately 7 million	6 million families
+Assistance	₹ 6,000 per year in three installments	₹ 10,000 per year per acre in two installments[17]	₹9,000 extra in addition to PM Kisan benefit,
+₹15,000 for non-beneficiaries of PM Kisan
+₹5,000 per farm family over five seasons
+Exclusion	Last year Income Tax Payers,
+Civil Servants with High Income
+No exclusion	No exclusion	No exclusion
+Cap	Small and marginal farmers
+Up to 2 hectares[18]
+Land holding of 51 acres agriculture land and 21 acres of dry land	No cap	Small and marginal farmers
+Up to 2 hectares
+Eligibility	Landowners only	Landowners Only	Landowners and tenant cultivators	Landowners and tenant cultivators
+Tenant farmers	Not covered	Not covered	Covered	Covered
+Annual budget	₹ 700 billion	₹ 120 billion	₹ 50 billion	₹ 40 billion
+Agriculture in India
+Agricultural insurance in India
+Irrigation in India
+Rashtriya Krishi Vikas Yojana
+Government schemes in India
+
+### SOURCE: Wikipedia — PMGDISHA
+
+History
+Objectives and vision
+Initiatives
+Digital public infrastructure and India Stack
+Connectivity and access infrastructure
+Digital services
+Back-end digitisation
+Training
+State-level implementations
+Private sector and emerging companies
+Impact
+Reception
+Criticism
+Digital India
+Digital India
+Motto	Power To Empower
+Country	India
+Ministry	
+Ministry of Electronics and Information Technology
+Ministry of Finance
+Key people	
+Ashwini Vaishnaw
+Rajeev Chandrasekhar
+Launched	1 July 2015; 10 years ago
+Status	Active
+Website	digitalindia.gov.in
+Digital India is a flagship initiative of the Government of India that aims to transform the country into a "digitally empowered society and knowledge economy" by expanding digital infrastructure, promoting e‑governance, and enabling digital delivery of public services.[1][2] The programme was launched on 1 July 2015 by Prime Minister Narendra Modi during Digital India Week and is coordinated primarily by the Ministry of Electronics and Information Technology (MeitY) with participation from multiple ministries and state governments.[3][4]
+Digital India is commonly framed around three key vision areas: providing digital infrastructure as a utility to every citizen, delivering governance and services on demand, and digitally empowering citizens through universal access to digital resources and platforms.[1][5] The programme integrates and re‑orients a wide range of earlier information and communication technology (ICT) and e‑governance projects into an umbrella initiative, including BharatNet, DigiLocker, UPI, UMANG, and sector‑specific platforms in health, education, agriculture, and social protection.[1][6][7]
+History
+Before Digital India, the Government of India pursued a range of e-governance initiatives such as NICNET, eSeva, and the National e‑Governance Plan (NeGP) to computerise departments and offer electronic services, although these were often fragmented and limited in coverage.[8] The introduction of Aadhaar in 2009 as a national digital identity system, along with rapid expansion of mobile telephony and internet access, created a foundation for a more integrated digital transformation agenda.[5]
+The Digital India programme was formally announced by Prime Minister Narendra Modi and launched on 1 July 2015 during Digital India Week, with the stated objective of bringing together multiple ICT initiatives under a single umbrella.[3][2] The government characterised it as a multi‑departmental, multi‑phase programme to be implemented in partnership with central ministries, state governments, industry, and civil society.[2][4]
+Over time, Digital India has evolved from primarily an e‑governance initiative to a broader digital public infrastructure (DPI) ecosystem built around digital identity, real‑time payments, electronic document storage, and consent‑based data sharing.[5][9] In later years, the government launched India Stack Global to present selected Indian digital platforms as exportable DPI models and to promote cooperation with other countries.[10] At the grassroots level, Digital India initiatives are implemented by local entrepreneurs and CSC operators. In Raisen district of Madhya Pradesh, a rural entrepreneur, Amaan Khan, has been referenced in a CSC publication for operating a digitally enabled service centre supporting access to e-governance services.[11]
+Objectives and vision
+Government documents describe Digital India as pursuing three interrelated vision areas:[1][5][12]
+Digital infrastructure as a utility to every citizen – including unique digital identity, mobile and broadband connectivity, bank accounts, Common Service Centres, and secure cyberspace.
+Governance and services on demand – including integrated and interoperable services, real‑time and paperless service delivery, online and mobile platforms, and digital grievance redressal.
+Digital empowerment of citizens – including digital literacy, accessible digital resources in Indian languages, and participation in the digital economy and e‑governance.
+The programme aims to improve internet connectivity, expand digital literacy, and increase access to electronic services as a means of supporting growth in digital services, electronics manufacturing, and employment, especially in rural and semi‑urban areas.[3][5] It is positioned as a key pillar of the government’s broader economic agenda alongside Make in India, Startup India, and Smart Cities Mission.[5]
+Initiatives
+The Digital India programme supports a range of digital infrastructure projects and online services implemented by various ministries and agencies. Major components include connectivity schemes, citizen‑facing platforms, sectoral applications, and capacity‑building initiatives.[5][6]
+Digital public infrastructure and India Stack
+Several high‑impact systems associated with Digital India are described in official and policy documents as part of India’s digital public infrastructure:[5][9]
+The JAM trinity (Jan Dhan bank accounts, Aadhaar, and mobile phones) underpins financial inclusion and direct benefit transfers (DBT).
+UPI supports real‑time, interoperable digital payments between bank accounts and applications, facilitating merchant payments and person‑to‑person transfers.
+DigiLocker is a cloud‑based platform for secure storage, sharing, and verification of government‑issued documents and certificates.[13]
+Account Aggregator frameworks enable consent‑based sharing of financial data for lending and other services.[9]
+These and other systems, including e‑KYC, digital signatures, and sector‑specific registries, are often grouped in policy discussions under the label "India Stack" and have been promoted by the government and industry bodies as a model for digital public goods and DPI.[5][10]
+Connectivity and access infrastructure
+Under the Broadband Highways and Universal Access to Mobile Connectivity pillars, BharatNet aims to connect over 250,000 gram panchayats with optical fibre, providing a backbone for last‑mile broadband in rural areas.[5] The National Knowledge Network (NKN) connects universities and research institutions, and State Wide Area Networks (SWAN) link state‑level offices and service centres.[8]
+Public Internet Access Programmes use Common Service Centres (CSCs) and post offices as multi‑service digital kiosks, offering assisted access to government services, payments, and basic digital literacy in rural and semi‑urban locations.[12] Mobile network expansion projects in remote and border areas, supported in part by the Universal Service Obligation Fund (USOF), seek to improve connectivity and support Digital India services for previously unserved populations.[7]
+Digital services
+Digital India has supported the development and integration of several national‑level platforms and applications, including:
+DigiLocker, a platform for storing and sharing government‑issued documents digitally.[13][14]
+UMANG (Unified Mobile Application for New-age Governance), a mobile and web application that aggregates thousands of central and state government services onto a single interface.[15][6]
+eSign, which enables citizens to sign electronic documents online using Aadhaar‑based authentication.[3]
+e‑Hospital, which provides online registration, appointment booking, fee payment, and access to diagnostic reports in participating government hospitals.[16]
+MyGov, a citizen engagement platform for consultations, feedback, and crowdsourcing of ideas.[3]
+Swachh Bharat Mission mobile applications for reporting sanitation issues and tracking progress under the Swachh Bharat Mission.[3]
+attendance.gov.in, an Aadhaar‑enabled biometric attendance system for government employees.[17]
+Sector‑specific platforms associated with Digital India include:
+DIKSHA, the Digital Infrastructure for Knowledge Sharing, which provides curriculum‑aligned digital content and teacher resources for school education;[18]
+eSanjeevani, a national telemedicine service offering doctor‑to‑doctor and doctor‑to‑patient tele‑consultations;[19]
+CoWIN, a platform used for managing COVID‑19 vaccination appointments and certificates;[20]
+e‑NAM (National Agriculture Market), which facilitates online trading of agricultural commodities through integrated markets.[21]
+Back-end digitisation
+Alongside citizen‑facing applications, Digital India encompasses back‑end digitisation and process re‑engineering in government departments. This includes electronic file management through eOffice, digital workflow systems in tax administration, online portals for regulatory compliance, and data analytics dashboards for programme monitoring.[22]
+The expansion of Common Service Centres has been a key part of the programme’s last‑mile strategy, providing assisted service delivery, digital payments, and form‑filling support for citizens who may lack connectivity, devices, or digital literacy.[12] These efforts are intended to improve service delivery and support economic activity in rural and semi‑urban areas, including agriculture, small trade, and micro‑entrepreneurship.[22][23]
+Training
+The Pradhan Mantri Gramin Digital Saksharta Abhiyan (PMGDISHA) was launched under Digital India to improve digital literacy in rural households. The programme was approved by the Union Cabinet in February 2017 and aims to make at least one member from each eligible rural household digitally literate through basic computer and internet training.[24][25]
+PMGDISHA followed earlier schemes such as the National Digital Literacy Mission (NDLM) and focuses on basic skills such as operating devices, using the internet and email, accessing digital services, and making digital payments.[14] According to parliamentary replies, tens of millions of beneficiaries have been trained under PMGDISHA and related programmes, although coverage and outcomes vary across states.[14]
+State-level implementations
+Several state governments have introduced related e‑governance and digital initiatives aligned with the Digital India vision. In Andhra Pradesh, examples include:
+e‑Cabinet, an electronic system for distributing cabinet notes and recording cabinet decisions;[26]
+e‑Pragati, a state‑wide e‑governance platform intended to integrate departmental services; and[27]
+Bhudhaar, a project to assign unique identification codes to land parcels.[28]
+Other states have pursued their own digital platforms for services such as land records, transport, health, education, and local governance, while also integrating with national systems like DigiLocker, UPI, and eSanjeevani.[7] Implementation quality and uptake often depend on local infrastructure, administrative capacity, and partnerships with private technology providers.[5]
+Private sector and emerging companies
+Digital India relies on collaborations between government, industry, and civil society. Large Indian IT services companies such as Tata Consultancy Services, Infosys, Wipro, HCLTech, and Tech Mahindra act as system integrators and technology partners for various e‑governance, tax, and citizen service platforms.[5] Telecom operators including Reliance Jio, Bharti Airtel, Vodafone Idea, and BSNL provide the mobile and broadband infrastructure that underpins digital services and have been credited with driving rapid growth in data usage and smartphone adoption.[7][8]
+The rise of fintech and digital commerce has been closely linked to Digital India. Companies such as Paytm, PhonePe, Google Pay, Razorpay, and BharatPe offer payment applications and merchant solutions built on UPI and related systems, extending digital payments to small merchants and consumers across urban and rural markets.[5] Government‑backed platforms such as Government e‑Marketplace (GeM) and the Open Network for Digital Commerce (ONDC) seek to digitise procurement and retail, including participation by micro, small and medium enterprises (MSMEs).[5][9]
+The programme has coincided with the growth of Indian edtech companies including Byju’s, Unacademy, Vedantu, Physics Wallah, and others that deliver online learning and test preparation.[29] These platforms complement public initiatives such as DIKSHA and PM eVIDYA, although issues of affordability, quality, and equitable access have been noted in research on India’s edtech sector.[30][31]
+Industry reports by NASSCOM and startup trackers identify hundreds of Indian artificial intelligence and automation startups working in fields such as language technologies, computer vision, enterprise automation, industrial internet of things (IIoT), and healthtech.[32][33] Examples include companies working on Indian‑language large language models, conversational agents, and AI‑driven video analytics, many of which build on public digital infrastructure such as UPI, Aadhaar‑based e‑KYC, and DigiLocker.[34]
+Impact
+Analyses by government agencies and research organisations have linked Digital India to growth in India’s digital economy, which includes information technology and business process management, digital communications, platform‑based services, and electronics manufacturing.[5][9] A report cited by the India Brand Equity Foundation projected that India’s digital economy could reach around US$1 trillion by 2025, up from about US$200 billion in 2018, partly due to policies and platforms associated with Digital India.[5]
+Press releases from the Government of India highlight increases in broadband subscriptions, reductions in mobile data prices, and growth in usage of digital payment and service platforms such as UPI, DigiLocker, and UMANG since 2015.[7][14] Parliamentary data reported tens of crores of registered users on DigiLocker and UMANG, with hundreds of crore transactions carried out through these platforms by the mid‑2020s.[14] Telemedicine services such as eSanjeevani and digital learning platforms like DIKSHA are noted as improving access to health and education services, particularly in rural areas.[7][9]
+At the same time, research on implementation has pointed to uneven impacts across states and social groups, depending on local infrastructure, device ownership, digital skills, and the presence of intermediaries such as CSC operators and community workers who can help citizens navigate digital systems.[35][36]
+Reception
+Digital India has received support from technology companies, industry associations, and public institutions. During the launch period in 2015, several domestic and multinational technology firms announced investment and partnership commitments linked to the programme, including plans for manufacturing, connectivity, and digital infrastructure.[37] The programme has been described by officials as a means of democratising technology and reducing the digital divide by lowering data costs and expanding access to platforms such as UPI, DigiLocker, and UMANG.[7]
+Public‑sector bodies such as Digital India Corporation (formerly Media Lab Asia) and the National e‑Governance Division (NeGD) have been expanded to provide strategic and technical support for designing, piloting, and scaling digital projects, including through public–private partnerships and innovation challenges.[38][6] Internationally, India’s digital public infrastructure has attracted interest from multilateral organisations and foreign governments, and elements of India’s DPI have been showcased in global forums and cooperation agreements through the India Stack Global initiative.[10][9]
+Criticism
+The Digital India programme has attracted criticism and debate on several grounds, including concerns about technological determinism, uneven access, institutional capacity, data privacy, and cybersecurity.[39] Some scholars argue that digital initiatives do not automatically resolve deeper social, economic, and administrative problems and may reproduce existing inequalities if underlying structural issues are not addressed.[40][41]
+Researchers and civil society organisations have highlighted cases where dependence on Aadhaar‑based authentication and digital databases has led to exclusion from welfare schemes due to biometric failures, connectivity issues, or data errors.[42] Concerns have also been raised about the security of personal data, the risk of large‑scale data breaches, and the adequacy of grievance redress mechanisms, even after the enactment of the Digital Personal Data Protection Act, 2023.[43][44]
+Critics have further questioned the transparency and governance of large‑scale platforms, the extent of open‑source and open‑standards adoption, and the influence of private technology firms and industry associations in shaping the architecture of public digital infrastructure.[45][46] These debates have informed ongoing discussions about accountability, inclusion, and rights in India’s digital governance framework.[9]
+Common Service Centres
+Internet in India
+Telecommunications in India
+National e-Governance Plan
+India Stack
+Make in India
+Smart Cities Mission
+Digital literacy
+Official website
+Ministry of Electronics and Information Technology
+Digital India Corporation
+Government schemes in India
+
+### SOURCE: Wikipedia — Green Hydrogen
+
+Definition
+Electrolysis
+Uses
+Market
+Production facilities
+Projects
+Government support
+Regulations and standards
+Green hydrogen
+Green hydrogen (GH2 or GH2) is hydrogen produced by the electrolysis of water using renewable electricity.[1][2] Production of green hydrogen causes significantly lower greenhouse gas emissions than production of grey hydrogen, which is derived from fossil fuels without carbon capture.[3]
+Green hydrogen's principal purpose is to help limit global warming, reduce fossil fuel dependence by replacing grey hydrogen, and provide for an expanded set of end-uses in specific economic sectors, sub-sectors and activities. These end-uses may be technically difficult to decarbonize through other means such as electrification with renewable power. Its main applications are likely to be in heavy industry (e.g. high temperature processes alongside electricity, feedstock for production of green ammonia and organic chemicals, as direct reduction steelmaking), shipping, and long-term energy storage.[4]
+As of 2024, low-emission hydrogen, including both blue and green hydrogen, accounted for less than 1% of global hydrogen production, with green hydrogen only making up around 12% of all low-emission hydrogen production.[5][6] Green hydrogen is more costly to produce compared to all other methods of hydrogen production, however, with new technological developments as well as the increasing cost of natural gas, the cost gap is expected to narrow by 2030.[7]
+Definition
+Most commonly,[8] green hydrogen is defined as hydrogen produced by the electrolysis of water, using renewable electricity.[1][2] In this article, the term green hydrogen is used with this meaning.
+Precise definitions sometimes add other criteria. The global Green Hydrogen Standard defines green hydrogen as "hydrogen produced through the electrolysis of water with 100% or near 100% renewable energy with close to zero greenhouse gas emissions."[9][10] In integrated cases water can also provide services back to the renewable energy source such as when water cools floatovoltaics (floating solar photovoltaics) to improve efficiency of solar energy conversion, which in turn is used to generate green hydrogen from the water.[11]
+A broader, less-used[8] definition of green hydrogen also includes hydrogen produced through various other methods that produce relatively low emissions and meet other sustainability criteria. For example, these production methods may involve nuclear energy or biomass feedstocks.[8][12][13]
+Electrolysis
+See also: High-temperature electrolysis and High-pressure electrolysis
+Green hydrogen is primarily produced by electrolysis, in which electricity from renewable sources is used to split water (H2O) into hydrogen (H2) and oxygen (O2).[14][15] The process is at most 80% efficient.[16] Producing a kilogram of hydrogen through electrolysis requires around nine litres of water.[16]
+The business consortium Hydrogen Council said that, as of December 2023, manufacturers are preparing for a green hydrogen expansion by building out the electrolyzer pipeline by 35 percent to meet the needs of more than 1,400 announced projects.[17]
+Main methods
+Alkaline Electrolyzers (AE): A mature and cost-effective technology used primarily for large-scale, steady hydrogen production. They operate at 70–90 °C using a potassium hydroxide electrolyte and non-precious metal electrodes. While robust, they are less suited for intermittent renewable energy sources.[18]
+Diagram of an alkaline electrolyser, a common technology for green hydrogen production.
+Proton Exchange Membrane Electrolyzers (PEM): Known for compact design and high responsiveness, PEM systems operate at 50–80 °C and produce high-purity hydrogen. Their ability to quickly adjust to fluctuating power makes them ideal for coupling with wind and solar, though reliance on platinum and iridium raises capital costs. Current research targets alternative electrodes and recycling strategies.[19]
+Animated schematic of a proton exchange membrane (PEM) electrolyzer showing water inlet, proton exchange membrane, and hydrogen/oxygen outlets.
+Solid Oxide Electrolyzers (SOEC): Operating at 500–1000 °C, SOECs convert electrical and thermal energy into hydrogen with high efficiency. They are well-suited for integration with industrial heat sources or for co-electrolysis of steam and CO2 to form syngas. Challenges include high material stress and slow dynamic response.[20]
+Anion Exchange Membrane Electrolyzers (AEM): AEMs are emerging as promising systems that blend AE affordability with PEM flexibility. Designed to use non-noble metals and solid electrolytes, they offer lower-cost solutions with improved dynamic performance.[21]
+Alternative production pathways
+The following methods are being investigated but have not translated to large scale production.
+Photoelectrochemical (PEC) Water Splitting: Merging light capture and electrolysis using semiconductor-based cells to mimic photosynthesis. Stable photoelectrodes and scalable device design.[22]
+Biological Hydrogen Production: Leveraging algae and bacteria in biophotolysis or dark fermentation are under active research investigation. While environmentally promising, low yields remain a barrier.[23]
+Thermochemical Water Splitting: Using High heat from nuclear or solar sources to trigger chemical water-splitting reactions in solar-rich regions and industrial symbiosis.[24][25]
+Biochar-assisted: Biochar-assisted water electrolysis (BAWE) reduces energy consumption by replacing the oxygen evolution reaction (OER) with the biochar oxidation reaction (BOR). An electrolyte dissolves the biochar as the reaction proceeds. A 2024 study claimed that the reaction was 6× more efficient than conventional electrolysis, operating at <1 V, without O2 production using ~250 mA/gcat[clarification needed] H2 current at 100% Faradaic efficiency. The process could be driven by small-scale solar or wind power.[26]Cow manure biochar operated at only 0.5 V, better than materials such as sugarcane husks, hemp waste, and paper waste. Almost 35% of the biochar and solar energy was converted into hydrogen. Biochar production (via pyrolysis) is not carbon neutral.[26]
+Scrap iron: Green hydrogen generation is possible from scrapped iron by reacting with water in an exothermic reaction. It is called steam-iron process and a production method is called Lane hydrogen producer.[27][28] Good quality magnetite, (3Fe + 4H2O → 4H2 + Fe3O4), is a valuable byproduct.[29]
+Scrap aluminum: Green hydrogen production is possible from scrapped aluminum by reacting with water in an exothermic reaction. Good quality aluminum hydroxide and heat are valuable byproducts.[30]
+Uses
+Main article: Hydrogen economy
+Hydrogen has the most potential to reduce greenhouse gas emissions when used in chemical production, refineries, international shipping, and steelmaking, according to the International Renewable Energy Agency.[31]
+There is potential for green hydrogen to play a significant role in decarbonising energy systems where there are challenges and limitations to replacing fossil fuels with direct use of electricity.
+Hydrogen fuel can produce the intense heat required for industrial production of steel, cement, glass, and chemicals, thus contributing to the decarbonisation of industry alongside other technologies, such as electric arc furnaces for steelmaking.[32] However, it is likely to play a larger role in providing industrial feedstock for cleaner production of ammonia and organic chemicals.[4] For example, in steelmaking, hydrogen could function as a clean energy carrier and also as a low-carbon fuel replacing coal-derived coke.[33]
+Hydrogen used to decarbonise transportation is likely to find its largest applications in shipping, aviation and to a lesser extent heavy goods vehicles, through the use of hydrogen-derived synthetic fuels such as ammonia and methanol, and fuel cell technology.[4] As an energy resource, hydrogen has a superior energy density (39.6 kWh/kg) versus batteries (0.15-0.25 kWh/kg for lithium batteries).[34] For light duty vehicles including passenger cars, hydrogen is far behind other alternative fuel vehicles, especially compared with the rate of adoption of battery electric vehicles, and may not play a significant role in future.[35]
+Green hydrogen can also be used for long-duration grid energy storage,[36][37] and for long-duration seasonal energy storage.[38] It has been explored as an alternative to batteries for short-duration energy storage.[39]: 75 
+Hydrogen can be combined with carbon dioxide to produce green methanol, a liquid fuel.
+Green hydrogen is considered a key solution for decarbonizing sectors that are difficult to electrify, including steelmaking, chemicals, long-distance transport, and heavy industry. It is also used as an energy storage medium, enabling excess renewable electricity to be stored and converted back into power when needed. [40]
+Market
+As of 2022, the global hydrogen market was valued at $155 billion and was expected to grow at an average (CAGR) of 9.3% between 2023 and 2030.[41] Of this market, green hydrogen accounted for about $4.2 billion (2.7%).[42] Due to the higher cost of production, green hydrogen represents a smaller fraction of the hydrogen produced compared to its share of market value. The majority of hydrogen produced in 2020 was derived from fossil fuel. 99% came from carbon-based sources.[43] Electrolysis-driven production represents less than 0.1% of the total,[44] of which only a part is powered by renewable electricity.
+As of 2024, producing green hydrogen costs around 1.5 to six times more than producing hydrogen from fossil fuels without carbon capture.[45]: 59  The current high cost of production is the main factor limiting the use of green hydrogen. A price of $2/kg is considered by many to be a potential tipping point that would make green hydrogen competitive against grey hydrogen.[46][47][48]
+Green hydrogen production costs are forecasted to fall due to declines in the costs of renewable electricity and electrolysers.[49]: 28  The cost of solar and wind power declined dramatically from 2009 to 2024.[50] Analysts project that electrolyser costs will decline as the green hydrogen industry grows, due to economies of scale and learning-by-doing.[49]: 28  The cost of electrolysers fell by 60% from 2010 to 2022,[51] though it rose 50% between 2021 and 2024.[52] Carbon taxes on grey hydrogen would contribute to making green hydrogen cost-competitive.[53]
+In 2025 the IEA forecast a likely production of 37 million tonnes in 2030, a reduction of 12 million from its 2024 forecast.[54] IEA executive Fatih Birol said that there were concerns that hydrogen has gone through another hype cycle, just like in the 1970s, 1990s and early 2000s.
+Production facilities
+As of 2023, the global hydrogen market is about 97,000 thousand tonne per year (kt/y). Of this, approximately 4,687 kt/y (~5%) is blue hydrogen, and 146 kt/y (0.15%) is green hydrogen.[55] In 2023, the IEA estimate that 218 kt/y of green hydrogen production capacity had been installed globally.[56] The green hydrogen is manufactured in the following facilities, and others. Some of these feed directly into green ammonia plants or other uses for hydrogen.
+Current operational hydrogen production facilities with production capacity over 2kt/y [57]
+Facility name	Date production started	Production kt/y	Country
+Songyuan Hydrogen Energy Industrial Park[58]	2025	45.0	China
+Sinopec Kuqa Xinjiang Green Hydrogen Plant	2023	44.1	China
+Ningxia Baofeng Energy Group	2021	25.6	China
+Industrias Cachimayo	1965	4.2	Peru
+Inner Mongolia Energy Department	2021	12.0	China
+Cavendish NextGen Hydrogen Hub	2023	3.7	United States
+Shell China - Zhangjiakou	2022	3.4	China
+Iberdrola - Puertollano I	2022	3.0	Spain
+Air Liquide Becancour	2020	3.0	Canada
+Trailblazer - Siemens-Air Liquide Oberhausen, Phase 1	2024	3.0	Germany
+EBIC - Ammonia plant -phase 1	2022	2.2	Egypt
+PetroChina Yumen Oilfield - Phase 1	2023	2.0	China
+Projects
+Australia
+In 2020, the Australian government fast-tracked approval for the world's largest planned renewable energy export facility in the Pilbara region. In 2021, energy companies announced plans to construct a "hydrogen valley" in New South Wales at a cost of $2 billion to replace the region's coal industry.[59] This has been cancelled.[60]
+As of July 2022, the Australian Renewable Energy Agency (ARENA) had invested $88 million in 35 hydrogen projects ranging from university research and development to first-of-a-kind demonstrations. By 2022, ARENA was expected to finalize two or three of Australia's first large-scale electrolyser deployments as part of its $100 million hydrogen deployment round.[61]
+In 2024 Andrew Forrest delayed or cancelled plans to manufacture 15 million tonnes of green hydrogen per year by 2030.[62]
+The following projects have been cancelled or "Put on hold" Port Pirie,[63] Whyalla,[64] Gladstone[65] and Hunter.[60] Overall 99% of the announced capacity of projects have not progressed beyond the concept or approval stage. "If we look back we probably reached peak hydrogen hype in 2022 with so many projects announced left and right," Rystad analyst Nigel Rambhujun said. "A lot of them have since quietly been abandoned."[66]
+As of April 2025 there is only 1 active plant remaining under construction, all other large green hydrogen projects have been abandoned.[67] The remaining project, ABEL, seems to have pivoted to green methanol, not hydrogen.[68]
+Brazil
+Brazil's energy matrix is considered one of the cleanest in the world. Experts highlight the country's potential for producing green hydrogen. Research carried out in the country indicates that biomass (such as starches and waste from sewage treatment plants) can be processed and converted into green hydrogen (see: Bioenergy, Biohydrogen and Biological hydrogen production). The Australian company Fortescue Metals Group has plans to install a green hydrogen plant near the port of Pecém, in Ceará, with an initial forecast of starting operations in 2022. As of Q1 2025 this has not happened. In 2022, the Federal University of Santa Catarina announced a partnership with the German Deutsche Gesellschaft für Internationale Zusammenarbeit, for the production of H2V. Unigel has plans to build a green hydrogen/green ammonia plant in Camaçari, Bahia, which is scheduled to come into operation in 2023. This has not happened as of Q1 2025. Initiatives in this area are also ongoing in the states of Minas Gerais, Paraná, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul and São Paulo. Research work by the University of Campinas and the Technical University of Munich has determined the space required for wind and solar parks for large-scale hydrogen production. According to this, significantly less land will be required to produce green hydrogen from wind and photovoltaic energy than is currently required to grow fuel from sugarcane. In this study, author Herzog assumed an electricity requirement for the electrolysers of 120 gigawatts (GW). On 20 November 2023, Ursula von der Leyen, President of the European Commission, announced support for the production of 10 GW of hydrogen and subsequently ammonia in the state of Piauí. Ammonia will be exported from there.
+Canada
+World Energy GH2's Project Nujio'qonik aims to be Canada's first commercial green hydrogen / ammonia producer created from three gigawatts of wind energy on the west coast of Newfoundland and Labrador, Canada. Nujio'qonik is the Mi'kmaw name for Bay St. George, where the project is proposed. Since June 2022, the project has been undergoing environmental assessment[69] according to regulatory guidelines issued by the Government of Newfoundland and Labrador. In late 2024 10 projects on the east coast had failed to raise funding, and Prince George on the west coast has been cancelled.[70]
+Chile
+Chile's goal to use only clean energy by the year 2050 includes the use of green hydrogen. The EU Latin America and Caribbean Investment Facility provided a €16.5 million grant and the EIB and KfW are in the process of providing up to €100 million each to finance green hydrogen projects.[71][72]
+China
+In 2022 China was the leader of the global hydrogen market with an output of 33 million tons (a third of global production), of which more than 99% is made from fossil fuel, releasing CO2.[73] As of 2021, several companies have formed alliances to increase production of the fuel fifty-fold in the next six years[74]
+In 2021 Sinopec aimed to generate 500,000 tonnes of green hydrogen by 2025.[75] This has since been downgraded to 120,000 tonnes.[76] Hydrogen generated from wind energy could provide a cost-effective alternative for coal-dependent regions like Inner Mongolia.[77] As part of preparations for the 2022 Winter Olympics a hydrogen electrolyser, described as the "world's largest" began operations to fuel vehicles used at the games. The electrolyser was powered by onshore wind.[78]
+Egypt
+Egypt has opened the door to $40 billion of investment in green hydrogen and renewable technology by signing seven memoranda of understanding with international developers in the fields. The projects located in the Suez canal economic zone will see an investment of around $12 billion at an initial pilot phase, followed by a further $29 billion, according to the country's Planning Minister, Hala Helmy el-Said.[79]
+Germany
+Further information: Energy in Germany
+Germany invested €9 billion to construct 5 GW of electrolyzer capacity by 2030.[80]
+India
+Reliance Industries announced its plan to use about 3 gigawatts (GW) of solar energy to generate 400,000 tonnes of hydrogen.[81] Gautam Adani, founder of the Adani Group announced plans to invest $70 billion to become the world's largest renewable energy company, and produce the cheapest hydrogen across the globe.[82] The power ministry of India has stated that India intends to produce a cumulative 5 million tonnes of green hydrogen by 2030.[83]
+In April 2022, the public sector Oil India Limited (OIL), which is headquartered in eastern Assam's Duliajan, set up India's first 99.99% pure green hydrogen pilot plant in keeping with the goal of "making the country ready for the pilot-scale production of hydrogen and its use in various applications" while "research and development efforts are ongoing for a reduction in the cost of production, storage and the transportation" of hydrogen.[84]
+In January 2024, subsidies for facilities to produce nearly 412,000 metric tons/year in green hydrogen were awarded.[85] Subsidies for clean hydrogen production are much higher in the US and EU than in India.[86] The discovered price of green hydrogen in India is US$3.9 (INR 328) per kg as of July 2025.[87][88]
+Japan
+In 2023, Japan announced plans to spend US$21 billion on subsidies for delivered clean hydrogen over a 15-year period.[89]
+Mauritania
+Mauritania launched two major projects on green hydrogen. The NOUR Project would become one of the world's largest hydrogen projects with 10 GW of capacity by 2030 in cooperation with Chariot company.[90] The second is the AMAN Project, which includes 12GW of wind capacity and 18GW of solar capacity to produce 1.7 million tons per annum of green hydrogen or 10 million tons per annum of green ammonia for local use and export, in cooperation with Australian company CWP Renewables.
+Namibia
+Namibia has commissioned a green hydrogen production project with German support.[91] The 10 billion dollar project involves the construction of wind farms and photovoltaic plants with a total capacity of 7 (GW) to produce. It aims to produce 2 million tonnes of green ammonia and hydrogen derivatives by 2030 and will create 15,000 jobs of which 3,000 will be permanent.[92]
+Oman
+An association of companies announced a $30 billion project in Oman, which would become one of the world's largest hydrogen facilities. Construction was to begin in 2028. By 2038 the project was to be powered by 25 GW of wind and solar energy.[93]
+Portugal
+In April 2021, Portugal announced plans to construct the first solar-powered plant to produce hydrogen by 2023.[94] Lisbon based energy company Galp Energia announced plans to construct an electrolyser to power its refinery by 2025.[95]
+Saudi Arabia
+In 2021, Saudi Arabia, as a part of the NEOM project, announced an investment of $5bn to build a green hydrogen-based ammonia plant, which would start production in 2025.[96]
+Singapore
+Singapore started the construction of a 600 MW hydrogen-ready powerplant that is expected to be ready by the first half of 2026.[97]
+Spain
+In February 2021, thirty companies announced a pioneering project to provide hydrogen bases in Spain. The project intended to supply 93 GW of solar and 67 GW of electrolysis capacity by the end of the decade.[98]
+Sweden
+In February 2021, the Swedish company H2 Green Steel (rebranded as Stegra in 2024) announced plans to build a large green hydrogen-based steel plant in Boden, northern Sweden.[99] The project includes a 740 MW electrolyser consisting of 37 alkaline modules of 20 MW each, supplied by thyssenkrupp nucera, making it one of the largest electrolysis installations in Europe.[100][101] Construction began in 2022, with the first steel structures erected in late 2023.[102]
+Tunisia
+In Tunisia, the population is concerned about the green hydrogen plant project in the Gabès region — intended for the European market — for two main reasons: the high water consumption it entails (in a region already experiencing water stress) and the degradation of the landscape.[103][104]
+United Arab Emirates
+In 2021, in collaboration with Expo 2020 Dubai, a pilot project was launched which is the first "industrial scale", solar-driven green hydrogen facility in the Middle East and North Africa."[105]
+United Kingdom
+In August 2017, EMEC, based in Orkney, Scotland, produced hydrogen gas using electricity generated from tidal energy in Orkney. This was the first time that hydrogen had been created from tidal energy anywhere in the world.[106]
+In March 2021, a proposal emerged to use offshore wind in Scotland to power converted oil and gas rigs into a "green hydrogen hub" which would supply fuel to local distilleries.[107]
+In June 2021, Equinor announced plans to triple UK hydrogen production.[108] In March 2022 National Grid announced a project to introduce green hydrogen into the grid with a 200 m wind turbine powering an electrolyser to produce gas for about 300 homes.[109]
+In December 2023, the UK government announced a £2 billion fund would be set up to back 11 separate projects. The then Energy Secretary, Claire Coutinho, announced the funding would be invested over a 15-year period. The first allocation round would be known as HAR1.[110] Vattenfall planned to generate green hydrogen from a test offshore wind turbine near Aberdeen in 2025.[111]
+United States
+The federal Infrastructure Investment and Jobs Act,[112] which became law in November 2021, allocated $9.5 billion to green hydrogen initiatives.[113] In 2021, the U.S. Department of Energy (DOE) was planning the first demonstration of a hydrogen network in Texas.[114] The department had previously attempted a hydrogen project known as Hydrogen Energy California, which was terminated in 2016. Texas is considered a key part of green hydrogen projects in the country as the state is the largest domestic producer of hydrogen and has a hydrogen pipeline network.[115] In 2020, SGH2 Energy Global announced plans to use plastic and paper via plasma gasification to produce green hydrogen near Los Angeles.[116]
+In 2021 then New York governor Andrew Cuomo announced a $290 million investment to construct a green hydrogen fuel production facility.[117] This was cancelled in October 2024.[118] State authorities backed plans for developing fuel cells to be used in trucks and research on blending hydrogen into the gas grid.[119] In March 2022 the governors of Arkansas, Louisiana, and Oklahoma announced the creation of a hydrogen energy hub between the states.[120] Woodside announced plans for a green hydrogen production site in Ardmore, Oklahoma.[121] Further necessary investment in this facility is being reconsidered by its main investor as of Q1 2025.[122] As of June 2025 this investment is 'on hold' [123]
+The Inflation Reduction Act of 2022 established a 10-year production tax credit, which includes a $3.00/kg subsidy for green hydrogen.[124]
+Uruguay
+This section may require cleanup to meet Wikipedia's quality standards. The specific problem is: References without links are hard to verify; excessive details and a lot of info that is not directly related to the topic of this article. Please help improve this section if you can. (November 2025) (Learn how and when to remove this message)
+In less than a decade, Uruguay has become one of the world's leading countries in renewable energy generation, achieving more than 98% of its electricity from renewable sources.[125][126] However, Uruguay still has opportunities for improvement on the demand side of energy use: fossil fuels account for about 40 % of the country's total energy consumption, with the transport and industrial sectors being the main contributors. To achieve a model of economic growth aligned with greenhouse gas (GHG) reduction, the Uruguayan government has introduced a series of measures aimed at further decarbonizing the economy. Among these, electromobility and green hydrogen stand out as key strategies to reduce dependence on oil in these sectors [127]
+Given that green hydrogen is one of the main alternatives to decarbonize industry and transport, its global demand is expected to increase rapidly in the coming years. In Uruguay, hydrogen represents an excellent opportunity for several reasons. First, the country has an abundance of renewable energy resources, such as hydropower, wind, solar, and biomass; the latter producing significant quantities of biogenic CO2 useful for the production of synthetic fuels. Second, Uruguay has demonstrated a high capacity for adaptation during its first energy transition, as well as strong political stability, both of which are essential to attract investment. Finally, the country possesses a well-developed logistics infrastructure for energy production and export.[128]
+As a result, the Uruguayan government has been developing a detailed Green Hydrogen Roadmap, with the goal of positioning Uruguay as a leading producer and exporter of green hydrogen, as well as green fuels and ammonia."[129]
+According to a study by the Inter-American Development Bank, Uruguay could produce green hydrogen at a competitive cost of USD 1.2–1.5 per kg H2 by 2030. The same study projects annual demand could reach 1.3 million tonnes, driven mainly by the production of Jet fuel, Methanol, and hydrogen for both domestic use and export. Meeting this demand would require the installation of approximately 10 GW of electrolyzers and 20 GW of new renewable capacity, representing an estimated investment of USD 19 billion and the creation of more than 34,000 jobs across the value chain.[130]
+HIF global
+HIF Global is a Chilean company that plans to invest approximately USD 6 billion in the production of green hydrogen in Paysandú, Uruguay, marking one of the largest private investments in the country's history. The project aims to produce roughly 180,000 tons of synthetic fuels per year, using around 710,000 tons of CO2 captured from existing biomass production, and it will install about 2 GW of renewable photovoltaic and wind capacity and 1 GW of electrolyzers, enabling decarbonisation equivalent to approximately 150,000 vehicles per year.[131][132]
+The water will be extracted from the Uruguay River at a rate of approximately 450 L/s, representing about 0.01 % of the river's total flow. Electricity will be generated at the Lucía Solar Park and Elena Wind Park, as illustrated in Figure 3. The biogenic CO2 will be captured from ALUR, the state-owned company focused on producing biofuels and alcohol.[133]
+The project has been divided into two phases. Phase 1, scheduled to begin in 2026, aims to construct the electrolyzer facilities along with the required infrastructure for green hydrogen storage and distribution. Phase 2 will focus on building the production plant for e-fuels, and is expected to be completed in 2029.[134]
+The total investment is estimated at USD 6 billion, divided into USD 4 billion for the hydrogen and e-fuels production plant and USD 2 billion for the renewable energy park. During the construction phase, the project is expected to employ approximately 3,200 workers across various stages, while around 600 permanent jobs will be created once operations begin.[135]
+Tambor green hydrogen hub
+Enertrag is planning to construct a hydrogen hub in Tacuarembó, Uruguay. The project aims to develop a solar photovoltaic plant and wind turbines that will supply electricity to electrolyzers for the production of green hydrogen and its derivatives. With an installed renewable capacity of 350 MW, the facility is expected to produce approximately 16,200 tonnes of green hydrogen per year, all of which will be converted into e-methanol. The project is funded by the H2Global program of the German government, which seeks to accelerate the ramp-up of green hydrogen production in regions such as Latin America and enable Germany to import this renewable energy carrier. One of the main drivers behind this initiative is the need to reduce dependence on fossil fuels, particularly in light of the energy crisis triggered by the war in Ukraine. Through this project, the German government expects to cover about 10% of the methanol currently produced in its largest refinery.[136]
+Kahiros
+The Kahirós Project will be the first green hydrogen plant in Uruguay. It will be located in Fray Bentos and is expected to begin operations in 2026, serving as the country's first pilot facility. The project will include a 4.8 MWp photovoltaic solar farm and a 2 MW PEM electrolyzer, capable of producing approximately 77,000 kg of green hydrogen per year. The initiative aims to contribute to the decarbonization of heavy transport. The hydrogen produced will be supplied to Montes del Plata, a pulp-mill company, to power six hydrogen fuel-cell trucks, each with a range of 700 km and a refueling time of 12 minutes. The facility will consume around 4,200 L of water per day and is expected to achieve a CO2 abatement of 870 tonnes per year.[137][138]
+In terms of technology, the solar farm will use bifacial solar cells, which provide higher energy conversion efficiency. The 2 MW electrolyzer is designed to produce up to 46 kg of hydrogen per hour at a working pressure of 30 bar. The hydrogen will then be compressed to 700 bar for vehicle refueling. The trucks used in this pilot project will be Hyundai hydrogen fuel-cell models.[139]
+Pilot H24U
+Like the Kahirós Project, the H24U pilot is a three-year green hydrogen initiative that aims to decarbonize heavy cargo transportation in Uruguay, a sector that currently accounts for 28% of the country's total energy demand.[140] The pilot is a multi-company initiative funded by the Green Hydrogen Sectorial Fund of the Ministry of Industry, Energy and Mining (Uruguay). The plan is to incorporate 17 retrofitted fuel-cell trucks for the forestry sector. Hydrogen production will be carried out by a 5 MW electrolyzer plant located in Durazno, Uruguay, powered by a 10 MW solar farm.[141] In addition, the project aims to evaluate the feasibility of injecting hydrogen (H2) into existing methane (CH4) pipelines, with the goal of reducing the carbon footprint of natural gas distribution.[142]
+Public-private projects
+In October 2023, Siemens announced that it had successfully performed the first test of an industrial turbine powered by 100 per cent green hydrogen generated by a 1 megawatt electrolyser. The turbine also operates on gas and any mixture of gas and hydrogen.[143]
+Government support
+In 2020, the European Commission adopted a dedicated strategy on hydrogen.[144] The "European Green Hydrogen Acceleration Center" is tasked with developing a €100 billion a year green hydrogen economy by 2025.[145]
+In December 2020, the United Nations together with RMI and several companies, launched Green Hydrogen Catapult, with a goal to reduce the cost of green hydrogen below US$2 per kilogram (equivalent to $50 per megawatt hour) by 2026.[146]
+In 2021, with the support of the governments of Austria, China, Germany, and Italy, UN Industrial Development Organization (UNIDO) launched its Global Programme for Hydrogen in Industry.[147] Its goal is to accelerate the deployment of GH2 in industry.
+In 2021, the British government published its policy document, a "Ten Point Plan for a Green Industrial Revolution," which included investing to create 5 GW of low carbon hydrogen by 2030.[148] The plan included working with industry to complete the necessary testing that would allow up to 20% blending of hydrogen into the gas distribution grid by 2023. A BEIS consultation in 2022 suggested that grid blending would only have a "limited and temporary" role due to an expected reduction in the use of natural gas.[149]
+The Japanese government planned to transform the nation into a "hydrogen society".[150] Energy demand would require the government to import/produce 36 million tons of liquefied hydrogen. At the time Japan's commercial imports were projected to be 100 times less than this amount by 2030, when the use of fuel was expected to commence. Japan published a preliminary road map that called for hydrogen and related fuels to supply 10% of the power for electricity generation as well as a significant portion of the energy for uses such as shipping and steel manufacture by 2050.[151] Japan created a hydrogen highway consisting of 135 subsidized hydrogen fuels stations and planned to construct 1,000 by the end of the 2020s.[152][153]
+In October 2020, the South Korean government announced its plan to introduce the Clean Hydrogen Energy Portfolio Standards (CHPS) which emphasizes the use of clean hydrogen. During the introduction of the Hydrogen Energy Portfolio Standard (HPS), it was voted on by the 2nd Hydrogen Economy Committee. In March 2021, the 3rd Hydrogen Economy Committee was held to pass a plan to introduce a clean hydrogen certification system based on incentives and obligations for clean hydrogen.[154]
+Morocco, Tunisia,[155] Egypt[156] and Namibia have proposed plans to include green hydrogen as a part of their climate change agenda. Namibia is partnering with European countries such as Netherlands and Germany for feasibility studies and funding.[157]
+In July 2020, the European Union unveiled the Hydrogen Strategy for a Climate-Neutral Europe. A motion backing this strategy passed the European Parliament in 2021.[158] The plan is divided into three phases.[159] From 2020 to 2024, the program aims to decarbonize existing hydrogen production. From 2024-2030 green hydrogen would be integrated into the energy system. From 2030 to 2050 large-scale deployment of hydrogen would occur. Goldman Sachs estimated hydrogen to 15% of the EU energy mix by 2050.[160]
+Six European Union member states: Germany, Austria, France, the Netherlands, Belgium and Luxembourg, requested hydrogen funding be backed by legislation.[161] Many member countries have created plans to import hydrogen from other nations, especially from North Africa.[162] These plans would increase hydrogen production, but were accused of trying to export the necessary changes needed within Europe.[163] The European Union required that starting in 2021, all new gas turbines made in the bloc must be ready to burn a hydrogen–natural gas blend.[164]
+In November 2020, Chile's president presented the "National Strategy for Green Hydrogen," stating he wanted Chile to become "the most efficient green hydrogen producer in the world by 2030".[165] The plan includes HyEx, a project to make solar based hydrogen for use in the mining industry.[166]
+The Swiss government (Federal Council) adopted a hydrogen strategy in November 2024. It does not provide for financial support. [167] [168]
+Regulations and standards
+In the European Union, certified 'renewable' hydrogen, defined as produced from non-biological feedstocks, requires an emission reduction of at least 70% below the fossil fuel it is intended to replace.[169] This is distinct in the EU from 'low carbon' hydrogen, which is defined as made using fossil fuel feedstocks.[170] For it to be certified, low carbon hydrogen must achieve at least a 70% reduction in emissions compared with the grey hydrogen it replaces.[170]
+In the United Kingdom, just one standard is proposed, for 'low carbon' hydrogen. Its threshold GHG emissions intensity of 20gCO2 equivalent per megajoule[171] should be easily met by renewably-powered electrolysis of water for green hydrogen production, but has been set at a level to allow for and encourage other 'low carbon' hydrogen production, principally blue hydrogen.[172] Blue hydrogen is grey hydrogen with added carbon capture and storage, which to date has not been produced with carbon capture rates in excess of 60%.[173] To meet the UK's threshold, its government has estimated that an 85% carbon capture rate would be necessary.[174]
+In the United States, planned tax credit incentives for green hydrogen production are to be tied to the emissions intensity of 'clean' hydrogen produced, with greater levels of support on offer for lower greenhouse gas intensities.[175]
+Alternative fuel
+Carbon-neutral fuel
+Combined cycle hydrogen power plant
+Fossil fuel phase-out
+Hydrogen economy
+Green methanol fuel
+Wikidata has data related to Green hydrogen.
+Green hydrogen explainer video from Scottish Power
+Barnard, Michael (24 February 2025). "Hydrogen Electrolysis Cost Projections from Major Organizations Low by 60% to 300%". CleanTechnica. Retrieved 27 February 2025.
+
+### SOURCE: Right to Information Act, 2005 (Act No. 22 of 2005)
+The Right to Information Act, 2005 was enacted by Parliament to provide for setting out the practical regime of right to information for citizens to secure access to information under the control of public authorities, in order to promote transparency and accountability in the working of every public authority.
+
+Key Statutory Provisions of the RTI Act, 2005:
+
+1. Section 3 - Right to Information:
+   All citizens shall have the right to information subject to the provisions of this Act.
+
+2. Section 4 - Obligations of Public Authorities:
+   Every public authority must proactively publish within one hundred and twenty days (120 days) from the enactment: particulars of its organization, functions, duties, powers and duties of officers, decision-making procedure, directory of officers, budget allocations, subsidy programmes, and facilities available to citizens. It must endeavor to provide as much information suo motu to the public at regular intervals through internet.
+
+3. Section 6 - Application Procedure:
+   - A person desiring information must make a request in writing or electronically in English or Hindi or the official language of the area.
+   - The application must be accompanied by the prescribed application fee (standard central fee is Rs 10).
+   - No fee shall be charged from persons who are below the poverty line (BPL).
+   - The applicant is not required to give any reason for requesting the information or personal details except those necessary for contacting them.
+
+4. Section 7 - Time Limit and Disposal of Requests:
+   - The Central Public Information Officer (CPIO) or State Public Information Officer (SPIO) must provide the information or reject the request within thirty days (30 days) from the date of receipt of the application.
+   - Life and Liberty Exception: Where the information sought concerns the life or liberty of a person, the information must be provided within forty-eight hours (48 hours) of the receipt of the request.
+   - If the application is submitted to an Assistant Public Information Officer (APIO), a period of five (5) days shall be added in computing the response period (making it 35 days).
+   - If the Public Information Officer fails to give a decision within the prescribed period, the request is deemed to have been refused.
+   - Where a public authority fails to comply with the specified time limits, the information shall be provided free of any charge.
+
+5. Section 8 - Exemption from Disclosure of Information:
+   Public authorities are not obligated to give information where disclosure would:
+   (a) prejudicially affect the sovereignty and integrity of India, security, strategic, scientific or economic interests of the State;
+   (b) has been expressly forbidden to be published by any court of law or tribunal, or disclosure may constitute contempt of court;
+   (c) cause a breach of privilege of Parliament or State Legislature;
+   (d) involve commercial confidence, trade secrets or intellectual property, the disclosure of which would harm the competitive position of a third party;
+   (e) information available to a person in his fiduciary relationship, unless larger public interest warrants disclosure;
+   (f) information received in confidence from foreign Government;
+   (g) endanger life or physical safety of any person or identify source of information given in confidence for law enforcement;
+   (h) impede the process of investigation or apprehension or prosecution of offenders;
+   (i) cabinet papers including records of deliberations of the Council of Ministers, Secretaries and other officers (provided decisions taken and reasons thereof are made public after the decision has been taken);
+   (j) personal information which has no relationship to any public activity or interest, or which would cause unwarranted invasion of the privacy of an individual.
+
+6. Section 19 - Appeals Mechanism:
+   - First Appeal: Any person aggrieved by a decision of the PIO may prefer an appeal within thirty days (30 days) to an officer senior in rank to the PIO.
+   - Second Appeal: A second appeal against the decision of the First Appellate Authority lies within ninety days (90 days) before the Central Information Commission (CIC) or State Information Commission (SIC).
+   - The onus to prove that a denial of request was justified shall be on the Public Information Officer.
+
+7. Section 20 - Penalties:
+   Where the Central Information Commission or State Information Commission finds that the PIO has without reasonable cause refused to receive an application, failed to furnish information within the specified time, or malafidely denied or knowingly gave incorrect, incomplete or misleading information, it shall impose a penalty of two hundred and fifty rupees (Rs 250) each day until the application is received or information is furnished, provided that the total amount of such penalty shall not exceed twenty-five thousand rupees (Rs 25,000). The Commission may also recommend disciplinary action against the defaulting officer.

@@ -1,0 +1,48 @@
+# =============================================================================
+# RAG-Bench India: Production & Research Dependencies
+# =============================================================================
+
+# Core Framework & Web UI
+streamlit>=1.30.0
+python-dotenv>=1.0.0
+tqdm>=4.65.0
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Chunking, Retrieval & Vector Indexing
+langchain-text-splitters>=0.0.1
+sentence-transformers>=2.2.2
+bm25s>=0.1.10
+duckduckgo_search>=7.0.0
+faiss-cpu>=1.7.4
+
+# Document & Multimodal Ingestion (TXT, Word DOCX, PDF, Screenshots/Vision)
+python-docx>=1.0.0
+pdfplumber>=0.10.0
+pypdf>=4.0.0
+Pillow>=10.0.0
+
+# LLM Providers & API Clients
+google-genai>=1.0.0
+groq>=0.4.0
+openai>=1.10.0
+
+# Statistical Analysis & Machine Learning
+scipy>=1.11.0
+statsmodels>=0.14.0
+scikit-learn>=1.3.0
+
+# Feature Extraction & Recommender Explainability
+spacy>=3.7.0
+shap>=0.44.0
+
+# Publication Figures & Interactive Visualizations
+matplotlib>=3.7.0
+seaborn>=0.13.0
+plotly>=5.18.0
+
+# Evaluation Benchmarking (Optional / Full Benchmark Runs)
+ragas>=0.2.0,<0.3.0
+datasets>=2.16.0
+langchain-google-genai>=1.0.0
+langchain-huggingface>=0.0.3

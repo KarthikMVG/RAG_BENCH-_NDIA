@@ -1,0 +1,9 @@
+axis,level,n,faithfulness_mean,faithfulness_std,answer_relevancy_mean,answer_relevancy_std,context_recall_mean,context_recall_std,context_precision_mean,context_precision_std
+chunking,fixed,6,0.8884,0.0642,0.3126,0.1052,0.2847,0.0599,0.2989,0.0406
+chunking,proposition,6,0.8037,0.069,0.3392,0.1626,0.1574,0.0972,0.1774,0.0955
+chunking,semantic,6,0.8493,0.0536,0.2397,0.1633,0.2373,0.1488,0.2621,0.1568
+retriever,bm25,9,0.8348,0.0773,0.2971,0.1215,0.2199,0.1477,0.2515,0.1443
+retriever,faiss,9,0.8595,0.0611,0.2972,0.1712,0.2331,0.0792,0.2408,0.0839
+llm,deepseek,6,0.811,0.0567,0.2961,0.0737,0.2546,0.1124,0.268,0.1044
+llm,gemini,6,0.8966,0.0524,0.4299,0.1121,0.2801,0.1026,0.3048,0.1082
+llm,groq,6,0.8338,0.0734,0.1656,0.103,0.1447,0.0977,0.1656,0.0978

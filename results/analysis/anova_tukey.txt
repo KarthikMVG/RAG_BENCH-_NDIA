@@ -1,0 +1,28 @@
+
+--- faithfulness ---
+  chunking    F=2.755  p=0.0957
+  retriever   F=0.567  p=0.4624
+  llm         F=3.123  p=0.0735
+
+--- answer_relevancy ---
+  chunking    F=0.744  p=0.4921
+  retriever   F=0.000  p=0.9992
+  llm         F=10.988  p=0.0012  ** significant
+ Multiple Comparison of Means - Tukey HSD, FWER=0.05  
+======================================================
+ group1  group2 meandiff p-adj   lower   upper  reject
+------------------------------------------------------
+deepseek gemini   0.1338 0.0759 -0.0127  0.2802  False
+deepseek   groq  -0.1305 0.0844 -0.2769  0.0159  False
+  gemini   groq  -0.2643 0.0008 -0.4107 -0.1178   True
+------------------------------------------------------
+
+--- context_recall ---
+  chunking    F=2.118  p=0.1548
+  retriever   F=0.055  p=0.8169
+  llm         F=2.849  p=0.0894
+
+--- context_precision ---
+  chunking    F=1.975  p=0.1732
+  retriever   F=0.037  p=0.8494
+  llm         F=2.915  p=0.0852
